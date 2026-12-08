@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "frozen": true,
+  "userWords": "a supermarket environment built from the kernel starter (stocking, pricing, spoilage, demand by weekday and weather, optional rival store as a second seat)",
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "A delivery occupies the produce shelves and deducts its cost.",
+      "source": "genre",
+      "check": {
+        "kind": "state",
+        "script": [
+          "crate-half"
+        ],
+        "expect": "s.shops.player.fresh === 6 && s.shops.player.cash === 150"
+      }
+    },
+    {
+      "id": "R2",
+      "text": "Changing the price changes the shelf price.",
+      "source": "genre",
+      "check": {
+        "kind": "state",
+        "script": [
+          "crate-half",
+          "premium"
+        ],
+        "expect": "s.shops.player.price === 14"
+      }
+    }
+  ]
+}

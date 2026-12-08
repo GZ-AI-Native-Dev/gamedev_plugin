@@ -1,0 +1,104 @@
+:root {
+  color-scheme: light;
+  color: #2f2d26;
+  background: #f7efe0;
+  font: 18px/1.35 "Avenir Next", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+}
+
+main {
+  padding: clamp(0.65rem, 3vw, 1.75rem);
+}
+
+header, .status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+h1 {
+  font: 700 clamp(1.8rem, 5vw, 3.8rem)/1 Georgia, serif;
+  letter-spacing: -0.04em;
+}
+
+h1, p { margin: 0; }
+
+#score {
+  color: #68430e;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+#goal { margin: 0.45rem 0 0.8rem; }
+
+/* World-first: the yard fills the screen; title, goal and controls float in thin bands over it. */
+canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  z-index: 0;
+}
+
+main > :not(canvas) { position: relative; z-index: 1; }
+main { position: fixed; inset: 0; display: flex; flex-direction: column; pointer-events: none; }
+main button { pointer-events: auto; }
+.controls { margin-top: auto; }
+
+.status {
+  min-height: 3.35rem;
+  margin: 0.25rem 0;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+}
+
+button {
+  min-height: 2.55rem;
+  border: 1px solid #4d594f;
+  border-radius: 0.25rem;
+  background: #e6eadd;
+  color: #263c31;
+  font: inherit;
+  font-weight: 650;
+  padding: 0.35rem 0.65rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:hover, button:active {
+  background: #cfdbca;
+}
+
+button:focus-visible {
+  outline: 3px solid #8f5a13;
+  outline-offset: 2px;
+}
+
+button:disabled {
+  cursor: default;
+  background: #eee6d9;
+  color: #655c50;
+}
+
+.controls button { touch-action: none; }
+
+.keys { margin-top: 0.45rem; }
+
+@media (pointer: coarse) {
+  .keys { display: none; }
+}

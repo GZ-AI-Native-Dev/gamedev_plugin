@@ -1,0 +1,62 @@
+{
+  "id": "switchback-quarry",
+  "world": "limestone aggregate production",
+  "pack": "flat-vector",
+  "art": {
+    "site": "quarry"
+  },
+  "knowledge": {
+    "source": {
+      "id": "aggregate-process",
+      "publisher": "U.S. Environmental Protection Agency",
+      "version": "AP-42 §11.19.2 (August 2004)",
+      "url": "https://www.epa.gov/sites/default/files/2020-10/documents/c11s1902.pdf",
+      "scope": "public",
+      "summary": "Quarried limestone passes through crushing and size screens, with conveyors, surge storage and separated aggregate products."
+    },
+    "section": "§11.19.2.1 and Figure 11.19.2-1",
+    "boundary": "A lot of pre-crushed stone produces one accepted grade lot. Mesh sizes, physical yield, dust control and recirculation are outside the model."
+  },
+  "locales": {
+    "en": {
+      "title": "Switchback Quarry",
+      "subtitle": "The last trucks leave at dusk.",
+      "feedStart": "Start loader",
+      "feedStop": "Stop loader",
+      "process0": "Link coarse screen",
+      "process1": "Link fine screen",
+      "machine0": "Coarse screen",
+      "machine1": "Fine screen",
+      "ship0": "Open road bay",
+      "ship1": "Open rail bay",
+      "dock0": "Road bay",
+      "dock1": "Rail bay",
+      "first": "Tap Start loader.",
+      "confirm": "Stone is on the belt.",
+      "next": "Tap Link coarse screen.",
+      "openingDone": "The screen is making gravel.",
+      "third": "Tap Open road bay.",
+      "thirdDone": "Gravel is on its way."
+    },
+    "zh-CN": {
+      "title": "回坡采石场",
+      "subtitle": "末班货车天黑就走。",
+      "feedStart": "开装料机",
+      "feedStop": "停装料机",
+      "process0": "接粗筛",
+      "process1": "接细筛",
+      "machine0": "粗筛",
+      "machine1": "细筛",
+      "ship0": "开公路货位",
+      "ship1": "开铁路货位",
+      "dock0": "公路货位",
+      "dock1": "铁路货位",
+      "first": "点装料机开工。",
+      "confirm": "石料上带了。",
+      "next": "点粗筛接上输送带。",
+      "openingDone": "粗筛开始筛石。",
+      "third": "点公路货位发车。",
+      "thirdDone": "碎石已经上路。"
+    }
+  }
+}

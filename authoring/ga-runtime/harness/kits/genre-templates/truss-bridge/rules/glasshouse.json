@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "family": "truss-bridge",
+  "domain": "Greenhouse rack trusses under asymmetric water and seedling loads",
+  "bayLength": 3,
+  "deckLoad": 3.5,
+  "testStep": 0.75,
+  "sizingReserve": 1.15,
+  "loadJitter": 0.08,
+  "budgetJitter": 0.04,
+  "pressureScale": 1200,
+  "daylight": {
+    "perSlot": 2,
+    "extra": 10
+  },
+  "browserTier": 2,
+  "tutorialSlots": [
+    2,
+    3
+  ],
+  "materials": {
+    "timber": {
+      "cost": 4,
+      "tension": 50,
+      "crush": 70,
+      "ei": 80,
+      "ea": 105000,
+      "tensionOnly": false
+    },
+    "steel": {
+      "cost": 9,
+      "tension": 145,
+      "crush": 157,
+      "ei": 515,
+      "ea": 335000,
+      "tensionOnly": false
+    },
+    "cable": {
+      "cost": 2,
+      "tension": 100,
+      "crush": 0,
+      "ei": 0,
+      "ea": 125000,
+      "tensionOnly": true
+    }
+  },
+  "trucks": {
+    "trays": {
+      "axles": [
+        0.48,
+        0.52
+      ],
+      "spacing": 1.5,
+      "weight": 24
+    },
+    "irrigation": {
+      "axles": [
+        0.3,
+        0.7
+      ],
+      "spacing": 2.25,
+      "weight": 39
+    },
+    "fruit": {
+      "axles": [
+        0.38,
+        0.62
+      ],
+      "spacing": 3,
+      "weight": 59
+    }
+  },
+  "sites": [
+    {
+      "id": "seed-bench",
+      "bays": 2,
+      "h": 2.5,
+      "truck": "trays",
+      "tools": [
+        "timber"
+      ],
+      "margin": 1.4,
+      "pier": 0,
+      "practiceAttempts": 3,
+      "lockedKinds": [
+        "bottom"
+      ]
+    },
+    {
+      "id": "mist-aisle",
+      "bays": 3,
+      "h": 2.8,
+      "truck": "irrigation",
+      "tools": [
+        "timber",
+        "cable"
+      ],
+      "margin": 1.35,
+      "pier": 0,
+      "practiceAttempts": 0,
+      "lockedKinds": []
+    },
+    {
+      "id": "orchid-bay",
+      "bays": 4,
+      "h": 3.1,
+      "truck": "irrigation",
+      "tools": [
+        "timber",
+        "steel",
+        "cable"
+      ],
+      "margin": 1.23,
+      "pier": 0,
+      "practiceAttempts": 0,
+      "lockedKinds": []
+    },
+    {
+      "id": "canopy-rail",
+      "bays": 5,
+      "h": 3.2,
+      "truck": "fruit",
+      "tools": [
+        "timber",
+        "steel",
+        "cable"
+      ],
+      "margin": 1.28,
+      "pier": 2,
+      "practiceAttempts": 0,
+      "lockedKinds": []
+    }
+  ],
+  "difficulties": [
+    {
+      "sites": [
+        0,
+        1
+      ],
+      "prebuilt": 0.85,
+      "budget": 1.8,
+      "load": 0.85,
+      "trucks": 4
+    },
+    {
+      "sites": [
+        0,
+        1,
+        2
+      ],
+      "prebuilt": 0.35,
+      "budget": 1.2,
+      "load": 1,
+      "trucks": 3
+    },
+    {
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "prebuilt": 0,
+      "budget": 1,
+      "load": 1,
+      "trucks": 3
+    },
+    {
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "prebuilt": 0,
+      "budget": 0.92,
+      "load": 1.1,
+      "trucks": 2
+    }
+  ],
+  "pressureTurns": [
+    0,
+    12,
+    28,
+    42
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/action.md": {
+      "Input and movement": 18,
+      "Encounter and counterplay": 18,
+      "Camera and readability": 16,
+      "Feel probes": 16
+    }
+  },
+  "data": [
+    {
+      "path": "design/feel-tuning.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "lever": "text",
+        "targetMs": "positive",
+        "observedMs": "nonnegative",
+        "probe": "text",
+        "reducedMotion": "text"
+      },
+      "uniqueBy": "id"
+    },
+    {
+      "path": "game/data/matchups.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "role": "text",
+        "space": "text",
+        "telegraph": "text",
+        "responseWindowMs": "positive",
+        "counterplay": "text"
+      },
+      "uniqueBy": "id"
+    }
+  ],
+  "files": []
+}

@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "packet",
+      "next": [
+        "license"
+      ]
+    },
+    {
+      "id": "license",
+      "next": [
+        "promise"
+      ]
+    },
+    {
+      "id": "promise",
+      "next": [
+        "call"
+      ],
+      "effects": "Write creator/editor/none to promise."
+    },
+    {
+      "id": "call",
+      "next": [
+        "copy"
+      ]
+    },
+    {
+      "id": "copy",
+      "next": [
+        "file"
+      ]
+    },
+    {
+      "id": "file",
+      "next": [
+        "carry"
+      ]
+    },
+    {
+      "id": "carry",
+      "next": [
+        "shape"
+      ]
+    },
+    {
+      "id": "shape",
+      "next": [
+        "credit"
+      ],
+      "effects": "Set whether the feature is adapted."
+    },
+    {
+      "id": "credit",
+      "next": [
+        "terms"
+      ],
+      "effects": "Set whether the supplied credit block is present."
+    },
+    {
+      "id": "terms",
+      "next": [
+        "audience"
+      ],
+      "effects": "Set whether the adaptation uses BY-SA."
+    },
+    {
+      "id": "audience",
+      "next": [
+        "proof"
+      ],
+      "effects": "Set whether the proposed release is for profit."
+    },
+    {
+      "id": "proof",
+      "next": [
+        "side-room",
+        "front-desk"
+      ],
+      "conditions": {
+        "side-room": "Creator promise and enough trust to match the seeded schedule.",
+        "front-desk": "Every other history."
+      }
+    },
+    {
+      "id": "side-room",
+      "next": [
+        "repair"
+      ],
+      "effects": "Pick up permission or recruit the creator."
+    },
+    {
+      "id": "front-desk",
+      "next": [
+        "repair"
+      ],
+      "effects": "Reserve a handoff or promote the event."
+    },
+    {
+      "id": "repair",
+      "next": [
+        "mount"
+      ]
+    },
+    {
+      "id": "mount",
+      "next": [
+        "crew"
+      ]
+    },
+    {
+      "id": "crew",
+      "next": [
+        "check"
+      ]
+    },
+    {
+      "id": "check",
+      "next": [
+        "size"
+      ]
+    },
+    {
+      "id": "size",
+      "next": [
+        "sign"
+      ]
+    },
+    {
+      "id": "sign",
+      "next": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "delivery",
+      "next": [
+        "release"
+      ],
+      "effects": "Debit travel minutes and resolve handoff."
+    },
+    {
+      "id": "release",
+      "next": [
+        "feature",
+        "alternate",
+        "house",
+        "rights",
+        "attribution",
+        "late",
+        "quiet",
+        "hold"
+      ]
+    },
+    {
+      "id": "feature",
+      "terminal": true
+    },
+    {
+      "id": "alternate",
+      "terminal": true
+    },
+    {
+      "id": "house",
+      "terminal": true
+    },
+    {
+      "id": "rights",
+      "terminal": true
+    },
+    {
+      "id": "attribution",
+      "terminal": true
+    },
+    {
+      "id": "late",
+      "terminal": true
+    },
+    {
+      "id": "quiet",
+      "terminal": true
+    },
+    {
+      "id": "hold",
+      "terminal": true
+    }
+  ]
+}

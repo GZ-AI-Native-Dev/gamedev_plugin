@@ -1,0 +1,62 @@
+{
+  "id": "night-edition",
+  "world": "print finishing",
+  "pack": "bold-comic",
+  "art": {
+    "site": "print"
+  },
+  "knowledge": {
+    "source": {
+      "id": "print-process",
+      "publisher": "HEIDELBERG",
+      "version": "Stahlfolder TX 96 product documentation, accessed 2026-12-03",
+      "url": "https://www.heidelberg.com/global/en/print_and_packaging/finishing/folding/folding_machines/stahlfolder_tx/product_information_57/stahlfolder_tx_folding_systems.jsp",
+      "scope": "public",
+      "summary": "Printed sheets are fed to folding units and compiled into piles on a finite delivery table before collection."
+    },
+    "section": "Equipment 1, 3 and 9 (Feeder, Folding units, Delivery)",
+    "boundary": "Printed sheets enter ready to fold. Each lot represents a stack specified by the buyer. Setup toll, pack volumes and speed tiers are invented game values."
+  },
+  "locales": {
+    "en": {
+      "title": "Night Edition",
+      "subtitle": "The vans leave when the city wakes.",
+      "feedStart": "Start sheet feed",
+      "feedStop": "Stop sheet feed",
+      "process0": "Link short fold",
+      "process1": "Link long fold",
+      "machine0": "Short fold",
+      "machine1": "Long fold",
+      "ship0": "Open stand van",
+      "ship1": "Open post van",
+      "dock0": "Stand van",
+      "dock1": "Post van",
+      "first": "Tap Start sheet feed.",
+      "confirm": "Sheets are on the belt.",
+      "next": "Tap Link short fold.",
+      "openingDone": "The fold line is stacking copies.",
+      "third": "Tap Open stand van.",
+      "thirdDone": "The first stack is on the van."
+    },
+    "zh-CN": {
+      "title": "夜版赶印",
+      "subtitle": "天亮前，发货车就走。",
+      "feedStart": "开送纸机",
+      "feedStop": "停送纸机",
+      "process0": "接短折线",
+      "process1": "接长折线",
+      "machine0": "短折线",
+      "machine1": "长折线",
+      "ship0": "开报摊车",
+      "ship1": "开邮局车",
+      "dock0": "报摊车",
+      "dock1": "邮局车",
+      "first": "点送纸机上纸。",
+      "confirm": "纸张上带了。",
+      "next": "点短折线接上输送带。",
+      "openingDone": "折好的报纸开始成摞。",
+      "third": "点报摊车装货。",
+      "thirdDone": "第一摞已经装车。"
+    }
+  }
+}

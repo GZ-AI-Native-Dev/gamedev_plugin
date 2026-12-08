@@ -1,0 +1,58 @@
+{
+  "rounds": 54,
+  "beats": [
+    8,
+    21
+  ],
+  "browserTier": 1,
+  "targets": [
+    2,
+    3,
+    4
+  ],
+  "sites": [
+    0,
+    1
+  ],
+  "shelter": [
+    1,
+    0
+  ],
+  "sizeBase": [
+    14,
+    27
+  ],
+  "distances": [
+    2,
+    3
+  ],
+  "lineLimit": [
+    103,
+    76,
+    69
+  ],
+  "startTension": [
+    31,
+    36
+  ],
+  "fights": [
+    [
+      38,
+      -9,
+      -6
+    ],
+    [
+      40,
+      -12,
+      27,
+      -11
+    ],
+    [
+      -7,
+      39,
+      -12,
+      -7
+    ]
+  ],
+  "loanerTicks": 49
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./view.css">
+    <script src="./ga-kernel.js"></script>
+    <script src="./rules.js"></script>
+    <script type="module" src="./view.js"></script>
+  </head>
+  <body>
+    <main id="stage" data-ga-world data-ga-art-stage>
+      <canvas id="bakery" aria-hidden="true"></canvas>
+      <header data-ga-hud>
+        <div id="sign"><h1></h1><p id="room"></p></div>
+        <nav>
+          <button id="save" type="button"></button>
+          <button id="load" type="button" disabled></button>
+          <button id="lang" data-ga-locale-switch type="button"></button>
+        </nav>
+      </header>
+      <output id="clock" data-ga-meter></output>
+      <div id="hotspots"></div>
+      <aside id="speech" aria-live="polite" hidden>
+        <strong id="speaker"></strong>
+        <span data-ga-life-line></span>
+        <button type="button" data-ga-dialogue-next>›</button>
+        <button type="button" data-ga-dialogue-skip>×</button>
+      </aside>
+      <div id="result" hidden><strong></strong><button type="button"></button></div>
+      <output id="notice" role="status"></output>
+    </main>
+  </body>
+</html>

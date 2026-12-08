@@ -1,0 +1,7 @@
+{
+  "eastTitle": "The east pier", "eastGoal": "Take the boat to the east pier.",
+  "bayTitle": "Sheltered bay", "bayGoal": "Find a crossing to the cove.",
+  "lastTitle": "Last boat home", "lastGoal": "Follow the channel to the far landing.",
+  "boathouse": "Boathouse", "buoy": "Channel buoy", "jetty": "East pier", "cove": "Cove", "light": "Light tower",
+  "point": "Point {n}", "location": "At {place}", "sail": "Sail to {place}", "arrived": "Safely moored", "retry": "Sail again"
+}

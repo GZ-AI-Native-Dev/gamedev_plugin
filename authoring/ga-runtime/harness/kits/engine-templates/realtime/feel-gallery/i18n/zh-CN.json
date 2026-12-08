@@ -1,0 +1,15 @@
+{
+  "title": "铸钟接力",
+  "prompt": "钟亮时敲一下，再接一锤可敲出双响。",
+  "stage": "敲钟人落锤，扶钟人稳住钟身，运料工在下方运送金属。",
+  "enhanced": "有冲击效果",
+  "plain": "无冲击效果",
+  "play": "开工",
+  "replay": "看一局",
+  "strike": "敲钟 · 空格",
+  "echo": "接锤 · E",
+  "ready": "至少敲响 {target} 次。",
+  "score": "{count} / {target} 响",
+  "won": "敲响 {count} 次，顺利收工。",
+  "lost": "敲响 {count} 次，目标是 {target} 响。"
+}

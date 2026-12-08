@@ -1,0 +1,115 @@
+{
+  "id": "night-press",
+  "world": "Third Shift inland letterpress shop",
+  "pack": "monochrome-dither",
+  "art": {
+    "scene": "print-room",
+    "symbols": [
+      "■",
+      "⊡",
+      "▦",
+      "✕",
+      "◫"
+    ]
+  },
+  "locales": {
+    "en": {
+      "title": "Night Press",
+      "subtitle": "Third Shift press ledger",
+      "place": "Third Shift",
+      "outcomes": [
+        "Clean pull",
+        "Light ink",
+        "Ink spread",
+        "Smudged run",
+        "Ghost print"
+      ],
+      "clues": [
+        [
+          "Ragged type",
+          "Solid type",
+          "Double edge",
+          "Pale type",
+          "Dragged line"
+        ],
+        [
+          "Dragging roller",
+          "Slack roller",
+          "Repeating bite",
+          "Steady roller",
+          "Heavy roller"
+        ],
+        [
+          "Clean proof",
+          "Smeared proof",
+          "Offset proof",
+          "Pale proof",
+          "Bleeding proof"
+        ]
+      ],
+      "channels": [
+        "Proof strip",
+        "Roller",
+        "Feeder desk"
+      ],
+      "measure": "Roller pressure",
+      "rivalName": "Mo",
+      "events": [
+        "Theatre bills",
+        "Rail handbills",
+        "Poetry sheets",
+        "Sunday edition"
+      ],
+      "bark": "“Same pull as the last batch. That’s my call.”"
+    },
+    "zh-CN": {
+      "title": "深夜压印",
+      "subtitle": "三更印坊的机台日志",
+      "place": "三更印坊",
+      "outcomes": [
+        "印迹干净",
+        "墨色偏淡",
+        "墨迹洇开",
+        "批量拖墨",
+        "重影"
+      ],
+      "clues": [
+        [
+          "字边毛糙",
+          "字面实",
+          "轮廓重叠",
+          "字色浅",
+          "线条被拖长"
+        ],
+        [
+          "墨辊拖滞",
+          "墨辊松",
+          "重复啮合",
+          "墨辊匀速",
+          "墨辊偏重"
+        ],
+        [
+          "试印清楚",
+          "试印拖墨",
+          "试印错位",
+          "试印偏淡",
+          "试印洇墨"
+        ]
+      ],
+      "channels": [
+        "试印条",
+        "墨辊",
+        "供纸台"
+      ],
+      "measure": "墨辊压力",
+      "rivalName": "阿墨",
+      "events": [
+        "剧院海报",
+        "车站传单",
+        "诗页",
+        "周日特刊"
+      ],
+      "bark": "「我押这一批跟上一批一样。」"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title></title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<main id="shop">
+  <canvas id="stage" data-ga-world></canvas>
+  <header id="fascia">
+    <h1></h1>
+    <div id="hours" aria-live="polite"></div>
+  </header>
+  <div id="actions"></div>
+  <div id="coach" aria-live="polite" aria-atomic="true"></div>
+  <div id="receipt" role="status"></div>
+  <footer>
+    <button id="match" type="button" hidden></button>
+    <button id="watch" type="button" hidden></button>
+    <button id="restart" type="button" hidden></button>
+    <button id="leaveReplay" type="button" hidden></button>
+    <button id="pause" type="button" hidden></button>
+    <button id="next" type="button" hidden></button>
+    <output id="rating" hidden></output>
+  </footer>
+</main>
+<script src="ga-kernel.js"></script>
+<script src="rules.js"></script>
+<script type="module" src="main.js"></script>
+</html>

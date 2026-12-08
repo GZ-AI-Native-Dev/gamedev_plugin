@@ -1,0 +1,5 @@
+#room { background: var(--ga-sky); }
+#identity h1 { background: var(--ga-on-accent); padding: var(--ga-space-xs) var(--ga-space-md); box-shadow: var(--ga-shadow); transform: rotate(-3deg); }
+#score { transform: rotate(3deg); }
+#tools p { border: var(--ga-border) solid var(--ga-ink); }
+.target span { transform: skew(-6deg); }

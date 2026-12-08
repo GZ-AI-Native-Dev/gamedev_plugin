@@ -1,0 +1,8 @@
+{
+  "pivot": [0, 0],
+  "frames": [
+    { "name": "terrain-center", "rect": [32, 32, 32, 32] },
+    { "name": "terrain-edge-left", "rect": [0, 32, 32, 32] },
+    { "name": "terrain-edge-right", "rect": [64, 32, 32, 32] }
+  ]
+}

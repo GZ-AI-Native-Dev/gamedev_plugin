@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "goal": "Build a stable load path, choose stock for push and pull, and survive every sampled load position.",
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Close load-bearing triangles between the pinned joints and supports.",
+      "misconception": "Heavy members will stop an unbraced panel from folding.",
+      "source": "Engineering Statics §6.3, https://engineeringstatics.org/Chapter_06-trusses.html",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "A rank-deficient stiffness matrix is a mechanism in this pin-jointed model. Other truss families can use different joint and support layouts.",
+      "verification": "template.test.mjs adds a diagonal to the same rectangular panel under load.",
+      "dependsOn": [],
+      "sourceId": "trusses",
+      "section": "§6.3.4 Simple Trusses"
+    },
+    {
+      "id": "K2",
+      "kind": "fact",
+      "statement": "Axial forces and applied loads balance at each free joint.",
+      "misconception": "Every rod carries the load in the same direction.",
+      "source": "Engineering Statics §6.4, https://engineeringstatics.org/method-of-joints.html",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "Linear elastic, small displacement, planar pin joints. Two axles share their weight between adjacent deck joints, superposed on fixed deck weight.",
+      "verification": "template.test.mjs compares signed forces with a hand-solved symmetric triangle and checks axle-load conservation.",
+      "dependsOn": [],
+      "sourceId": "joint-forces",
+      "section": "§6.4 Method of Joints"
+    },
+    {
+      "id": "K3",
+      "kind": "skill",
+      "statement": "Fit flexible ties where they are pulled. A pushed tie goes slack.",
+      "misconception": "A strong tie is interchangeable with a rigid compression brace.",
+      "source": "Engineering Statics §6.4 and author rule table v1, https://engineeringstatics.org/method-of-joints.html",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "A tie has axial stiffness only while taut. The model omits sag, pretension and friction.",
+      "verification": "template.test.mjs replaces a pushed end brace with a tie in the same load case.",
+      "dependsOn": [
+        "K2"
+      ],
+      "sourceId": "load-cases",
+      "section": "materials.cable"
+    },
+    {
+      "id": "K4",
+      "kind": "skill",
+      "statement": "Long compression members can buckle at π²EI/L².",
+      "misconception": "A long brace can carry the same compression as a short piece of the same stock.",
+      "source": "MIT OpenCourseWare 2.080J lecture 9, https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/resources/mit2_080jf13_lecture9/",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "Pin-ended Euler capacity capped at the stock's crush limit. Section stiffnesses use the fictional author rule table v1.",
+      "verification": "template.test.mjs doubles the length in the Euler-controlled regime and runs a weaker-EI counterfactual.",
+      "dependsOn": [
+        "K2"
+      ],
+      "sourceId": "euler",
+      "section": "Stability of Elastic Structures, Euler load"
+    },
+    {
+      "id": "K5",
+      "kind": "skill",
+      "statement": "Choose members that stay within tensile and compression limits across the whole drive.",
+      "misconception": "If the load can start onto the bridge, it can finish the crossing.",
+      "source": "Author rule table v1 (game/data/rules.json), with equilibrium as in K2.",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "The sampled quasi-static test stops at the first instability, snap, crush or buckle. No inertia, material fatigue or dynamic impact feeds back into the solve.",
+      "verification": "template.test.mjs replays a fixed design with two axle loads and observes the change in outcome.",
+      "dependsOn": [
+        "K2",
+        "K3",
+        "K4"
+      ],
+      "sourceId": "load-cases",
+      "section": "materials, trucks and testStep"
+    },
+    {
+      "id": "K6",
+      "kind": "skill",
+      "statement": "Read the force reversal beside an interior support before replacing deck bars with ties.",
+      "misconception": "The lower chord is always in tension.",
+      "source": "Author rule table v1 (game/data/rules.json), with equilibrium as in K2.",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "A continuous truss can put the lower chord into compression near a pier. The effect depends on load position and member stiffness.",
+      "verification": "template.test.mjs checks that adding a pier changes the signed force at the adjacent deck chord.",
+      "dependsOn": [
+        "K2",
+        "K3"
+      ],
+      "sourceId": "load-cases",
+      "section": "sites[].pier"
+    }
+  ]
+}

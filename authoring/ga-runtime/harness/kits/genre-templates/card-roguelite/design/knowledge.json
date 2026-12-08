@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "The right tool addresses the announced hazard and prevents its counterstrike.",
+      "misconception": "Using another tool in that same window leaves the hazard free to push back.",
+      "source": "Package game/data/domain.source.txt and game/data/rules.json. The simulation uses discrete, simplified units.",
+      "accuracy": "simplified",
+      "dependsOn": []
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "id": "courtyard-reel",
+  "world": "community film exhibition",
+  "pack": "cozy-pixel",
+  "art": {
+    "room": "cinema"
+  },
+  "licence": "BY-NC",
+  "accuracy": "Free nonprofit screenings and explicitly for-profit screenings are stipulated cases. The model does not classify donations, break-even charges or other ambiguous contexts.",
+  "locales": {
+    "en": {
+      "title": "Courtyard Reel",
+      "subtitle": "Mulberry Court",
+      "goal": "Screen the film tonight.",
+      "names": [
+        "Jo",
+        "Tess",
+        "You"
+      ],
+      "licence": "BY-NC 4.0 · For-profit shows need consent.",
+      "first": "Open the film tin.",
+      "next": "Read Jo’s screening slip.",
+      "feature": "The courtyard lights up",
+      "alternate": "The short takes the screen",
+      "house": "House film on screen",
+      "reasonRights": "The for-profit screening lacked Jo’s signed permission.",
+      "beats": {
+        "packet": {
+          "cue": "Jo filmed the roof gardens.",
+          "left": "Open film tin",
+          "right": "Leave it"
+        },
+        "license": {
+          "cue": "A screening slip is tucked inside the lid.",
+          "left": "Read screening slip",
+          "right": "Look away"
+        },
+        "promise": {
+          "cue": "Tess can sell a full house. Jo asks to see the plan first.",
+          "left": "Promise Jo a proof",
+          "right": "Promise Tess the slot"
+        },
+        "call": {
+          "cue": "Jo is on the stairs. The porter can bring a spare spool.",
+          "left": "Call Jo · 1 min",
+          "right": "Book the porter"
+        },
+        "copy": {
+          "cue": "The rooftop film or the spare stop-motion short.",
+          "left": "Take Jo’s film",
+          "right": "Take the stop-motion"
+        },
+        "file": {
+          "cue": "The source note makes the credit slide easier to fix.",
+          "left": "File source · 1 min",
+          "right": "Hang a poster"
+        },
+        "carry": {
+          "cue": "Jo looks through the booth window.",
+          "left": "Wave Jo inside",
+          "right": "Invite the queue"
+        },
+        "shape": {
+          "cue": "The short feature works as-is. A new trailer builds a crowd.",
+          "left": "Keep the reel whole",
+          "right": "Cut a new trailer"
+        },
+        "credit": {
+          "cue": "The credit slide goes in front of the feature.",
+          "left": "Set full credits · 1 min",
+          "right": "Keep the screen free"
+        },
+        "terms": {
+          "cue": "The old programme has room for the original agreement.",
+          "left": "Print the terms",
+          "right": "Keep house programme"
+        },
+        "audience": {
+          "cue": "The square can host a free show. Tess’s hall runs for profit.",
+          "left": "Open the free court",
+          "right": "Sell tickets for profit"
+        },
+        "proof": {
+          "cue": "There’s time to show one person the plan.",
+          "left": "Show Jo the plan",
+          "right": "Show Tess the plan"
+        },
+        "side-room": {
+          "cue": "Jo stayed to sign for this screening.",
+          "left": "Take signed permission · 2 min",
+          "right": "Ask Jo to help run"
+        },
+        "front-desk": {
+          "cue": "Jo has left. The porter can still set aside a slot.",
+          "left": "Book side slot · 1 min",
+          "right": "Advertise the show"
+        },
+        "repair": {
+          "cue": "You can still move the show into the free courtyard.",
+          "left": "Move to free court",
+          "right": "Keep the booking"
+        },
+        "mount": {
+          "cue": "There’s a house reel ready if tonight’s feature falls through.",
+          "left": "Mount this reel",
+          "right": "Load the house film"
+        },
+        "crew": {
+          "cue": "A neighbour offers to carry the reel down the stairs.",
+          "left": "Take a volunteer · 1 min",
+          "right": "Hang another poster"
+        },
+        "check": {
+          "cue": "The projector has space for the credit slide.",
+          "left": "Check the credits",
+          "right": "Play a teaser"
+        },
+        "size": {
+          "cue": "Your spare slot fits the small crowd. Open more seats for time.",
+          "left": "Use the booked slot",
+          "right": "Open seats · 2 min"
+        },
+        "sign": {
+          "cue": "Tess is locking tonight’s venue on the cue card.",
+          "left": "Sign free screening",
+          "right": "Sign for-profit show"
+        },
+        "delivery": {
+          "cue": "The stairs are full. The side door opens if someone is there.",
+          "left": "Carry it down the stairs",
+          "right": "Use the side door"
+        },
+        "release": {
+          "cue": "Tess puts a hand on the lamp switch.",
+          "left": "Show with credits",
+          "right": "Drop credits & show"
+        }
+      },
+      "life": [
+        "Tall tomatoes!",
+        "They’ll fill the whole wall.",
+        "I can hear people coming."
+      ]
+    },
+    "zh-CN": {
+      "title": "小院放映",
+      "subtitle": "桑树小院 · 放映间",
+      "goal": "把今晚的电影放上银幕。",
+      "names": [
+        "小乔",
+        "苔丝",
+        "你"
+      ],
+      "licence": "BY-NC 4.0 · 营利放映另签许可。",
+      "first": "打开胶卷盒。",
+      "next": "读小乔的放映单。",
+      "feature": "小院亮起来了",
+      "alternate": "替补短片登场",
+      "house": "自制片上幕",
+      "reasonRights": "营利放映缺少小乔另签的许可。",
+      "beats": {
+        "packet": {
+          "cue": "小乔拍的屋顶菜园刚送到。",
+          "left": "打开胶卷盒",
+          "right": "先放着"
+        },
+        "license": {
+          "cue": "铁盒盖里夹着一张放映单。",
+          "left": "读放映单",
+          "right": "先放着"
+        },
+        "promise": {
+          "cue": "苔丝说能卖满场，小乔想先看安排。",
+          "left": "答应给小乔看",
+          "right": "答应苔丝留档"
+        },
+        "call": {
+          "cue": "小乔还在楼梯口，门房能帮你拿备用卷轴。",
+          "left": "叫小乔 · 1 分钟",
+          "right": "预订门房"
+        },
+        "copy": {
+          "cue": "可以放屋顶影片，也能放替补定格短片。",
+          "left": "取小乔的片",
+          "right": "取定格短片"
+        },
+        "file": {
+          "cue": "先存好来源，后面补署名会省事。",
+          "left": "存档 · 1 分钟",
+          "right": "挂海报"
+        },
+        "carry": {
+          "cue": "小乔从机房的窗户往里看。",
+          "left": "请小乔进来",
+          "right": "招呼排队的人"
+        },
+        "shape": {
+          "cue": "原片可以直接上。新剪的预告更能拉观众。",
+          "left": "保留整卷",
+          "right": "剪新预告"
+        },
+        "credit": {
+          "cue": "主片前面可以加一张完整署名。",
+          "left": "插署名 · 1 分钟",
+          "right": "留出银幕"
+        },
+        "terms": {
+          "cue": "旧节目单还有位置写上原授权。",
+          "left": "印上条款",
+          "right": "留用自家节目单"
+        },
+        "audience": {
+          "cue": "小院可以免费放，苔丝的厅靠售票营利。",
+          "left": "在小院免费看",
+          "right": "售票营利放映"
+        },
+        "proof": {
+          "cue": "现在只够给一个人看放映计划。",
+          "left": "给小乔看",
+          "right": "给苔丝看"
+        },
+        "side-room": {
+          "cue": "小乔留下来，签了这场的许可。",
+          "left": "拿许可 · 2 分钟",
+          "right": "请小乔当跑腿"
+        },
+        "front-desk": {
+          "cue": "小乔已经走了，门房还能留一个档。",
+          "left": "留侧门档期 · 1 分钟",
+          "right": "打放映广告"
+        },
+        "repair": {
+          "cue": "还来得及把放映移到免费小院。",
+          "left": "移到免费小院",
+          "right": "保留原档期"
+        },
+        "mount": {
+          "cue": "主片要是放不成，还有一卷自制片。",
+          "left": "装上当前胶卷",
+          "right": "换自制片"
+        },
+        "crew": {
+          "cue": "邻居愿意帮忙抱着卷轴下楼。",
+          "left": "叫志愿者 · 1 分钟",
+          "right": "再挂张海报"
+        },
+        "check": {
+          "cue": "放映机还能插一张署名页。",
+          "left": "查署名",
+          "right": "放个预告"
+        },
+        "size": {
+          "cue": "预留场地只能坐一小群人，加座要花时间。",
+          "left": "用预留档期",
+          "right": "加座 · 2 分钟"
+        },
+        "sign": {
+          "cue": "苔丝正要在放映单上定下场地。",
+          "left": "签非营利放映",
+          "right": "签营利放映"
+        },
+        "delivery": {
+          "cue": "楼梯挤满了，侧门得有人接才能开。",
+          "left": "抱着胶片下楼",
+          "right": "从侧门送入"
+        },
+        "release": {
+          "cue": "苔丝把手放在灯掣上。",
+          "left": "保留署名开映",
+          "right": "去掉署名开映"
+        }
+      },
+      "life": [
+        "番茄比我还高。",
+        "上墙就更高了。",
+        "我听见有人来了。"
+      ]
+    }
+  }
+}

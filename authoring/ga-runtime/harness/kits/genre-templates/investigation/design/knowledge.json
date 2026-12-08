@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Two records derived from the same event strip do not independently corroborate its cause.",
+      "misconception": "File the log derived from the event strip as independent evidence.",
+      "sourceId": "prov-dm",
+      "section": "§§2.1.2 and 5.2.1, Derivation",
+      "boundary": "simplified",
+      "boundaryNote": "Each log either reports direct field measurements or derives its numbers from the event strip. Cases with mixed provenance are outside this cabinet.",
+      "verification": "File an in-window cause with the derived log and verify rejection. File the measured cause with the source-verified log and verify acceptance.",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "kind": "skill",
+      "statement": "Put trace timestamps on the same clock, then admit only triggers that precede the event by the equipment's stated delay.",
+      "misconception": "Treat local timestamps as if they were already on the reference clock.",
+      "sourceId": "ntp-4",
+      "section": "§5, Implementation Model: relative clock offsets; relay inquiry operating card § Acceptance windows",
+      "boundary": "simplified",
+      "boundaryNote": "The clock check supplies an exact signed offset with no jitter, drift or uncertainty. The relay inquiry operating card specifies inclusive delays for the fictional equipment.",
+      "verification": "With the same case and accusation, using an incorrect clock offset can reverse the verdict. Both ends of the stated delay window admit a candidate; a lead of zero or a value just outside does not.",
+      "dependsOn": ["K1"]
+    }
+  ]
+}

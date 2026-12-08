@@ -1,0 +1,11 @@
+{
+  "id": "perf-over",
+  "title": "Over-budget performance fixture",
+  "knowledgeGoal": "Exercise the slow opening and expensive effect.",
+  "genre": "Action",
+  "engine": "3d",
+  "version": "0.1.0",
+  "entry": "game/index.html",
+  "look": { "dimension": "3d" },
+  "perf": { "firstFrameMark": true, "actions": ["storm"] }
+}

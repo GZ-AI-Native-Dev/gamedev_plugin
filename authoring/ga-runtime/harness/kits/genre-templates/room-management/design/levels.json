@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "Complete the steps of an order in sequence before the deadline."
+      ],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Sequence service operations while work consumes the shift budget."
+    },
+    {
+      "id": "rush",
+      "kind": "practise",
+      "intendedDifficulty": 1,
+      "newConcepts": [],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Sequence service operations while work consumes the shift budget."
+    },
+    {
+      "id": "closing",
+      "kind": "climax",
+      "intendedDifficulty": 3,
+      "newConcepts": [],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Sequence service operations while work consumes the shift budget."
+    }
+  ],
+  "sessionMinutes": 10
+}

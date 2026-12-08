@@ -1,0 +1,23 @@
+{
+  "id": "sluice-fixture",
+  "version": "1.0.0",
+  "title": "Sluice fixture",
+  "genre": "simulation",
+  "knowledgeGoal": "Route water by reading a visible gauge.",
+  "entry": "game/index.html",
+  "playtest": { "maxSteps": 3 },
+  "baselines": { "informed": "agents/gauge.mjs" },
+  "env": {
+    "version": 1,
+    "observationSpace": { "type": "object", "properties": { "gauge": { "enum": ["a", "b", "c", "d"] } } },
+    "actionSpace": { "a": {}, "b": {}, "c": {}, "d": {} },
+    "seats": { "mode": "simultaneous", "ids": ["north", "south"] },
+    "tasks": {
+      "difficulties": [1, 2, 3],
+      "defaultDifficulty": 2,
+      "scenarios": ["solo", "paired"],
+      "splits": { "train": { "from": 1000, "to": 1099 }, "heldout": { "from": 2000, "to": 2099 } }
+    },
+    "capabilities": [{ "id": "water-routing", "eval": { "scenario": "solo" } }]
+  }
+}

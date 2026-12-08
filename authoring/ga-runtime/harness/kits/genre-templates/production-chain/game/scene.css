@@ -1,0 +1,79 @@
+:root { --tutorial-top: calc(var(--safe) + 55px); }
+body { background-color: var(--ga-sky); }
+#mast h1, #mast .subtitle, #mast .goal {
+  background: var(--ga-surface);
+  padding-inline: var(--ga-space-sm);
+}
+#mast h1 {
+  font-size: var(--ga-type-display);
+  letter-spacing: -.035em;
+  padding-block: var(--ga-space-xs);
+  margin-bottom: var(--ga-space-xs);
+}
+#mast .subtitle, #mast .goal { width: max-content; max-width: 100%; }
+#mast .subtitle { padding-block: var(--ga-space-xs); }
+#mast .goal { padding-block: var(--ga-space-xs); }
+#stats .measure, .annotation {
+  border: var(--ga-border) solid var(--ga-ink);
+  border-radius: var(--ga-radius-edge);
+}
+#stats .measure { background: var(--ga-surface); }
+#stats .score { border-inline-start: var(--ga-space-xs) solid var(--ga-accent); }
+#stats .measure[data-ga-level="danger"] { color: var(--ga-on-accent); background: var(--ga-danger); }
+.annotation, .target { white-space: nowrap; }
+.annotation { padding-block: var(--ga-space-xs); }
+.target { min-block-size: 44px; transition: none; }
+.target.port { padding-inline: var(--ga-space-sm); }
+.order-label { font-weight: 700; }
+.order-label[data-order-grade="0"] { border-start-start-radius: 0; border-inline-start: var(--ga-space-xs) solid var(--ga-accent); }
+.order-label[data-order-grade="1"] { border-start-start-radius: 0; border-inline-start: var(--ga-space-xs) solid var(--ga-mid); }
+.rate { font-variant-numeric: tabular-nums; }
+.clock-button { padding-inline: var(--ga-space-sm); }
+.pickup.last-pickup { border-inline-start: var(--ga-space-xs) solid var(--ga-danger); }
+#news { bottom: var(--safe); }
+/* The prompt, spotlight and toggle are independent overlays on the floor. */
+.ga-tutorial { display: contents; }
+.ga-tutorial > :not(.ga-tutorial__live) { position: fixed; z-index: 9; }
+.ga-tutorial__live { inset-inline-start: -10000px; }
+.ga-tutorial__prompt { font-size: var(--body-size); }
+#end { width: min(415px, calc(100% - 34px)); padding: var(--ga-space-sm); }
+#end :is(p,h2) { margin-bottom: var(--ga-space-xs); }
+#end #tally { margin-block: var(--ga-space-xs); }
+#end #tally .measure { padding: 0 var(--ga-space-xs); }
+#end .receipt-plot { display: block; width: 100%; height: 56px; margin: 0 0 var(--ga-space-xs); }
+#end #restart { width: 100%; text-align: center; }
+#end .recap { line-height: 1.3; }
+#end [data-ga-cause] { max-width: 100%; }
+[data-pack="cozy-pixel"] :is(.measure,.annotation) { border-radius: 0; }
+[data-pack="bold-comic"] #mast h1 { letter-spacing: -.025em; box-shadow: var(--ga-shadow); transform: skew(-3deg); }
+[data-pack="bold-comic"] #news { transform: rotate(-1deg); }
+
+@media (min-width: 680px) and (max-height: 735px) {
+  #mast h1 { font-size: var(--ga-type-title); }
+  #mast .subtitle, #mast .goal { display: inline-block; vertical-align: top; }
+}
+@media (max-width: 679px) {
+  :root { --safe: var(--ga-space-sm); --tutorial-top: var(--ga-space-sm); }
+  #mast { top: 58px; }
+  #mast h1 { font-size: var(--ga-type-title); }
+  #mast .subtitle, #mast .goal { padding-block: var(--ga-space-xs); }
+  #settings { top: calc(-58px + var(--ga-space-sm)); }
+  #settings .setting { padding-inline: var(--ga-space-sm); }
+  #stats { margin-top: var(--ga-space-xs); }
+  #stats .measure, .annotation, .target { font-size: var(--ga-type-body); }
+  .annotation { padding: var(--ga-space-xs); }
+  .target.port { min-width: 44px; }
+  .ga-tutorial__controls { left: var(--safe); right: auto; }
+  .ga-tutorial__prompt, .ga-tutorial__confirmed { font-size: var(--ga-type-body); }
+  .ga-tutorial__toggle { padding-inline: var(--ga-space-sm); }
+  #news { left: 50%; translate: -50% 0; width: max-content; bottom: var(--ga-space-xs); padding: var(--ga-space-xs) var(--ga-space-sm); }
+}
+
+@media (max-width: 679px) and (max-height: 700px) {
+  #mast { top: 48px; }
+  #settings { top: calc(-48px + var(--ga-space-xs)); }
+  #mast .subtitle, #mast .goal, #stats .measure { padding-block: 0; }
+  #mast h1 { padding-block: 0; }
+  .annotation, .target, .ga-tutorial__toggle { font-size: var(--ga-type-small); }
+  .order-label { letter-spacing: -.025em; }
+}

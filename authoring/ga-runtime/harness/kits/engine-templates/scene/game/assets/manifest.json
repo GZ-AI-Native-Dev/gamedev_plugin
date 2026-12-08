@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "assets": [],
+  "reuse": [
+    {
+      "path": "vendor/phaser-4.2.1.min.js",
+      "version": "4.2.1",
+      "licenseFile": "THIRD-PARTY-NOTICES.md",
+      "noticesFile": "THIRD-PARTY-NOTICES.md",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/phaserjs/phaser/releases/tag/v4.2.1",
+        "author": "Richard Davey and Phaser Studio Inc.",
+        "license": "MIT"
+      }
+    }
+  ]
+}

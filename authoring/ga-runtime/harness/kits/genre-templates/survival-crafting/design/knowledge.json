@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Block the current draft and insulate contact with the cold ground. Stored fuel adds heat. A night holds only when heat covers the remaining losses.",
+      "misconception": "Let another tick of daylight go by with an exposed camp, assuming it will stay warm even though forecast heat loss exceeds the available heat.",
+      "sourceId": "openstax-heat",
+      "section": "1.6 Mechanisms of Heat Transfer, Conduction and Convection",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "Losses and fuel gains are discrete and additive. Wind speeds, temperature, medical outcomes and stove safety are outside the simulation.",
+      "verification": "Replay a windy night with and without a windward screen, then vary only the mat. Check each loss term and the zero-margin threshold.",
+      "dependsOn": []
+    }
+  ]
+}

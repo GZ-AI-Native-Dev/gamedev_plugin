@@ -1,0 +1,56 @@
+{
+  "rounds": 24,
+  "browserTier": 2,
+  "targets": [
+    6,
+    11,
+    18
+  ],
+  "arms": [
+    2,
+    4,
+    6
+  ],
+  "masses": [
+    4,
+    6,
+    8
+  ],
+  "tolerances": [
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "opening": [
+    {
+      "counter": 6,
+      "load": [
+        {
+          "mass": 6,
+          "arm": 2
+        }
+      ]
+    },
+    {
+      "counter": 6,
+      "load": [
+        {
+          "mass": 12,
+          "arm": 2
+        }
+      ]
+    }
+  ]
+}

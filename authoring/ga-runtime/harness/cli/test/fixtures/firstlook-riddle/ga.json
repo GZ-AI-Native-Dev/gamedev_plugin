@@ -1,0 +1,27 @@
+{
+  "id": "firstlook-riddle",
+  "title": "开闸送货船",
+  "subtitle": "一艘小船，等你放行。",
+  "knowledgeGoal": "Operate a canal gate to pass a cargo boat.",
+  "genre": "Puzzle",
+  "entry": "game/index.html",
+  "version": "1.0.0",
+  "i18n": { "locales": ["zh-CN", "en"], "default": "zh-CN" },
+  "onboarding": { "firstAction": "raise-gate" },
+  "firstlook": {
+    "en": {
+      "about": ["Guide a cargo boat through a canal", "Guiding a cargo boat through a canal", "Canal boat delivery", "Guide a boat through a canal", "Canal navigation", "Cargo boat transport", "Canal boat navigation", "Open a canal gate for a cargo boat"],
+      "goal": ["Get the cargo boat past the gate", "Get the cargo boat through the gate", "Guide the cargo boat past the gate", "Guide the cargo boat through the gate", "Move the cargo boat through the gate"],
+      "firstAction": ["Raise the gate", "Raise the gate button", "Raise the gate on the gate", "Click Raise the gate", "The Raise the gate button"],
+      "confirmed": ["The gate is up", "The gate was raised", "The gate is raised", "The gate opened", "The gate is open", "Gate raised", "The canal gate is up"],
+      "nextAction": ["Move the boat", "Move the boat button", "Click Move the boat", "The Move the boat button"]
+    },
+    "zh-CN": {
+      "about": ["开闸送货船", "开闸让货船通过", "操控水闸让货船通过", "开水闸送货船", "开闸放行货船", "开水闸放行货船", "开闸让小船通过", "控制水闸放行货船"],
+      "goal": ["让货船通过水闸", "让货船开过水闸", "让货船驶过水闸", "开闸让货船通过"],
+      "firstAction": ["升起水闸", "升起水闸按钮", "点击升起水闸", "水闸上的升起水闸"],
+      "confirmed": ["水闸升起了", "水闸已升起", "水闸已打开", "水闸打开了", "闸门已升起"],
+      "nextAction": ["开动货船", "开动货船按钮", "点击开动货船"]
+    }
+  }
+}

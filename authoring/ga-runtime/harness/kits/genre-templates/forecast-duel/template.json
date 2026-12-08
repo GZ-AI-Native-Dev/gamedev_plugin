@@ -1,0 +1,59 @@
+{
+  "id": "forecast-duel",
+  "family": {
+    "en": "Daily forecasting duel",
+    "zh-CN": "每日预测对决"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Kiln Watch",
+        "zh-CN": "守窑人"
+      },
+      "stylePack": "ink-and-paper"
+    },
+    {
+      "id": "print-room",
+      "title": {
+        "en": "Night Press",
+        "zh-CN": "深夜压印"
+      },
+      "stylePack": "monochrome-dither"
+    },
+    {
+      "id": "tram-yard",
+      "title": {
+        "en": "Switchyard Signal",
+        "zh-CN": "岔道风向"
+      },
+      "stylePack": "flat-vector"
+    }
+  ],
+  "readme": [
+    "Daily forecasting duel (`forecast-duel`)",
+    "**Kiln Watch**, Ink & Paper. Read the firing signals, call tomorrow’s trend and glaze, and keep the commission.",
+    "**Switchyard Signal**, Flat Vector. **Night Press**, Monochrome Dither."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      192,
+      176,
+      128,
+      112
+    ],
+    "phone": [
+      2400,
+      160,
+      144,
+      112,
+      96
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "forecastFiles"
+  }
+}

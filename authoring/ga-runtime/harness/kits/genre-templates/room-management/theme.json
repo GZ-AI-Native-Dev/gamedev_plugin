@@ -1,0 +1,78 @@
+{
+  "id": "corner-bakery",
+  "world": "bakery",
+  "pack": "",
+  "locales": {
+    "en": {
+      "title": "Corner Bakery",
+      "names": [
+        "Mia",
+        "Ben",
+        "June"
+      ],
+      "objects": [
+        "Mix dough",
+        "Bake bread",
+        "Pack order"
+      ],
+      "goal": "Fill {target} orders before closing.",
+      "first": "Mix the first batch.",
+      "confirm": "Made the dough.",
+      "next": "Next, bake it."
+    },
+    "zh-CN": {
+      "title": "街角面包店",
+      "names": [
+        "米娅",
+        "本",
+        "小君"
+      ],
+      "objects": [
+        "和面",
+        "烤面包",
+        "打包"
+      ],
+      "goal": "关门前完成 {target} 单。",
+      "first": "先和一盆面。",
+      "confirm": "面团和好了。",
+      "next": "接着放进烤炉。"
+    }
+  },
+  "runCard": {
+    "en": {
+      "description": "Follow the order ticket and finish enough orders before each rush ends.",
+      "success": "Shifts passed",
+      "policies": {
+        "random": "Picks a legal move at random, including waiting.",
+        "informed": "Uses the visible ticket to choose the next workstation."
+      }
+    },
+    "zh-CN": {
+      "description": "照着订单选工位，在每轮忙碌时段结束前完成足够多的订单。",
+      "success": "达标班次",
+      "policies": {
+        "random": "随机选择一个可用动作，也可能等待。",
+        "informed": "看当前订单，选择接下来要用的工位。"
+      }
+    }
+  },
+  "art": {
+    "symbols": [
+      "◒",
+      "♨",
+      "▣"
+    ],
+    "clothes": [
+      "#a83e37",
+      "#487064",
+      "#d38436"
+    ],
+    "wall": "#dfad89",
+    "props": [
+      "bowl",
+      "oven",
+      "parcels"
+    ],
+    "headgear": "cap"
+  }
+}

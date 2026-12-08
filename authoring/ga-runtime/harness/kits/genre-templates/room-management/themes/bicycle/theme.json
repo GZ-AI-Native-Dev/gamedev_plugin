@@ -1,0 +1,60 @@
+{
+  "id": "bike-workshop",
+  "world": "bikes",
+  "pack": "textured-wash",
+  "locales": {
+    "en": {
+      "title": "Bike Workshop",
+      "names": [
+        "Sam",
+        "Rui",
+        "Nora"
+      ],
+      "objects": [
+        "Patch tire",
+        "Tune brakes",
+        "Check bike"
+      ],
+      "goal": "Finish {target} repairs before closing.",
+      "first": "Patch the flat tire.",
+      "confirm": "The tire holds air.",
+      "next": "Now tune the brakes."
+    },
+    "zh-CN": {
+      "title": "自行车修理铺",
+      "names": [
+        "小山",
+        "小芮",
+        "诺拉"
+      ],
+      "objects": [
+        "补胎",
+        "调刹车",
+        "验车"
+      ],
+      "goal": "关门前修好 {target} 辆车。",
+      "first": "先补漏气的轮胎。",
+      "confirm": "轮胎不漏气了。",
+      "next": "接着调刹车。"
+    }
+  },
+  "art": {
+    "symbols": [
+      "◉",
+      "⌁",
+      "✓"
+    ],
+    "clothes": [
+      "#a14d47",
+      "#486a65",
+      "#ba753c"
+    ],
+    "wall": "#d3b685",
+    "props": [
+      "bicycle",
+      "bicycle",
+      "rack"
+    ],
+    "headgear": "hair"
+  }
+}

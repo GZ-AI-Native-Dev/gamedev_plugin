@@ -1,0 +1,10 @@
+{
+  "id": "perf-fast",
+  "title": "Fast performance fixture",
+  "knowledgeGoal": "Exercise the normal opening and a trusted input.",
+  "genre": "Builder Sandbox",
+  "workflow": "builder-route",
+  "version": "0.1.0",
+  "entry": "game/index.html",
+  "look": { "dimension": "2d" }
+}

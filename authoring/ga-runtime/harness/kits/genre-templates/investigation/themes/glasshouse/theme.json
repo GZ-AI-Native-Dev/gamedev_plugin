@@ -1,0 +1,64 @@
+{
+  "id": "glasshouse-watch",
+  "world": "Clock reconciliation and source provenance in a greenhouse switch inquiry",
+  "pack": "textured-wash",
+  "art": {
+    "setting": "glasshouse"
+  },
+  "locales": {
+    "en": {
+      "title": "Glasshouse Watch",
+      "subtitle": "The mist came on after lockup.",
+      "goal": "Find the cause in {target} files.",
+      "objects": [
+        "Mist strip",
+        "Log A",
+        "Log B",
+        "Clock check"
+      ],
+      "names": [
+        "Hand valve",
+        "Tray float",
+        "Timer switch"
+      ],
+      "locations": [
+        "Fern row",
+        "South bay",
+        "Seed bench",
+        "Glass aisle",
+        "Herb house",
+        "Orchid room"
+      ],
+      "first": "Open the mist strip.",
+      "confirm": "Mist time pinned.",
+      "next": "Open Log A for the switch times."
+    },
+    "zh-CN": {
+      "title": "温室守夜",
+      "subtitle": "落锁以后，喷雾突然启动。",
+      "goal": "查明 {target} 份档案的起因。",
+      "objects": [
+        "喷雾纸带",
+        "档案甲",
+        "档案乙",
+        "校钟记录"
+      ],
+      "names": [
+        "手动阀",
+        "水盘浮球",
+        "定时开关"
+      ],
+      "locations": [
+        "蕨类排",
+        "南温室",
+        "育苗台",
+        "玻璃走廊",
+        "香草房",
+        "兰花室"
+      ],
+      "first": "打开喷雾纸带。",
+      "confirm": "喷雾时间已钉上。",
+      "next": "打开档案甲，找开关时间。"
+    }
+  }
+}

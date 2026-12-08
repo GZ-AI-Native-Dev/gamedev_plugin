@@ -1,0 +1,32 @@
+{
+  "rounds": 8,
+  "browserTier": 2,
+  "budgets": [
+    18,
+    14,
+    12
+  ],
+  "targets": [
+    3,
+    4,
+    6
+  ],
+  "cost": [
+    2,
+    5
+  ],
+  "length": 4,
+  "tolerances": [
+    4,
+    1,
+    0
+  ],
+  "moves": [
+    15,
+    12,
+    10
+  ],
+  "roughness": 0.31,
+  "extra": 3,
+  "reserve": 2
+}

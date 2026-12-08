@@ -1,0 +1,42 @@
+{
+  "id": "midnight-reels",
+  "world": "Archive reel retrieval",
+  "pack": "monochrome-dither",
+  "camera": "A dithered inspection scope overlooking the reel archive and its drive core.",
+  "art": {
+    "terrain": "archive",
+    "craft": "reel"
+  },
+  "locales": {
+    "en": {
+      "title": "Midnight Reels",
+      "goal": "Return reels to all {total} archive rooms.",
+      "core": "Drive core",
+      "skiff": "Reel runner",
+      "load": "film reels",
+      "stations": {
+        "origin": "Intake",
+        "relay": "Vault East",
+        "crossing": "Vault West",
+        "summit": "Projection"
+      },
+      "win": "The last reel is on the shelf.",
+      "reentry": "The runner crossed the drive field. Keep the path outside the hatched ring."
+    },
+    "zh-CN": {
+      "title": "午夜胶卷",
+      "goal": "将胶卷送到全部 {total} 间档案室。",
+      "core": "驱动芯",
+      "skiff": "运片车",
+      "load": "胶卷",
+      "stations": {
+        "origin": "收片间",
+        "relay": "东库",
+        "crossing": "西库",
+        "summit": "放映室"
+      },
+      "win": "最后一卷胶片已入库。",
+      "reentry": "运片车误入驱动区。让航线留在斜纹圈外。"
+    }
+  }
+}

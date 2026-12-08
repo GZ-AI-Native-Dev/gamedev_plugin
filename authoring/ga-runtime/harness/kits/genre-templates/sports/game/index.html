@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style-pack/entry.css" data-ga-style>
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="tutorial.css">
+  <link rel="stylesheet" href="scene.css">
+</head>
+<body>
+  <main data-ga-world data-ga-art-stage id="stage">
+    <canvas aria-hidden="true"></canvas>
+    <div id="scenery"></div>
+    <div id="objects" role="group"></div>
+    <header id="mast">
+      <div id="settings" data-ga-hud>
+        <button type="button" class="ga-button setting" data-ga-locale-switch id="locale"></button>
+        <button type="button" class="ga-button setting" id="sound"></button>
+        <button type="button" class="ga-button setting" id="pause"></button>
+      </div>
+      <h1 data-ga-copy="title"></h1>
+      <p class="venue" data-ga-copy="subtitle"></p>
+      <p class="goal" data-ga-goal></p>
+      <div id="stats" data-ga-hud="critical">
+        <div class="scoreboard">
+          <span class="team team-you ga-hud"><span class="score-mark" aria-hidden="true"></span><span data-ga-copy="teamYou"></span><b id="you"></b></span>
+          <span class="team team-rival ga-hud"><span class="score-mark" aria-hidden="true"></span><span data-ga-copy="teamRival"></span><b id="rival"></b></span>
+        </div>
+        <div class="match-line"><span id="end-number"></span><span id="hammer"></span></div>
+        <div class="match-meters">
+          <span id="energy" data-ga-meter="energy"><span data-ga-copy="stamina"></span><span class="pips" aria-hidden="true"></span></span>
+          <span id="rocks" data-ga-meter="rocks"><span data-ga-copy="rocks"></span><span class="pips" aria-hidden="true"></span></span>
+        </div>
+      </div>
+    </header>
+    <div id="news" class="ga-toast" data-ga-feedback aria-live="polite"></div>
+    <section id="end" role="dialog" aria-labelledby="end-title" hidden>
+      <div class="seal" aria-hidden="true"></div>
+      <h2 id="end-title"></h2>
+      <p class="recap"></p>
+      <p data-ga-cause></p>
+      <button type="button" class="ga-button" data-primary data-ga-ui="restart" id="restart"></button>
+    </section>
+    <section id="menu" class="ga-menu" role="dialog" aria-labelledby="pause-title" hidden>
+      <h2 id="pause-title"></h2>
+      <button type="button" class="ga-button" data-primary id="resume"></button>
+      <button type="button" class="ga-button" id="reset"></button>
+    </section>
+  </main>
+  <script src="ga-kernel.js"></script>
+  <script src="rules.js"></script>
+  <script type="module" src="shell.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "restriction": "NC",
+  "browserTier": 2,
+  "returnTrust": 4,
+  "rushMax": 3,
+  "tiers": [
+    { "minutes": 25, "target": 3, "standby": true },
+    { "minutes": 18, "target": 8, "standby": false },
+    { "minutes": 14, "target": 15, "standby": false }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "truss-bridge",
+  "family": {
+    "en": "Bridge-building physics puzzle",
+    "zh-CN": "桥梁建造物理谜题"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Kiln Crossing",
+        "zh-CN": "窑场过桥"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "glasshouse",
+      "title": {
+        "en": "Glasshouse Relay",
+        "zh-CN": "温室接力"
+      },
+      "stylePack": "bold-comic"
+    },
+    {
+      "id": "relay",
+      "title": {
+        "en": "Last Relay",
+        "zh-CN": "末班中继"
+      },
+      "stylePack": "monochrome-dither"
+    }
+  ],
+  "readme": [
+    "Bridge-building physics puzzle (`truss-bridge`)",
+    "**Kiln Crossing**, Flat Vector. Fit the truss and send a clay cart over a firing trench.",
+    "**Glasshouse Relay**, Bold Comic. **Last Relay**, Monochrome Dither."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      192,
+      176,
+      128,
+      96
+    ],
+    "phone": [
+      2400,
+      144,
+      128,
+      112,
+      72
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "trussBridgeFiles",
+    "args": [
+      "config",
+      "theme",
+      "options"
+    ]
+  }
+}

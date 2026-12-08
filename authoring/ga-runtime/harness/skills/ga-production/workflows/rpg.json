@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/rpg.md": {
+      "Role and party": 16,
+      "Quest and encounter structure": 18,
+      "Builds and progression": 18,
+      "Consequences and recovery": 14
+    }
+  },
+  "data": [
+    {
+      "path": "game/data/archetypes.json",
+      "minRows": 2,
+      "fields": {
+        "id": "id",
+        "role": "text",
+        "primaryVerb": "text",
+        "growthCurve": "text",
+        "counter": "text"
+      },
+      "uniqueBy": "id"
+    },
+    {
+      "path": "game/data/quests.json",
+      "minRows": 3,
+      "fields": {
+        "beat": "id",
+        "location": "text",
+        "objective": "text",
+        "complication": "text",
+        "reward": "text",
+        "failureState": "text"
+      },
+      "uniqueBy": "beat",
+      "coverBeats": "beat"
+    },
+    {
+      "path": "game/data/encounters.json",
+      "minRows": 2,
+      "fields": {
+        "id": "id",
+        "beat": "id",
+        "pressure": "text",
+        "counterplay": "text",
+        "reward": "text"
+      },
+      "uniqueBy": "id",
+      "references": [
+        {
+          "field": "beat",
+          "path": "design/levels.json",
+          "target": "id"
+        }
+      ]
+    }
+  ],
+  "files": []
+}

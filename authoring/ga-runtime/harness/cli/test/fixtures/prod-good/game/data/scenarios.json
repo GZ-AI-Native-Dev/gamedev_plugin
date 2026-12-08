@@ -1,0 +1,32 @@
+[
+  {
+    "beat": "ford",
+    "region": "rise",
+    "factions": [
+      "upstream",
+      "downstream"
+    ],
+    "seed": 71,
+    "victoryRule": "Pilot grain across the ford."
+  },
+  {
+    "beat": "storm",
+    "region": "fork",
+    "factions": [
+      "upstream",
+      "downstream"
+    ],
+    "seed": 71,
+    "victoryRule": "Move supplies before the surge."
+  },
+  {
+    "beat": "council",
+    "region": "delta",
+    "factions": [
+      "upstream",
+      "downstream"
+    ],
+    "seed": 71,
+    "victoryRule": "Settle the trade pact."
+  }
+]

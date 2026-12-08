@@ -1,0 +1,56 @@
+{
+  "id": "yard-derby",
+  "world": "derby",
+  "pack": "cozy-pixel",
+  "locales": {
+    "en": {
+      "title": "Yard Derby",
+      "names": [
+        "Ram",
+        "Slick turn",
+        "Blind corner",
+        "Slow climb"
+      ],
+      "objects": [
+        "Brace",
+        "Dry line",
+        "Spotter",
+        "Low gear"
+      ],
+      "goal": "Clear {target} heats to win the derby.",
+      "first": "Play Brace before the ram.",
+      "confirm": "The bumper held.",
+      "next": "Check the next move."
+    },
+    "zh-CN": {
+      "title": "车场对决",
+      "names": [
+        "冲撞",
+        "湿滑弯道",
+        "盲弯",
+        "急坡"
+      ],
+      "objects": [
+        "顶住冲撞",
+        "走干地",
+        "看路手",
+        "挂低挡"
+      ],
+      "goal": "赢下 {target} 场，拿下车场赛。",
+      "first": "冲撞前打出「顶住冲撞」。",
+      "confirm": "保险杠顶住了。",
+      "next": "看看下一招。"
+    }
+  },
+  "art": {
+    "symbols": [
+      "⟐",
+      "⤴",
+      "◉",
+      "⚙"
+    ],
+    "scenery": "stadium",
+    "actor": "car",
+    "obstacle": "car"
+  }
+}

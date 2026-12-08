@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Lantern Ferry</title>
+<style>html,body{margin:0;background:#16233f;overflow:hidden}canvas{display:block}</style></head>
+<body><canvas id="c" width="480" height="300"></canvas>
+<script>
+// Test fixture: lanterns dealt from Math.random at load; ?mode=still draws once, ?mode=blink only blinks a dot.
+const mode = new URLSearchParams(location.search).get('mode');
+const ctx = document.getElementById('c').getContext('2d');
+const lanterns = Array.from({ length: 6 }, () => ({ x: 40 + Math.random() * 400, y: 60 + Math.random() * 180, hue: Math.floor(Math.random() * 60) }));
+let boat = 0, frame = 0;
+window.blank = () => { window.stopped = true; ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, 480, 300); };
+window.stopMoving = () => { window.frozen = true; };
+function draw() {
+  if (window.stopped) return requestAnimationFrame(draw);
+  frame++;
+  if (!window.frozen) {
+    boat = (boat + 3) % 520;
+    ctx.fillStyle = '#16233f'; ctx.fillRect(0, 0, 480, 300);
+    ctx.fillStyle = '#24406b'; ctx.fillRect(0, 200, 480, 100);
+    for (const l of lanterns) { ctx.fillStyle = `hsl(${l.hue + 20} 90% 60%)`; ctx.beginPath(); ctx.arc(l.x, l.y + Math.sin((frame + l.x) / 9) * 8, 14, 0, 7); ctx.fill(); }
+    ctx.fillStyle = '#f2c14e'; ctx.fillRect(boat - 40, 210, 70, 22);
+  } else {
+    ctx.fillStyle = frame % 30 < 15 ? '#16233f' : '#f2c14e'; ctx.fillRect(470, 4, 4, 4);
+  }
+  requestAnimationFrame(draw);
+}
+draw();
+</script></body></html>

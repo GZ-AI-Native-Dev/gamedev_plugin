@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "kind": "level-catalog",
+  "levels": [
+    {
+      "id": "east-pier",
+      "kind": "teach",
+      "titleKey": "eastTitle",
+      "goalKey": "eastGoal",
+      "intendedDifficulty": 1,
+      "newConcepts": ["Follow a marked crossing"],
+      "optional": false,
+      "start": "boathouse",
+      "goal": "jetty",
+      "nodes": [
+        { "id": "boathouse", "x": 1, "y": 3 },
+        { "id": "buoy", "x": 4, "y": 2 },
+        { "id": "jetty", "x": 6, "y": 1 }
+      ],
+      "links": [
+        { "from": "boathouse", "to": "buoy" },
+        { "from": "buoy", "to": "jetty" }
+      ]
+    },
+    {
+      "id": "sheltered-bay",
+      "kind": "practise",
+      "titleKey": "bayTitle",
+      "goalKey": "bayGoal",
+      "intendedDifficulty": 2,
+      "newConcepts": ["Take a branch"],
+      "optional": false,
+      "start": "boathouse",
+      "goal": "cove",
+      "nodes": [
+        { "id": "boathouse", "x": 1, "y": 3 },
+        { "id": "buoy", "x": 3, "y": 2 },
+        { "id": "jetty", "x": 5, "y": 1 },
+        { "id": "cove", "x": 6, "y": 3 }
+      ],
+      "links": [
+        { "from": "boathouse", "to": "buoy" },
+        { "from": "buoy", "to": "jetty" },
+        { "from": "buoy", "to": "cove" },
+        { "from": "jetty", "to": "buoy" }
+      ]
+    },
+    {
+      "id": "last-boat",
+      "kind": "climax",
+      "titleKey": "lastTitle",
+      "goalKey": "lastGoal",
+      "intendedDifficulty": 4,
+      "newConcepts": [],
+      "optional": false,
+      "start": "boathouse",
+      "goal": "cove",
+      "nodes": [
+        { "id": "boathouse", "x": 0, "y": 4 },
+        { "id": "buoy", "x": 2, "y": 1 },
+        { "id": "jetty", "x": 4, "y": 3 },
+        { "id": "light", "x": 5, "y": 1 },
+        { "id": "cove", "x": 7, "y": 2 }
+      ],
+      "links": [
+        { "from": "boathouse", "to": "buoy" },
+        { "from": "buoy", "to": "jetty" },
+        { "from": "jetty", "to": "light" },
+        { "from": "jetty", "to": "buoy" },
+        { "from": "light", "to": "cove" }
+      ]
+    }
+  ]
+}

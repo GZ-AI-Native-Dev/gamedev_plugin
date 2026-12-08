@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "batch",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "rules": [
+        "K1"
+      ],
+      "newConcepts": [
+        "Size and limit"
+      ],
+      "goal": "Sort the sample pieces and reach the target."
+    }
+  ]
+}

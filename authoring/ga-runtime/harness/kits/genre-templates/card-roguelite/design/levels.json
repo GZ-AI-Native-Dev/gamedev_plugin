@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "The right tool addresses the announced hazard and prevents its counterstrike."
+      ],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Read a visible threat, preserve health, and draft useful tools for a multi-stage route."
+    },
+    {
+      "id": "ascent",
+      "kind": "practise",
+      "intendedDifficulty": 1,
+      "newConcepts": [],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Read a visible threat, preserve health, and draft useful tools for a multi-stage route."
+    },
+    {
+      "id": "finale",
+      "kind": "climax",
+      "intendedDifficulty": 3,
+      "newConcepts": [],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Read a visible threat, preserve health, and draft useful tools for a multi-stage route."
+    }
+  ],
+  "sessionMinutes": 10
+}

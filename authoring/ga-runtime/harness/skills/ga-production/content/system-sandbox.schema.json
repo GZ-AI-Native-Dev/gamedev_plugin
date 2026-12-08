@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Simulation sandbox content pack",
+  "description": "Parts, engineering parameters, budgets and workbench contracts.",
+  "type": "object",
+  "required": [
+    "version",
+    "genre",
+    "parts",
+    "contracts"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "genre": {
+      "const": "system-sandbox"
+    },
+    "seed": {
+      "$ref": "common.schema.json#/$defs/seed"
+    },
+    "parts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/part"
+      },
+      "minItems": 1
+    },
+    "contracts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/contract"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "part": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "model",
+        "ports",
+        "cost",
+        "parameters",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "model": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "ports": {
+          "$ref": "common.schema.json#/$defs/nonemptyIds"
+        },
+        "cost": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "parameters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/parameter"
+          },
+          "minItems": 1
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "parameter": {
+      "type": "object",
+      "required": [
+        "id",
+        "quantity",
+        "unit",
+        "min",
+        "nominal",
+        "max",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "quantity": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "unit": {
+          "$ref": "common.schema.json#/$defs/unit"
+        },
+        "min": {
+          "$ref": "common.schema.json#/$defs/number"
+        },
+        "nominal": {
+          "$ref": "common.schema.json#/$defs/number"
+        },
+        "max": {
+          "$ref": "common.schema.json#/$defs/number"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "contract": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "requires",
+        "availableParts",
+        "minBuild",
+        "budget",
+        "goal",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "requires": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "availableParts": {
+          "$ref": "common.schema.json#/$defs/nonemptyIds"
+        },
+        "minBuild": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/requiredPart"
+          },
+          "minItems": 1
+        },
+        "budget": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "goal": {
+          "$ref": "#/$defs/goal"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "requiredPart": {
+      "type": "object",
+      "required": [
+        "part",
+        "count"
+      ],
+      "properties": {
+        "part": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "count": {
+          "$ref": "common.schema.json#/$defs/positiveInt"
+        }
+      },
+      "additionalProperties": false
+    },
+    "goal": {
+      "type": "object",
+      "required": [
+        "metric",
+        "quantity",
+        "unit",
+        "min",
+        "max",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "metric": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "quantity": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "unit": {
+          "$ref": "common.schema.json#/$defs/unit"
+        },
+        "min": {
+          "$ref": "common.schema.json#/$defs/number"
+        },
+        "max": {
+          "$ref": "common.schema.json#/$defs/number"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+#mast h1 { color: var(--ga-ink); text-shadow: var(--ga-space-xs) var(--ga-space-xs) var(--ga-surface); }
+.annotation.intent { border: var(--ga-border) solid var(--ga-ink); box-shadow: var(--ga-shadow); font-weight: var(--ga-weight); }
+.target.playing-card { min-height: clamp(98px, 15vh, 135px); }
+.playing-card .symbol { display: block; font-size: var(--ga-type-label); margin: 0; }
+.annotation.stack { border: var(--ga-border) solid var(--ga-ink); box-shadow: var(--ga-shadow); }
+.annotation.map-title { font-size: var(--ga-type-label); }
+@media (max-width: 679px) { .playing-card { overflow-wrap: anywhere; } }
+.card-figure { display: block; width: 100%; height: 40px; }
+.card-matchup { display: block; font-size: max(var(--ga-type-small), var(--ga-type-body)); }
+.playing-card .action-sub { font-size: max(var(--ga-type-small), var(--ga-type-body)); }
+@media (max-width: 679px) {
+  .card-figure { height: 27px; }
+  .playing-card { min-block-size: 106px; }
+  .card-matchup { display: none; }
+}

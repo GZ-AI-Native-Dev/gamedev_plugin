@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "periodSeconds": 480,
+  "periods": 10,
+  "lostPerPhase": 4,
+  "saturation": 1720,
+  "cycle": {
+    "min": 40,
+    "max": 150,
+    "step": 10,
+    "initial": 60,
+    "increaseFrom": 2
+  },
+  "split": {
+    "min": 25,
+    "max": 80,
+    "step": 5,
+    "initial": 50
+  },
+  "offsetStep": 5,
+  "edits": 3,
+  "progressionSpeed": 10,
+  "metresPerUnit": 6.8,
+  "delayLimit": 50,
+  "progressionMark": 75,
+  "lanes": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "reverseRatio": 0.31,
+  "crossReverseRatio": 0.7,
+  "tiers": [
+    0.66,
+    1,
+    1.07,
+    1.13
+  ],
+  "defaultDifficulty": 2,
+  "mainDemand": [
+    1030,
+    1190,
+    1330,
+    1440,
+    1530,
+    1650,
+    1790,
+    1900,
+    2020,
+    1870
+  ],
+  "junctions": [
+    {
+      "id": "bisque",
+      "opens": 0,
+      "blocks": [
+        170,
+        154,
+        88,
+        82
+      ],
+      "link": 0,
+      "throughShare": 1,
+      "crossDemand": [
+        250,
+        300,
+        350,
+        420,
+        440,
+        420,
+        390,
+        380,
+        350,
+        325
+      ]
+    },
+    {
+      "id": "glaze",
+      "opens": 2,
+      "blocks": [
+        150,
+        172,
+        76,
+        84
+      ],
+      "link": 150,
+      "throughShare": 0.94,
+      "crossDemand": [
+        160,
+        250,
+        480,
+        595,
+        510,
+        335,
+        253,
+        250,
+        221,
+        205
+      ]
+    },
+    {
+      "id": "firing",
+      "opens": 6,
+      "blocks": [
+        180,
+        184,
+        86,
+        82
+      ],
+      "link": 180,
+      "throughShare": 0.86,
+      "crossDemand": [
+        180,
+        198,
+        224,
+        250,
+        278,
+        360,
+        486,
+        600,
+        537,
+        430
+      ]
+    }
+  ]
+}

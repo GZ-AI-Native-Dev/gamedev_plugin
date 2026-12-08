@@ -1,0 +1,5 @@
+/* A narrow annex puts its belt control on the apron below the operator's bench. */
+@media (max-width: 349px) {
+  [data-pack="cozy-pixel"] .target.lever { translate: -50% calc(-50% + var(--ga-space-lg)); }
+  [data-pack="cozy-pixel"] .ledger { margin-top: -41px; }
+}

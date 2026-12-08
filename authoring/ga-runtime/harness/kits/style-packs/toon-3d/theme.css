@@ -1,0 +1,5 @@
+.ga-button { border-radius: 1px 1px 15px 1px; }
+.ga-hud { font-style: italic; border-inline-start-width: 8px; border-inline-start-color: var(--ga-danger); }
+.ga-panel, .ga-card, .ga-menu { border-block-end: 5px solid var(--ga-mid); }
+.ga-dialogue { border-radius: 16px 16px 3px; }
+.ga-toast { border-inline-start: 7px solid var(--ga-danger); }

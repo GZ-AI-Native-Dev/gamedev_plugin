@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/run.md": {
+      "Run and reset": 16,
+      "Generation and fairness": 16,
+      "Carryover and run variety": 14
+    }
+  },
+  "data": [
+    {
+      "path": "game/data/loot.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "weight": "positive",
+        "effect": "id",
+        "power": "number"
+      },
+      "uniqueBy": "id"
+    },
+    {
+      "path": "game/data/rooms.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "beat": "id",
+        "layout": "file",
+        "threat": "nonnegativeInt",
+        "rewardPool": "ids"
+      },
+      "uniqueBy": "id",
+      "coverBeats": "beat",
+      "references": [
+        { "field": "rewardPool", "path": "game/data/loot.json", "target": "id" }
+      ]
+    },
+    {
+      "path": "design/seed-sweep.json",
+      "minRows": 3,
+      "fields": {
+        "seed": "integer",
+        "opening": "text",
+        "forks": "positiveInt",
+        "outcome": [
+          "won",
+          "lost"
+        ],
+        "steps": "positiveInt"
+      },
+      "uniqueBy": "seed",
+      "covers": {
+        "outcome": [
+          "won",
+          "lost"
+        ]
+      }
+    }
+  ],
+  "files": []
+}

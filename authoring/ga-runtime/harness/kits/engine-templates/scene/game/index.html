@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" href="data:,">
+  <script src="ga-kernel.js"></script>
+  <script src="rules.js"></script>
+  <script src="boot.js"></script>
+  <link rel="stylesheet" href="graybox.css" data-ga-graybox>
+  <link rel="stylesheet" href="style.css">
+  <title data-i18n="title"></title>
+</head>
+<body>
+  <main id="world" data-ga-world data-ga-art-stage>
+    <div id="stage"></div>
+    <div id="hotspots"></div>
+    <div class="ga-dialogue" id="bubble" aria-live="polite" hidden>
+      <canvas id="portrait" width="48" height="44" aria-hidden="true"></canvas>
+      <span id="line" data-ga-life-line></span>
+      <button type="button" class="ga-button skip-speech">×</button>
+    </div>
+    <div class="ga-toast" id="stamp" role="status" hidden></div>
+  </main>
+  <header class="ga-hud hud" data-ga-hud>
+    <div class="ga-hud nameplate">
+      <i class="emblem" aria-hidden="true"></i>
+      <h1 data-i18n="title"></h1>
+    </div>
+    <div class="dashboard">
+      <div class="ga-hud sector"><span id="counter"></span><div id="sectors" aria-hidden="true"><i></i><i></i><i></i></div></div>
+      <div class="ga-hud" id="charge" data-ga-meter></div>
+    </div>
+  </header>
+  <footer class="controls" data-ga-hud>
+    <div class="camera-controls" role="group" data-i18n-label="a11y.camera" inert>
+      <button class="ga-button" id="locate" type="button" data-i18n-label="a11y.locate"><i aria-hidden="true"></i></button>
+      <button class="ga-button" id="view" type="button" data-i18n-label="a11y.map" aria-pressed="false"><i aria-hidden="true"></i></button>
+      <button class="ga-button" id="zoom-out" type="button" data-i18n-label="a11y.zoomOut">−</button>
+      <button class="ga-button" id="zoom-in" type="button" data-i18n-label="a11y.zoomIn">+</button>
+    </div>
+    <div id="global-actions"></div>
+    <button class="ga-button" id="restart" type="button" data-ga-ui="restart" data-i18n="action.restart" hidden></button>
+  </footer>
+  <script src="i18n.js"></script>
+  <script type="module" src="main.js" async></script>
+</body>
+</html>

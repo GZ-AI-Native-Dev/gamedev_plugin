@@ -1,0 +1,1 @@
+{"hud": "Day {day}/20 · grain {grain} · field {field} · {status}", "act": {"rest": "Rest", "plant": "Plant 2", "harvest": "Harvest"}, "status": {"playing": "playing", "won": "won", "lost": "lost"}}

@@ -1,0 +1,40 @@
+body { margin: 0; min-height: 100dvh; overflow: hidden; font-variant-numeric: tabular-nums; }
+#world, #stage, #hotspots { position: fixed; inset: 0; }
+#stage { touch-action: none; cursor: grab; }
+#stage:active { cursor: grabbing; }
+#stage canvas { display: block; }
+#hotspots { pointer-events: none; }
+.hotspot { position: absolute; transform: translate(-50%, -50%); display: grid; place-items: center; padding: 0; background: transparent; border: 0; pointer-events: auto; cursor: pointer; }
+.hotspot i { position: absolute; inset: 10%; border: var(--ga-border) solid transparent; transition: inset var(--ga-fast), border-color var(--ga-fast); }
+.hotspot:is(:hover,:focus-visible) i { inset: 1%; border-color: var(--ga-accent); }
+.hotspot:focus-visible { outline: var(--ga-border) dashed var(--ga-surface); }
+.hotspot.keeper i { inset: 0 2% auto auto; width: var(--ga-space-lg); height: var(--ga-space-md); border-color: var(--ga-ink); background: var(--ga-surface); border-radius: var(--ga-radius-action); }
+.hotspot.keeper i::after { content: ''; position: absolute; inset: 25% 16%; background: repeating-linear-gradient(90deg, var(--ga-ink) 0 15%, transparent 15% 33%); }
+#bubble, #stamp { position: absolute; pointer-events: none; }
+#bubble { transform: translate(-50%, -100%); width: max-content; max-width: min(85vw,35ch); display: flex; align-items: center; gap: var(--ga-space-xs); }
+#bubble[hidden] { display: none; }
+.skip-speech { pointer-events: auto; flex: 0 0 44px; }
+#portrait { width: 42px; height: 38px; border: var(--ga-border) solid var(--ga-ink); }
+#bubble::after { content: ''; position: absolute; top: calc(100% - var(--ga-space-xs)); left: calc(50% + var(--tail, 0px) - var(--ga-space-xs)); width: var(--ga-space-sm); height: var(--ga-space-sm); background: var(--ga-surface); border: solid var(--ga-ink); border-width: 0 var(--ga-border) var(--ga-border) 0; transform: rotate(45deg); }
+#stamp { transform: translate(-50%, -50%) rotate(-7deg) scale(var(--impact, 1)); white-space: nowrap; font-size: var(--ga-type-ceremony); }
+#stamp[data-result="lost"] { transform: translate(-50%, -50%) rotate(5deg) scale(var(--impact, 1)); }
+.hud, .controls { position: fixed; left: max(var(--ga-space-sm), env(safe-area-inset-left)); right: max(var(--ga-space-sm), env(safe-area-inset-right)); display: flex; align-items: flex-start; justify-content: space-between; gap: var(--ga-space-sm); pointer-events: none; }
+.hud { top: max(var(--ga-space-sm), env(safe-area-inset-top)); }
+.controls { bottom: max(var(--ga-space-sm), env(safe-area-inset-bottom)); }
+.nameplate { display: flex; align-items: center; gap: var(--ga-space-xs); }
+h1 { margin: 0; font-size: var(--ga-type-fluid-title); }
+.emblem { width: var(--ga-space-lg); height: var(--ga-space-lg); background: var(--ga-accent); clip-path: polygon(51% 0, 100% 0, 66% 38%, 92% 38%, 11% 100%, 36% 51%, 6% 51%); }
+.dashboard, .camera-controls { display: flex; gap: var(--ga-space-xs); }
+.sector, #charge { white-space: nowrap; }
+#sectors { display: flex; gap: var(--ga-space-xs); margin-top: var(--ga-space-xs); }
+#sectors i { width: var(--ga-space-sm); height: var(--ga-space-xs); background: var(--ga-accent); opacity: .25; transform: skew(-24deg); }
+#sectors[data-active="0"] i:first-child, #sectors[data-active="1"] i:nth-child(-n + 2), #sectors[data-active="2"] i { opacity: .9; }
+#sectors[data-status="lost"] i { opacity: .31; }
+#charge::after { content: ''; display: block; width: var(--level, 100%); height: var(--ga-space-xs); margin-top: var(--ga-space-xs); background: var(--ga-accent); }
+.controls button { pointer-events: auto; }
+#locate i, #view i { display: inline-block; width: var(--ga-space-md); height: var(--ga-space-md); border: var(--ga-border) solid currentColor; }
+#locate i { border-radius: var(--ga-radius-icon); background: radial-gradient(circle, currentColor 0 24%, transparent 32%); }
+#view i { transform: rotate(-30deg) skew(26deg); background: linear-gradient(90deg, transparent 46%, currentColor 46% 54%, transparent 54%); }
+@media (max-width: 640px) {
+  .dashboard { flex-direction: column; align-items: flex-end; }
+}

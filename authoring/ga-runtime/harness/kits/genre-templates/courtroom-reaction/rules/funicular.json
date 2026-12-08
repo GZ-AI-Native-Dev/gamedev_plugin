@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "browserTier": 1,
+  "fields": {
+    "leading": {
+      "label": "Car no.",
+      "test": "exact",
+      "values": [
+        "F-11",
+        "F-12",
+        "F-23",
+        "F-30"
+      ]
+    },
+    "hearsay": {
+      "label": "Origin",
+      "test": "exact",
+      "values": [
+        "Upper",
+        "Lower",
+        "Middle"
+      ]
+    },
+    "relevance": {
+      "label": "Terminus",
+      "test": "exact",
+      "values": [
+        "Green",
+        "Loop",
+        "Arch"
+      ]
+    },
+    "speculation": {
+      "label": "Passengers",
+      "test": "maximum",
+      "values": [
+        20,
+        24,
+        28,
+        32
+      ],
+      "offsets": [
+        -2,
+        0
+      ],
+      "deviation": 1
+    },
+    "character": {
+      "label": "Track flag",
+      "test": "exact",
+      "values": [
+        "Free",
+        "Work"
+      ]
+    },
+    "expert": {
+      "label": "Clearance",
+      "test": "exact",
+      "values": [
+        "Deng",
+        "Luo",
+        "Mo"
+      ]
+    },
+    "authentication": {
+      "label": "Log ref",
+      "test": "exact",
+      "values": [
+        "L-1",
+        "L-2",
+        "L-3"
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "id": "ridge-service",
+      "thresholds": {
+        "acquit": 49,
+        "hung": 38
+      },
+      "practiceLead": 13,
+      "acts": [
+        {
+          "id": "opening",
+          "examination": "direct",
+          "grounds": [
+            "leading",
+            "hearsay",
+            "relevance"
+          ],
+          "practiceGrounds": [
+            "leading",
+            "hearsay"
+          ],
+          "turns": [
+            {
+              "id": "first-packet",
+              "fields": [
+                "leading",
+                "hearsay"
+              ]
+            },
+            {
+              "id": "crossed-ticket",
+              "fields": [
+                "hearsay",
+                "leading"
+              ],
+              "alter": "leading"
+            },
+            {
+              "id": "relief-runner",
+              "fields": [
+                "leading",
+                "hearsay"
+              ],
+              "practice": true,
+              "alter": "hearsay"
+            },
+            {
+              "id": "ordinary-handoff",
+              "fields": [
+                "leading",
+                "hearsay"
+              ],
+              "practice": true
+            },
+            {
+              "id": "wrong-dock",
+              "fields": [
+                "leading",
+                "relevance"
+              ],
+              "alter": "relevance"
+            },
+            {
+              "id": "late-label",
+              "fields": [
+                "relevance",
+                "leading"
+              ],
+              "fixed": true,
+              "alter": "leading"
+            }
+          ]
+        },
+        {
+          "id": "rush",
+          "examination": "cross",
+          "grounds": [
+            "leading",
+            "hearsay",
+            "relevance",
+            "speculation",
+            "character"
+          ],
+          "turns": [
+            {
+              "id": "batch-count",
+              "fields": [
+                "leading",
+                "speculation"
+              ]
+            },
+            {
+              "id": "bad-count",
+              "fields": [
+                "relevance",
+                "speculation"
+              ],
+              "alter": "speculation"
+            },
+            {
+              "id": "hold-mismatch",
+              "fields": [
+                "speculation",
+                "character"
+              ],
+              "alter": "character"
+            },
+            {
+              "id": "side-route",
+              "fields": [
+                "leading",
+                "relevance"
+              ],
+              "alter": "relevance"
+            },
+            {
+              "id": "clear-lot",
+              "fields": [
+                "character",
+                "speculation",
+                "hearsay"
+              ],
+              "good": true
+            },
+            {
+              "id": "clean-rush",
+              "fields": [
+                "relevance",
+                "speculation"
+              ],
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "examination": "none",
+          "grounds": [
+            "leading",
+            "hearsay",
+            "relevance",
+            "speculation",
+            "character",
+            "expert",
+            "authentication"
+          ],
+          "turns": [
+            {
+              "id": "desk-confirmation",
+              "fields": [
+                "character",
+                "expert"
+              ]
+            },
+            {
+              "id": "missing-approval",
+              "fields": [
+                "leading",
+                "expert"
+              ],
+              "alter": "expert"
+            },
+            {
+              "id": "released-handoff",
+              "fields": [
+                "character",
+                "speculation",
+                "hearsay"
+              ],
+              "good": true
+            },
+            {
+              "id": "wrong-clerk",
+              "fields": [
+                "speculation",
+                "expert"
+              ],
+              "alter": "expert"
+            },
+            {
+              "id": "restore-sheet",
+              "fields": [
+                "relevance",
+                "authentication"
+              ],
+              "record": true,
+              "fixed": true,
+              "alter": "authentication"
+            },
+            {
+              "id": "release-ledger",
+              "fields": [
+                "speculation",
+                "authentication"
+              ],
+              "readRecord": true,
+              "fixed": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summit-service",
+      "thresholds": {
+        "acquit": 52,
+        "hung": 40
+      },
+      "practiceLead": 12,
+      "acts": [
+        {
+          "id": "opening",
+          "examination": "direct",
+          "grounds": [
+            "leading",
+            "hearsay",
+            "relevance"
+          ],
+          "practiceGrounds": [
+            "leading",
+            "hearsay"
+          ],
+          "turns": [
+            {
+              "id": "first-packet",
+              "fields": [
+                "leading",
+                "hearsay"
+              ]
+            },
+            {
+              "id": "crossed-ticket",
+              "fields": [
+                "hearsay",
+                "leading"
+              ],
+              "alter": "leading"
+            },
+            {
+              "id": "relief-runner",
+              "fields": [
+                "leading",
+                "hearsay"
+              ],
+              "practice": true,
+              "alter": "hearsay"
+            },
+            {
+              "id": "ordinary-handoff",
+              "fields": [
+                "leading",
+                "hearsay"
+              ],
+              "practice": true
+            },
+            {
+              "id": "wrong-dock",
+              "fields": [
+                "leading",
+                "relevance"
+              ],
+              "alter": "relevance"
+            },
+            {
+              "id": "late-label",
+              "fields": [
+                "relevance",
+                "leading"
+              ],
+              "fixed": true,
+              "alter": "leading"
+            }
+          ]
+        },
+        {
+          "id": "rush",
+          "examination": "cross",
+          "grounds": [
+            "leading",
+            "hearsay",
+            "relevance",
+            "speculation",
+            "character"
+          ],
+          "turns": [
+            {
+              "id": "batch-count",
+              "fields": [
+                "leading",
+                "speculation"
+              ]
+            },
+            {
+              "id": "bad-count",
+              "fields": [
+                "relevance",
+                "speculation"
+              ],
+              "alter": "speculation"
+            },
+            {
+              "id": "hold-mismatch",
+              "fields": [
+                "character",
+                "speculation"
+              ],
+              "alter": "character"
+            },
+            {
+              "id": "side-route",
+              "fields": [
+                "leading",
+                "relevance"
+              ],
+              "alter": "relevance"
+            },
+            {
+              "id": "clear-lot",
+              "fields": [
+                "character",
+                "speculation",
+                "hearsay"
+              ],
+              "good": true
+            },
+            {
+              "id": "clean-rush",
+              "fields": [
+                "relevance",
+                "speculation"
+              ],
+              "fixed": true
+            }
+          ]
+        },
+        {
+          "id": "closing",
+          "examination": "none",
+          "grounds": [
+            "leading",
+            "hearsay",
+            "relevance",
+            "speculation",
+            "character",
+            "expert",
+            "authentication"
+          ],
+          "turns": [
+            {
+              "id": "desk-confirmation",
+              "fields": [
+                "character",
+                "expert"
+              ]
+            },
+            {
+              "id": "missing-approval",
+              "fields": [
+                "leading",
+                "expert"
+              ],
+              "alter": "expert"
+            },
+            {
+              "id": "released-handoff",
+              "fields": [
+                "character",
+                "speculation",
+                "hearsay"
+              ],
+              "good": true
+            },
+            {
+              "id": "wrong-clerk",
+              "fields": [
+                "speculation",
+                "expert"
+              ],
+              "alter": "expert"
+            },
+            {
+              "id": "archive-practice",
+              "fields": [
+                "expert",
+                "authentication"
+              ],
+              "alter": "authentication"
+            },
+            {
+              "id": "restore-sheet",
+              "fields": [
+                "relevance",
+                "authentication"
+              ],
+              "record": true,
+              "fixed": true,
+              "alter": "authentication"
+            },
+            {
+              "id": "release-ledger",
+              "fields": [
+                "speculation",
+                "authentication"
+              ],
+              "readRecord": true,
+              "fixed": true
+            }
+          ]
+        }
+      ],
+      "overrides": {
+        "speculation": {
+          "offsets": [
+            -3,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

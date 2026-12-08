@@ -1,0 +1,8 @@
+{
+  "title": "Orchard Shift",
+  "goal": "Put two ripe pears in the crate.",
+  "sort": "Sort pear",
+  "retry": "Play again",
+  "sign": "Pear stand",
+  "progress": ["Empty crate", "One pear packed", "Crate full"]
+}

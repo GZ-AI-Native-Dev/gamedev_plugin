@@ -1,0 +1,64 @@
+{
+  "id": "glasshouse-relay",
+  "world": "A greenhouse interrupted by deep sunken work aisles",
+  "setting": "canopy-greenhouse",
+  "pack": "bold-comic",
+  "art": {
+    "backdrop": "canopy",
+    "cargo": "seedlings",
+    "swatches": {
+      "highlight": "#f7a54d",
+      "roof": "#39735e",
+      "load": "#689852",
+      "heat": "#dfbd57"
+    }
+  },
+  "locales": {
+    "en": {
+      "title": "Glasshouse Relay",
+      "goal": "Brace the spans. Get the seedlings across.",
+      "first": "Tap to fit an end brace.",
+      "next": "Fit the other end brace.",
+      "materials": {
+        "timber": "Ash spar",
+        "steel": "Alloy rail",
+        "cable": "Braided tie"
+      },
+      "sites": {
+        "seed-bench": "Seed bench",
+        "mist-aisle": "Mist aisle",
+        "orchid-bay": "Orchid bay",
+        "canopy-rail": "Canopy rail"
+      },
+      "vehicles": {
+        "trays": "Seedling cart",
+        "irrigation": "Water cart",
+        "fruit": "Harvest cart"
+      },
+      "crewReply": "Trays up. I’m at the crossing."
+    },
+    "zh-CN": {
+      "title": "温室接力",
+      "goal": "搭稳桁架，把苗盘送过沟。",
+      "first": "点这里装上端撑。",
+      "next": "再装另一侧端撑。",
+      "materials": {
+        "timber": "梣木杆",
+        "steel": "合金轨",
+        "cable": "编绳"
+      },
+      "sites": {
+        "seed-bench": "育苗台",
+        "mist-aisle": "喷雾廊",
+        "orchid-bay": "兰花棚",
+        "canopy-rail": "棚顶轨"
+      },
+      "vehicles": {
+        "trays": "苗盘车",
+        "irrigation": "水箱车",
+        "fruit": "收成车"
+      },
+      "crewReply": "苗盘装好了。我在桥头。"
+    }
+  }
+}

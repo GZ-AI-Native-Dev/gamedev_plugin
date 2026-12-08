@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "frozen": true,
+  "requirements": [
+    {
+      "id": "R1",
+      "source": "template",
+      "text": "The first road enables residential zoning, a supplied household moves in at settlement, and the next lot opens.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "road-low",
+          "zone-homes",
+          "wait"
+        ],
+        "expect": "st === 'playing' && s.round === 1 && s.lots[0].road === 1 && s.lots[0].supplied === 1 && s.good === 1 && s.upkeep === 1"
+      }
+    },
+    {
+      "id": "R2",
+      "source": "template",
+      "text": "Eight settlements end the run. An empty town loses because it misses the supplied household target.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait"
+        ],
+        "expect": "st === 'lost' && s.round === 8 && s.good === 0 && s.lastFailure === 'tooFewHomes'"
+      }
+    }
+  ],
+  "ruleSources": [
+    {
+      "id": "epa-dry-detention",
+      "publisher": "US Environmental Protection Agency",
+      "version": "EPA-832-F-21-031A",
+      "url": "https://www.epa.gov/system/files/documents/2021-11/bmp-dry-detention-ponds.pdf",
+      "scope": "public",
+      "summary": "Temporary detention slows stormwater and reduces peak flow."
+    },
+    {
+      "id": "epa-urban-runoff",
+      "publisher": "US Environmental Protection Agency",
+      "url": "https://www.epa.gov/sites/default/files/2015-10/documents/nps_urban-facts_final.pdf",
+      "scope": "public",
+      "summary": "Development replaces permeable surfaces and changes the speed and volume of runoff.",
+      "version": "EPA 841-F-03-003 (February 2003)"
+    },
+    {
+      "id": "borough-charter",
+      "publisher": "City Builder template maintainers",
+      "version": "1.0",
+      "file": "design/charter.md",
+      "scope": "public",
+      "summary": "The authored network, growth, cost and delivery rules for a fictional town."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../kits/style-packs/_shared/kit.css">
+  <link rel="stylesheet" href="../tutorial.css">
+  <link rel="stylesheet" href="./demo.css">
+</head>
+<body>
+  <main data-ga-world data-ga-art-stage>
+    <canvas aria-hidden="true"></canvas>
+    <header class="mast">
+      <h1 data-ga-copy="title"></h1>
+    </header>
+    <button class="hotspot" type="button" data-ga-action="pull-lever" data-ga-world-object hidden><span></span></button>
+    <button class="hotspot" type="button" data-ga-action="clear-signal" data-ga-world-object hidden><span></span></button>
+    <p class="result ga-card" aria-live="polite" hidden></p>
+    <button class="free-retry ga-button" type="button" hidden></button>
+  </main>
+  <script type="module" src="./demo.mjs"></script>
+</body>
+</html>

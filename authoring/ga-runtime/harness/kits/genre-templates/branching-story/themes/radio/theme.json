@@ -1,0 +1,280 @@
+{
+  "id": "six-on-air",
+  "world": "community radio remix publishing",
+  "pack": "bold-comic",
+  "art": {
+    "room": "radio"
+  },
+  "licence": "BY-SA",
+  "accuracy": "The station’s edited audio is a remix. An unchanged recording retains its original licence. The station offers the same BY-SA licence for its own contributions or separately obtains an explicit release.",
+  "locales": {
+    "en": {
+      "title": "Six on Air",
+      "subtitle": "Overpass Radio · Studio B",
+      "goal": "Get the six o’clock broadcast on air.",
+      "names": [
+        "Kit",
+        "Sol",
+        "You"
+      ],
+      "licence": "BY-SA 4.0 · Same licence for remixes.",
+      "first": "Open the tape box.",
+      "next": "Read Kit’s tape label.",
+      "feature": "The red light goes on",
+      "alternate": "The backup goes live",
+      "house": "Station slate on air",
+      "reasonRights": "The remix had incompatible terms and no separate release.",
+      "beats": {
+        "packet": {
+          "cue": "Kit left a tape of the last train whistling through town.",
+          "left": "Open tape box",
+          "right": "Leave it"
+        },
+        "license": {
+          "cue": "There’s a licence label inside the reel lid.",
+          "left": "Read tape label",
+          "right": "Look away"
+        },
+        "promise": {
+          "cue": "Sol wants a sting. Kit is asking to hear it first.",
+          "left": "Promise Kit a listen",
+          "right": "Promise Sol the slot"
+        },
+        "call": {
+          "cue": "Kit’s still outside. A spare board operator is free.",
+          "left": "Call Kit · 1 min",
+          "right": "Book an operator"
+        },
+        "copy": {
+          "cue": "A whistle on tape or a station field recording. You pick.",
+          "left": "Take Kit’s reel",
+          "right": "Take the field tape"
+        },
+        "file": {
+          "cue": "Log the source now and you can find it after a bad splice.",
+          "left": "Log tape · 1 min",
+          "right": "Cut a teaser"
+        },
+        "carry": {
+          "cue": "Kit can hear the studio monitor from the hall.",
+          "left": "Play it for Kit",
+          "right": "Play a teaser"
+        },
+        "shape": {
+          "cue": "The whistle runs clean. Or cut it into a pulse.",
+          "left": "Use the recording",
+          "right": "Remix the whistle"
+        },
+        "credit": {
+          "cue": "Kit’s credit goes in the spoken and online notes.",
+          "left": "Record full credit · 1 min",
+          "right": "Use airtime"
+        },
+        "terms": {
+          "cue": "Put the remix under the same licence or reserve your edit.",
+          "left": "Use BY-SA terms",
+          "right": "Reserve the remix"
+        },
+        "audience": {
+          "cue": "The free frequency is ready. The sponsor can add a relay.",
+          "left": "Send on open radio",
+          "right": "Add the sponsor relay"
+        },
+        "proof": {
+          "cue": "Time to play the cut for somebody.",
+          "left": "Play it for Kit",
+          "right": "Play it for Sol"
+        },
+        "side-room": {
+          "cue": "Kit left the booth open. There’s a separate release.",
+          "left": "Take Kit’s release · 2 min",
+          "right": "Ask Kit to cue"
+        },
+        "front-desk": {
+          "cue": "Kit’s booth is dark. The other operator is still here.",
+          "left": "Reserve handoff · 1 min",
+          "right": "Run a spot"
+        },
+        "repair": {
+          "cue": "You can still change the remix licence in the cue sheet.",
+          "left": "Set remix to BY-SA",
+          "right": "Keep the terms"
+        },
+        "mount": {
+          "cue": "The feature is in the bin. There’s a station ID in reserve.",
+          "left": "Load current tape",
+          "right": "Load the station ID"
+        },
+        "crew": {
+          "cue": "A volunteer knows the board by heart.",
+          "left": "Bring the volunteer · 1 min",
+          "right": "Announce the hour"
+        },
+        "check": {
+          "cue": "There’s room for one more line in the spoken intro.",
+          "left": "Check the credits",
+          "right": "Play another spot"
+        },
+        "size": {
+          "cue": "The reserved channel is local. Add another relay for time.",
+          "left": "Use the reserved channel",
+          "right": "Add a relay · 2 min"
+        },
+        "sign": {
+          "cue": "Sol is printing the final licence on the cue sheet.",
+          "left": "Sign BY-SA cue",
+          "right": "Sign exclusive mix"
+        },
+        "delivery": {
+          "cue": "The board operator is waiting at the far studio.",
+          "left": "Take the main hall",
+          "right": "Use the side studio"
+        },
+        "release": {
+          "cue": "Sol rests a hand on the red fader.",
+          "left": "Air with credit",
+          "right": "Cut credit & air"
+        }
+      },
+      "life": [
+        "Hear it hum?",
+        "I heard it through the wall.",
+        "Give me a level."
+      ]
+    },
+    "zh-CN": {
+      "title": "六点开麦",
+      "subtitle": "高架电台 · B 播音间",
+      "goal": "让六点节目顺利播出。",
+      "names": [
+        "阿奇",
+        "索尔",
+        "你"
+      ],
+      "licence": "BY-SA 4.0 · 混音沿用授权。",
+      "first": "打开磁带盒。",
+      "next": "读阿奇的带标。",
+      "feature": "红灯亮了",
+      "alternate": "替补带播出",
+      "house": "台标播出",
+      "reasonRights": "混音授权不兼容，也没有另签许可。",
+      "beats": {
+        "packet": {
+          "cue": "阿奇录下了最后一趟列车进城的鸣笛。",
+          "left": "打开带盒",
+          "right": "先放着"
+        },
+        "license": {
+          "cue": "盘带盖内贴着一张授权标签。",
+          "left": "读磁带标签",
+          "right": "先放着"
+        },
+        "promise": {
+          "cue": "索尔想剪台声，阿奇想先听一遍。",
+          "left": "答应给阿奇试听",
+          "right": "答应索尔留档"
+        },
+        "call": {
+          "cue": "阿奇还在门外，还有一位控台员空着。",
+          "left": "叫住阿奇 · 1 分钟",
+          "right": "约控台员"
+        },
+        "copy": {
+          "cue": "一边是列车鸣笛，一边是台里的外采带。",
+          "left": "取阿奇的录音",
+          "right": "取台里外采带"
+        },
+        "file": {
+          "cue": "先登记来源，剪坏也找得回来。",
+          "left": "登记 · 1 分钟",
+          "right": "先剪预告"
+        },
+        "carry": {
+          "cue": "阿奇在走廊就能听见监听声。",
+          "left": "放给阿奇听",
+          "right": "先播预告"
+        },
+        "shape": {
+          "cue": "可以原样播，也可以把鸣笛剪成节拍。",
+          "left": "播放原录音",
+          "right": "做鸣笛混音"
+        },
+        "credit": {
+          "cue": "阿奇的署名可以放在片头和网上。",
+          "left": "录全署名 · 1 分钟",
+          "right": "把时间留给节目"
+        },
+        "terms": {
+          "cue": "混音要决定沿用授权，还是保留你剪辑的权利。",
+          "left": "采用 BY-SA",
+          "right": "保留混音权利"
+        },
+        "audience": {
+          "cue": "免费频段能播，赞助方还可以开中继。",
+          "left": "上免费频段",
+          "right": "加赞助中继"
+        },
+        "proof": {
+          "cue": "该把拼好的片段放给人听了。",
+          "left": "给阿奇试听",
+          "right": "给索尔试听"
+        },
+        "side-room": {
+          "cue": "阿奇留了门，桌上有一张单独的许可。",
+          "left": "收许可 · 2 分钟",
+          "right": "请阿奇来控台"
+        },
+        "front-desk": {
+          "cue": "阿奇的房间暗了，隔壁控台员还在。",
+          "left": "预留交接 · 1 分钟",
+          "right": "先滚一条预告"
+        },
+        "repair": {
+          "cue": "节目单上还能改混音的授权。",
+          "left": "切换到 BY-SA",
+          "right": "维持授权"
+        },
+        "mount": {
+          "cue": "主带在箱里，台里的自制台标也能顶上。",
+          "left": "装入当前盘带",
+          "right": "换自制台标"
+        },
+        "crew": {
+          "cue": "志愿者对这套推子很熟。",
+          "left": "找志愿者 · 1 分钟",
+          "right": "播报六点节目"
+        },
+        "check": {
+          "cue": "片头还有一句话的时间。",
+          "left": "查署名",
+          "right": "再播一条预告"
+        },
+        "size": {
+          "cue": "预留的是本地频段。多开一路要花时间。",
+          "left": "用预留频段",
+          "right": "加中继 · 2 分钟"
+        },
+        "sign": {
+          "cue": "索尔正在节目单上印最终的授权。",
+          "left": "签 BY-SA 节目单",
+          "right": "签专有混音"
+        },
+        "delivery": {
+          "cue": "控台员在另一间播音室等着。",
+          "left": "走大走廊",
+          "right": "走侧播音室"
+        },
+        "release": {
+          "cue": "索尔把手放在红色推子上。",
+          "left": "保留署名开播",
+          "right": "剪掉署名开播"
+        }
+      },
+      "life": [
+        "听见铁轨了吗？",
+        "隔一面墙也听得见。",
+        "给我个电平。"
+      ]
+    }
+  }
+}

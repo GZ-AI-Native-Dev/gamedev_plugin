@@ -1,0 +1,67 @@
+{
+  "id": "builder-sandbox",
+  "family": {
+    "en": "Builder sandbox",
+    "zh-CN": "建造沙盒"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Light the Park",
+        "zh-CN": "点亮公园"
+      },
+      "stylePack": null
+    },
+    {
+      "id": "bridge",
+      "title": {
+        "en": "Ridge Bridges",
+        "zh-CN": "山径搭桥"
+      },
+      "stylePack": "bold-comic"
+    },
+    {
+      "id": "water",
+      "title": {
+        "en": "Water the Park",
+        "zh-CN": "公园灌溉"
+      },
+      "stylePack": "flat-vector"
+    }
+  ],
+  "readme": [
+    "Builder sandbox",
+    "**Light the Park**. Build a safe route between the source and the goal, then test it.",
+    "**Water the Park**, Flat Vector. **Ridge Bridges**, Bold Comic."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      2200,
+      2050,
+      700,
+      2700
+    ],
+    "phone": [
+      2300,
+      1450,
+      1350,
+      550,
+      1900
+    ]
+  },
+  "materializer": {
+    "module": "../build.mjs",
+    "export": "legacyPackageFiles",
+    "args": [
+      "family",
+      "name",
+      "root",
+      "config",
+      "theme",
+      "options"
+    ]
+  }
+}

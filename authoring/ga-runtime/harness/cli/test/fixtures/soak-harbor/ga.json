@@ -1,0 +1,10 @@
+{
+  "id": "soak-harbor",
+  "title": "Harbor Courier",
+  "domain": "Harbor navigation",
+  "knowledgeGoal": "Complete a short delivery circuit",
+  "genre": "route-planning",
+  "entry": "game/index.html",
+  "version": "0.1.0",
+  "i18n": {"locales": ["zh-CN", "en"], "default": "en"}
+}

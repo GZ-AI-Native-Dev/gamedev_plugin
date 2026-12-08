@@ -1,0 +1,36 @@
+:root { color-scheme: dark; font: 600 clamp(16px, 1vw, 20px)/1.18 system-ui, sans-serif;
+  background: #242831; color: #f2f3f4; }
+html, body { margin: 0; min-height: 100dvh; overflow: hidden; }
+[hidden] { display: none !important; }
+[data-ga-world] { position: fixed; inset: 0; overflow: hidden; }
+#canvas { display: block; width: 100%; height: 100%; }
+#loading { position: fixed; inset: 50% 0 auto; margin: 0; padding: 0.5rem; text-align: center; }
+#hud { position: fixed; inset: max(1rem, env(safe-area-inset-top)) 0 auto; display: flex; flex-wrap: wrap;
+  justify-content: center; align-content: start; gap: 0.3rem 0.65rem; pointer-events: none; text-align: center; padding-inline: 1rem; }
+#hud > span, #feedback { padding: 0.36rem 0.52rem; background: #252a33eb; border: 1px solid #9da8b2; }
+#manifest { font-variant-numeric: tabular-nums; }
+#manifest[data-ga-level=danger] { border-color: #ed8970; background: #4d2b28eb; }
+[data-ga-warning] { color: #ffd4bd; padding-left: 0.25rem; }
+#feedback { position: fixed; left: 50%; bottom: 17%; transform: translateX(-50%); text-align: center; pointer-events: none; }
+#feedback:empty { display: none; }
+button { color: #f2f3f4; background: #303641; border: 1px solid #c2cbd4; font: inherit; cursor: pointer; touch-action: manipulation; }
+[data-ga-action] { position: absolute; transform: translate(-50%, -50%); min-width: 64px; min-height: 48px;
+  padding: 0.25rem 0.55rem 0.35rem; border-radius: 0.2rem; box-shadow: 0 2px 0 #181b21; }
+[data-ga-action]::before { content: ''; display: block; margin: 0.13rem auto 0.23rem; width: 10px; height: 10px;
+  background: #e2e4e7; transform: rotate(45deg); }
+[data-ga-action="left"] { left: 26%; top: 46.14%; }
+[data-ga-action="right"] { left: 74%; top: 46.14%; }
+[data-ga-action="right"]::before { background: #88cfdf; border-radius: 50%; }
+[data-ga-action="wait"] { left: 50%; top: 81%; }
+[data-ga-action="wait"]::before { width: 14px; height: 4px; transform: none; }
+.tally { display: block; color: #e2e4e7; }
+button:hover { background: #454f5b; }
+button:focus-visible { outline: 3px solid #f2f3f4; outline-offset: 3px; }
+#restart { position: fixed; bottom: 6%; left: 50%; transform: translateX(-50%); min-height: 44px; padding: 0 1rem; }
+#speech { position: absolute; transform: translate(-50%, -100%); display: flex; align-items: center; gap: 0.35rem;
+  width: max-content; max-width: 36vw; padding: 0.22rem 0.33rem; background: #303641eb; color: #f2f3f4; border: 1px solid #9da8b2;
+  border-radius: 0.3rem; pointer-events: none; }
+#speech::after { content: ''; position: absolute; left: calc(50% + var(--tail, 0px)); bottom: -6px;
+  width: 9px; height: 9px; background: #303641; border-bottom: 1px solid #9da8b2;
+  border-right: 1px solid #9da8b2; transform: rotate(45deg); }
+#speech canvas { width: 24px; height: 24px; flex: none; image-rendering: pixelated; }

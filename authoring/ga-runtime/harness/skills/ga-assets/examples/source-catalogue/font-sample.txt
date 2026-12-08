@@ -1,0 +1,5 @@
+再搬两箱就能交货。雨停前，把最重的一箱送到仓门旁。
+货架装不下这批货，请腾出一格，然后再试一次。
+Move one more crate to finish the delivery.
+The shelf is full. Clear a space, then try again.
+0123456789 / + - × % ：。！？（）

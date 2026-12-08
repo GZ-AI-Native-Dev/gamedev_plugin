@@ -1,0 +1,14 @@
+{
+  "title": "New game",
+  "action.tend": "Tend",
+  "action.retry": "Retry",
+  "action.wait": "End day",
+  "keeper.start": "Tend a plot.",
+  "keeper.growing": "It grows.",
+  "keeper.harvest": "Harvest!",
+  "keeper.newDay": "A new day.",
+  "hud.season": "Day {day}/{days} · Harvest {score}/{target}",
+  "hud.water": "Water {count}",
+  "ending.won": "Harvest saved",
+  "ending.lost": "Frost took the crop"
+}

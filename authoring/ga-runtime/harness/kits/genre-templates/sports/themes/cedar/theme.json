@@ -1,0 +1,22 @@
+{
+  "id": "cedar-rink",
+  "world": "cedar-lodge",
+  "pack": "cozy-pixel",
+  "art": {
+    "venue": "cedar-lodge"
+  },
+  "locales": {
+    "en": {
+      "title": "Cedar Rink",
+      "venue": "Cedar Ridge Lodge",
+      "teamYou": "You",
+      "teamRival": "Rivals"
+    },
+    "zh-CN": {
+      "title": "雪松冰场",
+      "venue": "雪松岭小屋",
+      "teamYou": "我方",
+      "teamRival": "对手"
+    }
+  }
+}

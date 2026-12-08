@@ -1,0 +1,26 @@
+{
+  "frameSkip": 2,
+  "frameMs": 10,
+  "warmupFrames": 2,
+  "maxSteps": 12,
+  "canvas": { "selector": "#field", "width": 8, "height": 4 },
+  "state": { "expression": "window.readRound()" },
+  "score": { "selector": "#score" },
+  "done": { "expression": "window.readRound().score === 3" },
+  "win": { "expression": "window.readRound().score === 3" },
+  "actions": [
+    { "id": "wait", "idle": true },
+    { "id": "right", "events": [
+      { "type": "keydown", "key": "ArrowRight" },
+      { "type": "keyup", "key": "ArrowRight", "frame": 1 }
+    ] },
+    { "id": "point", "events": [
+      { "type": "pointerdown", "target": "#field", "x": 0.25, "y": 0.75 },
+      { "type": "pointerup", "target": "#field", "frame": 1 }
+    ] },
+    { "id": "touch", "events": [
+      { "type": "touchstart", "target": "#field" },
+      { "type": "touchend", "target": "#field", "frame": 1 }
+    ] }
+  ]
+}

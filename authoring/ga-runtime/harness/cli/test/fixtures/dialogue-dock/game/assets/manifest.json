@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [],
+  "reuse": [
+    {
+      "path": "rules.js",
+      "version": "2.4.0",
+      "licenseFile": "vendor/inkjs-LICENSE.md",
+      "source": {
+        "kind": "reuse",
+        "author": "inkle Ltd. and inkjs contributors",
+        "url": "https://github.com/y-lohse/inkjs",
+        "license": "MIT"
+      }
+    }
+  ]
+}

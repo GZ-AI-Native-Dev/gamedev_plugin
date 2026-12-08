@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Game-Anything requirement contract",
+  "type": "object",
+  "required": [
+    "version",
+    "frozen",
+    "requirements"
+  ],
+  "if": {
+    "properties": {
+      "requirements": {
+        "allOf": [
+          { "contains": { "required": ["source"], "properties": { "source": { "const": "template" } } } },
+          { "not": { "contains": { "required": ["source"], "properties": { "source": { "const": "user" } } } } }
+        ]
+      }
+    }
+  },
+  "else": { "required": ["userWords"] },
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "frozen": {
+      "type": "boolean",
+      "description": "The agreed contract used to judge a specific build. Only the owner approves scope changes after freeze."
+    },
+    "userWords": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "The original request verbatim, then the kickoff reply under [clarify reply] and expansions of chosen option letters under [options chosen]. Preserve the record and append owner-approved changes from playable feedback rounds. Each non-assumed user requirement quotes this text."
+    },
+    "requirements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "text",
+          "source",
+          "check"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^R[0-9]+$"
+          },
+          "text": {
+            "type": "string"
+          },
+          "source": {
+            "description": "The requirement origin. Use domain for a real rule that changes play. Use template for a check authored by a template. A template contract without user requirements does not need userWords. The legacy learning value remains readable.",
+            "enum": [
+              "user",
+              "template",
+              "domain",
+              "learning",
+              "genre",
+              "harness"
+            ]
+          },
+          "quote": {
+            "type": "string",
+            "description": "For a non-assumed user requirement, quote the exact words as recorded in userWords."
+          },
+          "assumed": {
+            "type": "boolean",
+            "description": "True when an unanswered or delegated choice is filled by a default."
+          },
+          "check": {
+            "type": "object",
+            "description": "A scripted state check or an independent visual or play verdict tied to evidence from the build.",
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "state",
+                  "visual",
+                  "play"
+                ]
+              },
+              "script": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "state: action ids to play from reset(seed) before evaluating."
+              },
+              "seed": {
+                "type": "integer"
+              },
+              "expect": {
+                "type": "string",
+                "description": "state: JS expression over `s` (state()) and `st` (status()) that must be true."
+              }
+            }
+          }
+        }
+      }
+    },
+    "learningClaim": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Optional claim about what a player learns through play. Record evidence separately from implementation fidelity."
+    },
+    "ruleSources": {
+      "type": "array",
+      "description": "Versioned sources of deciding rules. Private entries and their supporting files require a private package.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "publisher",
+          "summary",
+          "scope"
+        ],
+        "additionalProperties": false,
+        "oneOf": [
+          {
+            "required": [
+              "url"
+            ]
+          },
+          {
+            "required": [
+              "file"
+            ]
+          }
+        ],
+        "anyOf": [
+          {
+            "required": [
+              "version"
+            ]
+          },
+          {
+            "required": [
+              "date"
+            ]
+          }
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "publisher": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?://",
+            "format": "uri"
+          },
+          "file": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Package-relative file. Private evidence belongs outside the playable directory."
+          },
+          "version": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "summary": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "scope": {
+            "enum": [
+              "public",
+              "private"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

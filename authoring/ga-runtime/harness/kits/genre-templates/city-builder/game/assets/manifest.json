@@ -1,0 +1,9 @@
+{
+  "assets": [],
+  "provenance": {
+    "world": "Original canvas geometry drawn by game/scene.js.",
+    "ui": "Game-Anything preview kit, shared shell and in-repository semantic tokens.",
+    "audio": "Oscillator cues synthesized by the in-repository shared sound module.",
+    "fonts": "System typefaces. No font files distributed."
+  }
+}

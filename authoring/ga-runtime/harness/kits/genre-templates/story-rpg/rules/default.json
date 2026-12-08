@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "family": "story-rpg",
+  "rounds": 3,
+  "beats": 6,
+  "browserTier": 2,
+  "reserve": 4,
+  "chapters": [
+    {
+      "yes": 3,
+      "no": 1
+    },
+    {
+      "yes": 2,
+      "no": 3
+    },
+    {
+      "yes": 2,
+      "no": 5
+    }
+  ],
+  "tiers": [
+    {
+      "opposition": -3,
+      "wrongVotesNo": false
+    },
+    {
+      "opposition": -5,
+      "wrongVotesNo": true
+    },
+    {
+      "opposition": 0,
+      "wrongVotesNo": true
+    }
+  ],
+  "ballots": [
+    {
+      "basis": "cast",
+      "numerator": 1,
+      "denominator": 2,
+      "strict": true
+    },
+    {
+      "basis": "cast",
+      "numerator": 1,
+      "denominator": 2,
+      "strict": true
+    },
+    {
+      "basis": "cast",
+      "numerator": 1,
+      "denominator": 2,
+      "strict": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "market-day",
+  "gameId": "stardew-valley",
+  "edition": "desktop",
+  "stage": "candidate",
+  "objectiveTags": { "en": ["spanish", "foreign language", "reading"], "zh-CN": ["西班牙语", "外语", "阅读"] },
+  "aliases": { "en": ["language learning", "vocabulary", "numbers", "listening"], "zh-CN": ["学外语", "词汇", "数字", "外语阅读"] },
+  "actions": { "en": ["read villagers' Spanish orders and deliver the right crop and amount"], "zh-CN": ["读懂村民的西班牙语订单，交对作物和数量"] },
+  "card": {
+    "en": { "title": "Market Day", "objective": "Read quantities and choices in short Spanish orders.", "role": "Farmer taking orders from the valley (single player)",
+      "firstAction": "Open the letter in your mailbox, read the order, and bring the goods to the villager who wrote it.",
+      "success": "The villager accepts the delivery and the next order arrives in your journal.",
+      "replay": "Later orders swap plain numbers for un par, media docena and «no… sino…».",
+      "feedback": "Whether the villager accepts the delivery, and their reply in Spanish", "minutes": 20 },
+    "zh-CN": { "title": "集市日", "objective": "读懂西班牙语订单里的数量和取舍。", "role": "接村民订单的农夫（单人）",
+      "firstAction": "打开信箱里的信，读懂订单，把货送给写信的村民。",
+      "success": "村民收下货，下一张订单出现在任务日志里。",
+      "replay": "后面的订单会把普通数字换成 un par、media docena 和「no… sino…」。",
+      "feedback": "村民是否收货，以及他们的西班牙语回复", "minutes": 20 }
+  },
+  "parameters": {
+    "orders": {
+      "type": "array", "minItems": 2, "maxItems": 8,
+      "items": {
+        "npc": { "type": "enum", "values": ["Pierre", "Lewis", "Gus", "Emily", "Robin", "Evelyn", "Marnie", "Leah"] },
+        "pattern": { "type": "enum", "values": ["number", "pair", "half-dozen", "dozen", "not-but"] },
+        "item": { "type": "enum", "values": ["parsnip", "cauliflower", "potato", "green-bean", "kale", "egg", "milk", "melon", "tomato", "blueberry", "corn", "pumpkin"] },
+        "count": { "type": "integer", "min": 1, "max": 20 },
+        "decoy": { "type": "enum", "values": ["none", "parsnip", "cauliflower", "potato", "green-bean", "kale", "egg", "milk", "melon", "tomato", "blueberry", "corn", "pumpkin"] },
+        "reward": { "type": "integer", "min": 50, "max": 2000 }
+      }
+    }
+  },
+  "defaults": {
+    "orders": [
+      { "npc": "Pierre", "pattern": "number", "item": "parsnip", "count": 5, "decoy": "none", "reward": 300 },
+      { "npc": "Gus", "pattern": "pair", "item": "egg", "count": 2, "decoy": "none", "reward": 250 },
+      { "npc": "Evelyn", "pattern": "half-dozen", "item": "potato", "count": 6, "decoy": "none", "reward": 400 },
+      { "npc": "Lewis", "pattern": "not-but", "item": "kale", "count": 3, "decoy": "cauliflower", "reward": 450 },
+      { "npc": "Emily", "pattern": "dozen", "item": "parsnip", "count": 12, "decoy": "none", "reward": 600 }
+    ]
+  },
+  "bindings": [
+    { "ruleId": "K1", "action": "Deliver the amount named by a quantity word", "stateChange": "The delivery quest completes only at that count",
+      "feedback": "The villager accepts or the quest stays open", "counterexample": "Bringing ten parsnips for «una docena»" },
+    { "ruleId": "K2", "action": "Deliver the item after «sino»", "stateChange": "The quest completes only with that item",
+      "feedback": "The villager accepts or the quest stays open", "counterexample": "Bringing the cauliflower named first in «no quiero coliflores, sino col rizada»" }
+  ]
+}

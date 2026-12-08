@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "sessionMinutes": 3,
+  "beats": [
+    {"id":"opening","kind":"teach","intendedDifficulty":1,"newConcepts":["Cast at the selected marker", "Follow the float"],"rules":["K1","K2"],"goal":"Release the first bluegill."},
+    {"id":"survey","kind":"practise","intendedDifficulty":1,"newConcepts":["Read incoming pull and give line"],"rules":["K1","K2","K3"],"goal":"Find another feeding layer or move to the deep structure."},
+    {"id":"last-light","kind":"climax","intendedDifficulty":3,"newConcepts":[],"rules":["K1","K2","K3"],"goal":"Fill the log under the lower line rating."}
+  ]
+}

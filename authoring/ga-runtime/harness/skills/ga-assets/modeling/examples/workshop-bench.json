@@ -1,0 +1,8 @@
+{
+  "id": "workshop-bench",
+  "family": "shop-bench",
+  "pack": "workshop-model",
+  "meters": [1.43, 0.49, 0.6],
+  "max_triangles": 96,
+  "palette": { "frame": "#253d3f", "accent": "#579b8f", "base": "#fff1cb" }
+}

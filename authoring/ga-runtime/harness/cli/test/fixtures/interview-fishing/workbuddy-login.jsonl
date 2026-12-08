@@ -1,0 +1,2 @@
+{"type":"assistant","message":{"id":"redacted","content":[{"type":"text","text":"Authentication required. Please use /login command to sign in to your account"}]}}
+{"type":"result","subtype":"error_during_execution","is_error":true}

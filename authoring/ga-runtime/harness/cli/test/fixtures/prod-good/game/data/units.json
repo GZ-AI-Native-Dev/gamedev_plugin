@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ferry",
+    "role": "river haulage",
+    "cost": 2,
+    "movement": 3,
+    "counteredBy": "boom"
+  },
+  {
+    "id": "cart",
+    "role": "land haulage",
+    "cost": 1,
+    "movement": 2,
+    "counteredBy": "ferry"
+  },
+  {
+    "id": "boom",
+    "role": "route blockade",
+    "cost": 4,
+    "movement": 1,
+    "counteredBy": "cart"
+  }
+]

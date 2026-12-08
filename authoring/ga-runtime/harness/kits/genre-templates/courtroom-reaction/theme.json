@@ -1,0 +1,128 @@
+{
+  "id": "hold-the-run",
+  "pack": "ink-and-paper",
+  "world": "Alder Street Press",
+  "domain": "Dispatch checks for a fictional letterpress shop",
+  "art": {
+    "machine": "press",
+    "symbols": [
+      "#",
+      "↥",
+      "⇥",
+      "±",
+      "⚑",
+      "✎",
+      "▤"
+    ]
+  },
+  "locales": {
+    "en": {
+      "title": "Hold the Run",
+      "room": "Alder Street Press",
+      "speaker": "Dispatch runner",
+      "sheet": "Signed job ticket",
+      "wire": "Press intercom",
+      "subject": "Job ticket",
+      "hold": "HOLD THE PRESS",
+      "sent": "THE RUN SHIPPED",
+      "stalled": "AT THE LOADING DOOR",
+      "lost": "THE RUN WAS PULLED",
+      "stopped": "THE DESK WAS CLOSED",
+      "goal": "Clear the print run with {target} trust. Stop any job that contradicts its ticket.",
+      "scenarios": {
+        "market-run": "Market edition",
+        "festival-run": "Festival edition"
+      },
+      "acts": {
+        "opening": "First proofs",
+        "rush": "Bindery rush",
+        "closing": "Loading call"
+      },
+      "fields": {
+        "leading": "RUN CODE",
+        "hearsay": "SOURCE",
+        "relevance": "DROP POINT",
+        "speculation": "SHEET COUNT",
+        "character": "HOLD MARK",
+        "expert": "SIGN-OFF",
+        "authentication": "PROOF REF"
+      },
+      "grounds": {
+        "leading": "Run code",
+        "hearsay": "Source",
+        "relevance": "Drop point",
+        "speculation": "Sheet count",
+        "character": "Hold mark",
+        "expert": "Sign-off",
+        "authentication": "Proof ref"
+      },
+      "values": {
+        "Alder": "Alder",
+        "Birch": "Birch",
+        "Cedar": "Cedar",
+        "North": "North",
+        "Market": "Market",
+        "East": "East",
+        "Clear": "Clear",
+        "Hold": "Hold",
+        "Liu": "Liu",
+        "Ren": "Ren",
+        "Qiao": "Qiao"
+      }
+    },
+    "zh-CN": {
+      "title": "暂停出印",
+      "room": "赤杨街印坊",
+      "speaker": "交接员",
+      "sheet": "签字工单",
+      "wire": "印坊对讲机",
+      "subject": "工单",
+      "hold": "暂停印刷",
+      "sent": "印件顺利发出",
+      "stalled": "印件滞留",
+      "lost": "本批撤回",
+      "stopped": "调度台已关闭",
+      "goal": "让信任值达到 {target} 并发出印件。口头交接与工单不符时，及时叫停。",
+      "scenarios": {
+        "market-run": "市集专刊",
+        "festival-run": "节庆专刊"
+      },
+      "acts": {
+        "opening": "首轮样张",
+        "rush": "装订高峰",
+        "closing": "装车交接"
+      },
+      "fields": {
+        "leading": "批号",
+        "hearsay": "来处",
+        "relevance": "交货点",
+        "speculation": "张数",
+        "character": "扣留记号",
+        "expert": "签字人",
+        "authentication": "样张编号"
+      },
+      "grounds": {
+        "leading": "批号",
+        "hearsay": "来处",
+        "relevance": "交货点",
+        "speculation": "张数",
+        "character": "扣留记号",
+        "expert": "签字人",
+        "authentication": "样张编号"
+      },
+      "values": {
+        "Alder": "赤杨台",
+        "Birch": "白桦台",
+        "Cedar": "雪松台",
+        "North": "北门",
+        "Market": "市集",
+        "East": "东门",
+        "Clear": "放行",
+        "Hold": "扣留",
+        "Liu": "刘",
+        "Ren": "任",
+        "Qiao": "乔"
+      }
+    }
+  }
+}

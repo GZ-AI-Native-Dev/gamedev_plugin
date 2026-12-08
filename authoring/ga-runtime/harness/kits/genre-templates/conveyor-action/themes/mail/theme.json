@@ -1,0 +1,185 @@
+{
+  "id": "night-mail",
+  "domain": "mail sorting by weight band",
+  "pack": "monochrome-dither",
+  "art": {
+    "shape": "round",
+    "render": "dither",
+    "item": "letter",
+    "bin": "hamper",
+    "fruit": "#e8edde",
+    "highlight": "#161b20",
+    "belt": "#7f8a81",
+    "metal": "#161b20",
+    "chute": "dither25",
+    "active": "#e8edde",
+    "binBody": "#e8edde",
+    "binBack": "#161b20",
+    "tags": [
+      "#e8edde",
+      "dither50",
+      "#161b20"
+    ],
+    "stripe": "#e8edde",
+    "glow": "#e8edde",
+    "leaf": "#161b20"
+  },
+  "knowledge": {
+    "goal": "Sort mail by weight band and give the diverter time to settle before each item arrives.",
+    "misconception": "Judge the band by how big an item looks, or leave the gate on the previous band as the next item crosses.",
+    "source": "https://www.royalmail.com/sending/uk",
+    "verification": "The cited mail size guide defines a Letter up to 100 g, a Large Letter up to 750 g and a Small Parcel up to 2 kg. On seed 1 the 60 g opening item needs Sack 1 and the 300 g item needs Sack 2; 100 g stays a Letter and 101 g is a Large Letter.",
+    "boundary": "Weight only. The source also limits each format by length, width and thickness, which this sorter does not model. Weights are whole grams up to 2 kg.",
+    "camera": "Front view of a night mail carriage with a moving belt, a weighing dial, a mechanical gate and three sack hampers."
+  },
+  "locales": {
+    "en": {
+      "switchLanguage": "Chinese",
+      "pause": "Pause",
+      "resume": "Resume",
+      "restart": "Play again",
+      "sound": "Sound",
+      "mute": "Mute",
+      "gateLocked": "Gate locked",
+      "gateMoving": "Gate moving",
+      "lateSwitch": "Too late. The gate stayed in place.",
+      "missed": "The gate stayed shut.",
+      "title": "Night Mail",
+      "subtitle": "Pick a sack before the item crosses the stripe.",
+      "goal": "Sort {target} items into the right sacks.",
+      "score": "{good}/{target} sorted · Item {shown}/{total}",
+      "size": "{size} g",
+      "cutLow": "≤ {top} g",
+      "cutMid": "{low}–{last} g",
+      "cutHigh": "≥ {high} g",
+      "firstSorted": "The light letter dropped into Sack 1.",
+      "sorted": "Item sorted.",
+      "wrongBin": "Wrong weight for that sack.",
+      "won": "Sacks ready",
+      "lost": "Sacks short",
+      "wonReason": "Every sack holds enough mail in the right weight band.",
+      "lostReason": "Too few items reached the right sacks.",
+      "finalScore": "{good}/{target} items sorted",
+      "prompts": [
+        "Tap Sack 1.",
+        "Tap Sack 2."
+      ],
+      "gateReady": "Pick a sack · Belt starts in {seconds}s",
+      "controls": {
+        "bin-1": "Sack 1",
+        "bin-2": "Sack 2",
+        "bin-3": "Sack 3",
+        "wait": "Let roll"
+      }
+    },
+    "zh-CN": {
+      "switchLanguage": "英语",
+      "pause": "暂停",
+      "resume": "继续",
+      "restart": "再玩一次",
+      "sound": "声音",
+      "mute": "静音",
+      "gateLocked": "闸门已锁定",
+      "gateMoving": "正在切换闸门",
+      "lateSwitch": "拨晚了，闸门没换。",
+      "missed": "闸门没打开。",
+      "title": "夜班邮车",
+      "subtitle": "邮件滚过横线前，选好邮袋。",
+      "goal": "把 {target} 件邮件分进正确的邮袋。",
+      "score": "已分拣 {good}/{target} · 第 {shown}/{total} 件",
+      "size": "{size} 克",
+      "cutLow": "≤ {top} 克",
+      "cutMid": "{low}–{last} 克",
+      "cutHigh": "≥ {high} 克",
+      "firstSorted": "这封轻信落进了 1 号邮袋。",
+      "sorted": "邮件分好了。",
+      "wrongBin": "这个邮袋的重量段不对。",
+      "won": "邮袋装好了",
+      "lost": "邮袋没装够",
+      "wonReason": "各邮袋都装进了足量的合重量段邮件。",
+      "lostReason": "进对邮袋的邮件太少。",
+      "finalScore": "分对了 {good}/{target} 件邮件",
+      "prompts": [
+        "点 1 号邮袋。",
+        "点 2 号邮袋。"
+      ],
+      "gateReady": "先选邮袋 · 传送带 {seconds} 秒后启动",
+      "controls": {
+        "bin-1": "1 号邮袋",
+        "bin-2": "2 号邮袋",
+        "bin-3": "3 号邮袋",
+        "wait": "继续走"
+      }
+    }
+  },
+  "firstlook": {
+    "en": {
+      "about": [
+        "Night Mail",
+        "Mail sorting",
+        "Sorting mail",
+        "Sorting mail by weight",
+        "Sorting letters and parcels",
+        "Sorting mail on a train",
+        "Sorting post by weight"
+      ],
+      "goal": [
+        "Sort {target} items into the right sacks.",
+        "Sort {target} items",
+        "Sort {target} items by weight",
+        "Sort mail into the right sacks",
+        "Get {target} items into the right sacks",
+        "Sort {target} items into the right sacks before they cross the stripe"
+      ],
+      "firstAction": [
+        "Sack 1",
+        "highlighted Sack 1",
+        "the Sack 1 button"
+      ],
+      "nextAction": [
+        "Sack 2",
+        "highlighted Sack 2",
+        "the Sack 2 button"
+      ],
+      "confirmed": [
+        "The light letter dropped into Sack 1.",
+        "The letter dropped into Sack 1",
+        "The light letter went into Sack 1",
+        "The first item went into Sack 1",
+        "The letter was sorted into Sack 1"
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        "夜班邮车",
+        "邮件分拣",
+        "分拣邮件",
+        "按重量分拣邮件",
+        "分拣信件和包裹",
+        "火车上分拣邮件"
+      ],
+      "goal": [
+        "把 {target} 件邮件分进正确的邮袋。",
+        "分拣 {target} 件邮件",
+        "把 {target} 件邮件放进正确的邮袋",
+        "按重量把邮件分进正确的邮袋",
+        "正确分拣 {target} 件邮件"
+      ],
+      "firstAction": [
+        "1 号邮袋",
+        "高亮的 1 号邮袋"
+      ],
+      "nextAction": [
+        "2 号邮袋",
+        "高亮的 2 号邮袋"
+      ],
+      "confirmed": [
+        "这封轻信落进了 1 号邮袋。",
+        "轻信落进了 1 号邮袋",
+        "信落进了 1 号邮袋",
+        "第一件邮件进了 1 号邮袋",
+        "这封信被分进了 1 号邮袋"
+      ]
+    }
+  }
+}

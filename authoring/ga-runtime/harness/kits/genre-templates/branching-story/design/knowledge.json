@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Sharing a substantive adaptation requires permission beyond the NoDerivatives public grant.",
+      "sourceId": "primary-licence",
+      "section": "Section 2(a)(1)(B)",
+      "boundary": "simplified",
+      "boundaryNote": "The simulated redrawn montage is Adapted Material. The intact print is unchanged. The signed release covers this montage and this edition only.",
+      "verification": "An unchanged print and a redrawn montage of the same credited image receive different verdicts without a separate release.",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "kind": "skill",
+      "statement": "Carry supplied credit information into the public release.",
+      "sourceId": "primary-licence",
+      "section": "Section 3(a)(1)",
+      "boundary": "simplified",
+      "boundaryNote": "A single intact credit block covers all applicable information supplied with the fictional work. The separate release also requires that credit.",
+      "verification": "With permission cleared and identical delivery, dropping the credit in the release step blocks a hard-tier edition.",
+      "dependsOn": []
+    },
+    {
+      "id": "K3",
+      "kind": "fact",
+      "statement": "The creator waits only for a promised viewing and enough follow-through.",
+      "sourceId": "house-protocol",
+      "section": "Relationships and the side room",
+      "boundary": "fictionalised",
+      "boundaryNote": "The author sets the schedule and trust units.",
+      "verification": "With seed and follow-through fixed, changing the first promise can open the side room instead of the dispatch desk.",
+      "dependsOn": []
+    }
+  ]
+}

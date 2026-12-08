@@ -1,0 +1,22 @@
+{
+  "id": "last-rock-social",
+  "world": "rec-hall",
+  "pack": "bold-comic",
+  "art": {
+    "venue": "rec-hall"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "末壶俱乐部",
+      "venue": "山街社区馆",
+      "teamYou": "我方",
+      "teamRival": "对手"
+    },
+    "en": {
+      "title": "Last Rock Social",
+      "venue": "Hill Street Rec Hall",
+      "teamYou": "You",
+      "teamRival": "Rivals"
+    }
+  }
+}

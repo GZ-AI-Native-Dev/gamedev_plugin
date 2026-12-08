@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "A perpendicular strike delivers the full turning effect. An angled strike can drop below the torque needed to release the latch.",
+      "misconception": "When in reach of an open latch, a bar with enough rated torque will always release it, regardless of strike angle.",
+      "sourceId": "openstax-torque",
+      "section": "10.6, equations 10.22–10.23 and Figure 10.31",
+      "source": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "Two planar orientations, integer grid positions, fixed force per fitting and torque rounded down to units. The fictional latch releases at its set load and accepts either direction of rotation. This models static leverage, without friction curves, time-resolved impacts, damage to real hardware or mechanical repair procedures.",
+      "verification": "On the same opening fixture with the short bar, strike from (0,1) for 18 units and release a latch. Move to (1,1) and strike for 12 units; the same latch stays shut. A threshold equal to the resolved torque releases exactly one latch.",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "kind": "fact",
+      "statement": "A drive covers its latches during windup, marks the swept floor cells and opens for a bounded recovery window. Fitting a longer bar increases reach and rated torque and costs a recovery beat.",
+      "sourceId": "service-fixture-v1",
+      "section": "Drive cycles, fittings and scoring",
+      "source": "design/fixture-spec.md",
+      "accuracy": "fictionalised",
+      "boundary": "fictionalised",
+      "boundaryNote": "Attack footprints, recovery, reach, stamina, door timers and release thresholds are authored game rules.",
+      "verification": "Replay the warning with a wait and a dodge, then replay the same perpendicular hit with both fittings on a 19-unit drive.",
+      "misconception": "The guard keeps the same opening and attack footprint in every bay.",
+      "dependsOn": []
+    }
+  ],
+  "goal": "Read an open drive, strike from a useful angle and choose a bar whose torque clears the next latch.",
+  "player": "A new action-RPG player with no prior service-fixture training."
+}

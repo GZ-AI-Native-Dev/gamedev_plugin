@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "frozen": true,
+  "userWords": "whose sample game is a tiny real-time dodge/collect game.",
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "Waiting advances one tick and holds the current lane.",
+      "source": "harness",
+      "check": {
+        "kind": "state",
+        "script": ["wait"],
+        "expect": "s.turn === 1 && s.lane === 1 && st === 'playing'"
+      }
+    },
+    {
+      "id": "R2",
+      "text": "Steering changes lanes within the same rules tick.",
+      "source": "harness",
+      "check": {
+        "kind": "state",
+        "script": ["left", "right", "right"],
+        "expect": "s.turn === 3 && s.lane === 2 && st === 'playing'"
+      }
+    },
+    {
+      "id": "R3",
+      "text": "Steering into the spark's lane at the crossing lets the cart collect it and pass safely.",
+      "source": "user",
+      "quote": "a tiny real-time dodge/collect game",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait",
+          "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "right"
+        ],
+        "expect": "s.turn === 18 && s.sparks === 1 && st === 'playing'"
+      }
+    }
+  ]
+}

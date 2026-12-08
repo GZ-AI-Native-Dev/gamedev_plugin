@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "goal": "keep a reserve before winter",
+ "learner": "test",
+ "rules": [
+  {
+   "id": "K1",
+   "statement": "keep a reserve before a known shock",
+   "kind": "skill",
+   "boundary": "simplified",
+   "misconception": "spend everything, the future will provide",
+   "source": "fixture",
+   "dependsOn": []
+  }
+ ]
+}

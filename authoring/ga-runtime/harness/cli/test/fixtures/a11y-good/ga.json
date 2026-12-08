@@ -1,0 +1,12 @@
+{
+  "id": "a11y-good",
+  "title": "Orchard Shift",
+  "knowledgeGoal": "Sort the ripe fruit",
+  "genre": "arcade",
+  "entry": "game/index.html",
+  "version": "1.0.0",
+  "i18n": {
+    "locales": ["en", "zh-CN"],
+    "default": "en"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "ridge-dispatch",
+  "title": "Ridge Dispatch · 山脊急送",
+  "version": "0.1.0",
+  "genre": "navigation",
+  "knowledgeGoal": "Find a legal path along marked ridge trails.",
+  "entry": "game/index.html"
+}

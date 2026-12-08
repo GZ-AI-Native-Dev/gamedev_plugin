@@ -1,0 +1,4 @@
+{
+  "original": "  #launch svg { display: block;",
+  "replacement": "  #launch svg { display: none;"
+}

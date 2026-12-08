@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1", "kind": "skill",
+      "statement": "Match the area, bait and feeding depth. Use an insect at the bluegill cover and cut shad near the catfish structure.",
+      "misconception": "Work a rig outside its feeding layer or at the wrong cover with the same bait.",
+      "sourceId": "texas-habitat", "section": "Chapter 13.2 and 13.3, finding fish and matching bait",
+      "boundary": "simplified", "accuracy": "simplified", "dependsOn": [],
+      "boundaryNote": "Discrete spots, sun windows and a binary encounter model express preferences. Channel catfish and bluegill both also feed outside the model's conditions.",
+      "verification": "From the same seed and new spot compare shallow insect, deep insect and deep cut shad until the float dips."
+    },
+    {
+      "id": "K2", "kind": "skill",
+      "statement": "Set the hook as the float dives on a committed bite.",
+      "misconception": "Set on the first twitch or wait through the dive.",
+      "sourceId": "survey-model", "section": "Fishing survey model v1, third paragraph",
+      "boundary": "simplified", "accuracy": "simplified", "dependsOn": [],
+      "boundaryNote": "The one-beat window models a conventional float rig. Other hooks and fish require different timing.",
+      "verification": "Fork the same drift and compare striking on a twitch, setting on submersion and waiting while submerged."
+    },
+    {
+      "id": "K3", "kind": "skill",
+      "statement": "Let drag absorb a run, then take in line in the lull.",
+      "misconception": "Reel through a hard run that would exceed the line rating, or give more slack when the line is already loose in a lull.",
+      "sourceId": "utah-line", "section": "Reeling in and landing a fish",
+      "boundary": "simplified", "accuracy": "simplified", "dependsOn": ["K2"],
+      "boundaryNote": "Pull, abrasion and drag are discrete scenario units rather than calibrated line ratings. Wet handling and release are compressed into one action.",
+      "verification": "Fork the same hooked fish on a surge and compare reeling above the line rating with yielding then reeling through a lull."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font: 550 15px/1.35 system-ui, sans-serif; color: #24392d; background: #b4bc87; }
+main, canvas, #stops { position: absolute; inset: 0; width: 100%; height: 100%; }
+header, output {
+  position: absolute; pointer-events: none; background: #f5e5b9;
+  border: 1px solid #52644e; padding: 7px 10px;
+}
+header { inset: 10px 11px auto; width: fit-content; max-width: calc(100% - 22px); }
+h1, h2, p { margin: 0; }
+h1, h2 { font: 700 clamp(18px, 4.5vw, 34px)/1.05 Georgia, serif; }
+p { margin-top: 3px; font-size: clamp(12px, 2.5vw, 15px); }
+output { left: 10px; bottom: 9px; font-size: 13px; }
+.stop { position: absolute; display: grid; place-items: center; transform: translate(-50%, -50%); }
+.stop > span {
+  position: absolute; inset: 100% auto auto; pointer-events: none;
+  padding: 1px 4px; background: #f5e5b9; font-size: 11px; white-space: nowrap;
+}
+.stop button { width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; }
+.stop button::after {
+  content: ''; display: block; width: 18px; height: 18px; margin: auto;
+  border: 2px solid #f5e5b9; border-radius: 50%; background: #94533d; box-shadow: 0 0 0 2px #24392d;
+}
+.stop button:disabled { cursor: default; }
+.stop button:disabled::after { background: #526954; }
+.stop[data-current] button::after { background: #f7d087; border-color: #24392d; }
+button:focus-visible { outline: 3px solid #f5e5b9; outline-offset: -3px; }
+#result {
+  position: absolute; inset: auto 10px 9px auto; max-width: calc(100% - 20px);
+  background: #f5e5b9; border: 2px solid #52644e; padding: 10px 14px;
+}
+#retry { min-height: 44px; margin-top: 7px; padding: 3px 13px; border: 0; color: #fff7db; background: #324c3a; font: inherit; cursor: pointer; }

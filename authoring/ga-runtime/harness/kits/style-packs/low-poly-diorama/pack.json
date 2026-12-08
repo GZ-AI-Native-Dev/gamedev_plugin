@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "id": "low-poly-diorama",
+  "name": {
+    "en": "Low-poly Diorama",
+    "zh-CN": "低多边形微缩"
+  },
+  "description": {
+    "en": "Faceted shapes and a toy-scale camera.",
+    "zh-CN": "低模几何与玩具般的尺度。"
+  },
+  "sampleTitle": {
+    "en": "Apple Cart",
+    "zh-CN": "苹果满车"
+  },
+  "dimension": "3d",
+  "style": "low-poly",
+  "engines": [
+    "3d"
+  ],
+  "references": [
+    {
+      "title": "Orthographic miniature town staging",
+      "page": "https://store.steampowered.com/app/1291340/Townscaper/",
+      "screenshot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1291340/ss_989ff1808d9416c7b22da3e16ee54874697b1cea.1920x1080.jpg",
+      "observation": "Orthographic scale, face colors and shadow hierarchy distinguish tiny roofs, water and structural layers."
+    }
+  ],
+  "tokens": {
+    "palette": {
+      "sky": "#aad6c4",
+      "surface": "#fff1cb",
+      "ink": "#253d3f",
+      "accent": "#17696b",
+      "on-accent": "#ffffff",
+      "danger": "#9c4031",
+      "success": "#276647",
+      "mid": "#579b8f",
+      "night": "#2f635b",
+      "ground": "#abbf80"
+    },
+    "type": {
+      "family": "Outfit",
+      "weight": 600,
+      "serif": false,
+      "scale": [
+        12,
+        16,
+        22,
+        34,
+        54
+      ]
+    },
+    "spacing": [
+      5,
+      10,
+      15,
+      24,
+      34
+    ],
+    "radii": [
+      13,
+      30
+    ],
+    "border": 2,
+    "shadow": "0 4px 0 #4d695e"
+  },
+  "render": {
+    "camera": "Orthographic camera over a chunky model with soft shadow lobes and few face ramps.",
+    "recipe": "Bake occlusion gently or use ground contact decals. Use faceted geometry with coherent side hues."
+  },
+  "motion": {
+    "fastMs": 125,
+    "actionMs": 440,
+    "idleMs": 2800,
+    "ease": "cubic-bezier(.22,.75,.27,1)",
+    "direction": "Pickups settle with short weighted travel and damped release."
+  },
+  "audio": {
+    "mood": "Soft mallets, leaves and a cropped timber knock.",
+    "cue": "contact.ogg",
+    "moodId": "playful",
+    "alternateMoodIds": ["cozy"]
+  },
+  "rules": {
+    "do": [
+      "Plant models on visible ground contacts and keep the ripe fruit separate from the tree silhouette."
+    ],
+    "avoid": [
+      "Skip faux tilt blur when it compromises targets and touch controls."
+    ]
+  },
+  "assets": [
+    {
+      "path": "display.woff2",
+      "kind": "font",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.3.0/files/outfit-latin-600-normal.woff2",
+      "sha256": "8cfe15c2c6de6ef8efff3eedbd52a383ac9ef23d6c23f6cd9f9b838f5f37dc36",
+      "license": "OFL-1.1",
+      "author": "Outfit Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/outfit/about",
+      "licensePath": "OFL.txt"
+    },
+    {
+      "path": "OFL.txt",
+      "kind": "reference",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.3.0/LICENSE",
+      "sha256": "0e5fcef5d93bfcae273c11c00f0bb453d3b5491860e1ac8b658767b7577c938f",
+      "license": "OFL-1.1",
+      "author": "Outfit Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/outfit/about"
+    },
+    {
+      "path": "contact.ogg",
+      "kind": "audio",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactPlank_medium_001.ogg",
+      "sha256": "d7c304319f8beac616231b62041fa8da74045b62d7155965516efb9b19303df4",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds",
+      "licensePath": "CC0.txt"
+    },
+    {
+      "path": "CC0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/License.txt",
+      "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds"
+    },
+    {
+      "path": "tree-high-round.glb",
+      "kind": "model",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/fantasy-town/tree-high-round.glb",
+      "sha256": "7f372e338cbf5514a41e8d2afda81acd67277a4c5ad4e6e35a9acfa4a6e3bc4b",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "tree-crooked.glb",
+      "kind": "model",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/fantasy-town/tree-crooked.glb",
+      "sha256": "da4349701dd3fc474f7bb03cfe8b230bec0919025d8d1ecac0d1061a23c5e910",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "cart.glb",
+      "kind": "model",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/fantasy-town/cart.glb",
+      "sha256": "63503cd0a7398310e01aabc8e3663f711a7517394d23d179d0695157fee99d40",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "lantern.glb",
+      "kind": "model",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/fantasy-town/lantern.glb",
+      "sha256": "f270637e3083d6e84a30626ee05df2b09597a642985a7f5c3e4ab5bb1c7a8d55",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "hedge.glb",
+      "kind": "model",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/fantasy-town/hedge.glb",
+      "sha256": "12001b57dbd3ccaddd217c49e541620137d3e835d873ce0bcedc0e01180a08a9",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "art-cc0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit"
+    },
+    {
+      "path": "Textures/colormap.png",
+      "kind": "texture",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/fantasy-town/Textures/colormap.png",
+      "sha256": "4aac939dc33195e35caf8c382ee3cb170054da763577f22d3c22692ec6afccdf",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit",
+      "licensePath": "art-cc0.txt"
+    }
+  ],
+  "family": {
+    "id": "fantasy-town-kit",
+    "author": "Kenney Vleugels",
+    "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "original": {
+    "id": "court-rally",
+    "title": "Court Rally",
+    "look": { "dimension": "2d", "style": "paper-cut", "stylisation": "flat fabric shapes", "palette": "cream grass olive", "camera": "sideline broadcast", "conceit": "folded court markings" },
+    "catalogue": { "setting": "indoor-court", "era": "contemporary", "coreVerb": "return", "layout": "broadcast", "paletteFamily": "warm-earth" }
+  },
+  "clone": {
+    "id": "court-practice",
+    "title": "Court Practice",
+    "look": { "dimension": "3d", "style": "cel-shaded", "stylisation": "toon extrusion", "palette": "night neon", "camera": "overhead", "conceit": "glass roofs" },
+    "catalogue": { "setting": "Indoor-Court", "era": " CONTEMPORARY ", "coreVerb": "position", "layout": "overhead-grid", "paletteFamily": "cool-neon" }
+  },
+  "distinct": {
+    "id": "match-official",
+    "title": "Match Official",
+    "look": { "dimension": "2d", "style": "pop-comic", "stylisation": "dry dither", "palette": "smoke white black", "camera": "fixed eyeline", "conceit": "newsprint panels" },
+    "catalogue": { "setting": "indoor-court", "era": "contemporary", "coreVerb": "inspect", "layout": "first-person", "paletteFamily": "gray-monochrome" }
+  }
+}

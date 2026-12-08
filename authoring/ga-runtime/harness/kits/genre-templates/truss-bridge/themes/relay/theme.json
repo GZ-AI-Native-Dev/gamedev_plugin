@@ -1,0 +1,64 @@
+{
+  "id": "last-relay",
+  "world": "A night-shift relay station above service shafts",
+  "setting": "night-relay-yard",
+  "pack": "monochrome-dither",
+  "art": {
+    "backdrop": "relay",
+    "cargo": "cells",
+    "swatches": {
+      "highlight": "#e8edde",
+      "roof": "#303d46",
+      "load": "#d0d9ca",
+      "heat": "#7f8a81"
+    }
+  },
+  "locales": {
+    "en": {
+      "title": "Last Relay",
+      "goal": "Rebuild the spans. Get the battery sled through.",
+      "first": "Tap to fit an end brace.",
+      "next": "Fit the other end brace.",
+      "materials": {
+        "timber": "Tube brace",
+        "steel": "Core rail",
+        "cable": "Pull wire"
+      },
+      "sites": {
+        "service-deck": "Service deck",
+        "feed-line": "Feed line",
+        "battery-rack": "Battery rack",
+        "relay-spine": "Relay spine"
+      },
+      "vehicles": {
+        "probe": "Probe sled",
+        "cells": "Battery sled",
+        "relay": "Relay sled"
+      },
+      "crewReply": "Battery live. Waiting for a span."
+    },
+    "zh-CN": {
+      "title": "末班中继",
+      "goal": "修好跨段，把电池滑车运过去。",
+      "first": "点这里装上端撑。",
+      "next": "再装另一侧端撑。",
+      "materials": {
+        "timber": "管撑",
+        "steel": "芯轨",
+        "cable": "拉线"
+      },
+      "sites": {
+        "service-deck": "检修台",
+        "feed-line": "馈电线",
+        "battery-rack": "电池架",
+        "relay-spine": "中继主梁"
+      },
+      "vehicles": {
+        "probe": "探测滑车",
+        "cells": "电池滑车",
+        "relay": "中继滑车"
+      },
+      "crewReply": "电池就绪，等桥接通。"
+    }
+  }
+}

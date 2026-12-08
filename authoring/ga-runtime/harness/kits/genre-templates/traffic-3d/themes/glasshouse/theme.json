@@ -1,0 +1,72 @@
+{
+  "id": "under-glass",
+  "world": "A miniature glasshouse nursery where electric tugs deliver trays to the grading sheds.",
+  "domain": "Nursery tray tug dispatch and staging bay occupancy (fictional depot rules, v1)",
+  "pack": "low-poly-diorama",
+  "setting": "inland-glasshouse-nursery",
+  "era": "near-future",
+  "art": {
+    "landmark": "glasshouses",
+    "vehicle": "tug",
+    "finish": "matte",
+    "ground": "#95a76e",
+    "edge": "#67674b",
+    "road": "#546257",
+    "building": "#a1c3a1",
+    "trim": "#f9dd9c",
+    "main": "#aeeabb",
+    "cross": "#fdd177",
+    "sky": "#e9e9c3",
+    "deep": "#9bb6a1",
+    "lamp": "#e47555",
+    "sun": "#ffedca",
+    "fill": "#bddadf",
+    "deck": "#c6c8a6",
+    "awning": "#5b8064",
+    "cargo": "#e1a86a"
+  },
+  "locales": {
+    "en": {
+      "title": "Under Glass",
+      "subtitle": "Clear the trays before pickup.",
+      "goal": "Finish with average waits of {limit} s or less. Two blocked windows in a row stop dispatch.",
+      "main": "Trays",
+      "cross": "Bay",
+      "junctions": [
+        "Seedling",
+        "Packing",
+        "Loading"
+      ],
+      "phases": [
+        "First trays",
+        "Packing call",
+        "Last pickup"
+      ],
+      "win": "Trays ready for pickup",
+      "loss": "Dispatch stopped",
+      "delayLoss": "Pickup left without the last trays",
+      "intro": "Give the tray line more green."
+    },
+    "zh-CN": {
+      "title": "温室集货",
+      "subtitle": "提货前运齐秧盘。",
+      "goal": "收工时平均等待不超过 {limit} 秒。连续两轮堵住，集货停摆。",
+      "main": "运苗线",
+      "cross": "支线",
+      "junctions": [
+        "育苗",
+        "分装",
+        "提货"
+      ],
+      "phases": [
+        "首批秧苗",
+        "分装开工",
+        "末班提货"
+      ],
+      "win": "秧盘齐了",
+      "loss": "集货停摆",
+      "delayLoss": "末批秧盘没赶上提货",
+      "intro": "多给运苗线一点绿灯。"
+    }
+  }
+}

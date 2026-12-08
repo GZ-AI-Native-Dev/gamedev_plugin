@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "family": "orbital-puzzle",
+  "physics": {
+    "mu": 352000,
+    "coreRadius": 5600,
+    "hazardRadius": 6050,
+    "maxRadius": 20000,
+    "tick": 56,
+    "warp": 10,
+    "captureRadius": 375,
+    "closingPerKm": 5.2e-05,
+    "exhaustVelocity": 3.06,
+    "dryMass": 1830,
+    "fuelCapacity": 4800,
+    "circularEccentricity": 0.004
+  },
+  "campaign": {
+    "turnCap": 560,
+    "stations": [
+      {
+        "id": "origin",
+        "radius": 6860,
+        "phase": {}
+      },
+      {
+        "id": "relay",
+        "radius": 7880,
+        "phase": {
+          "transfer": true,
+          "from": "origin"
+        }
+      },
+      {
+        "id": "crossing",
+        "radius": 7880,
+        "phase": {
+          "aheadDegrees": [
+            30,
+            45
+          ],
+          "from": "relay"
+        }
+      },
+      {
+        "id": "summit",
+        "radius": 12150,
+        "phase": {}
+      }
+    ],
+    "legs": [
+      {
+        "id": "haul",
+        "from": "origin",
+        "to": "relay",
+        "cargo": [
+          480,
+          650
+        ],
+        "margin": 1.55,
+        "slack": 90,
+        "lock": "pro"
+      },
+      {
+        "id": "catchup",
+        "from": "relay",
+        "to": "crossing",
+        "cargo": [
+          380,
+          510
+        ],
+        "margin": 1.53,
+        "slack": 105
+      },
+      {
+        "id": "descent",
+        "from": "crossing",
+        "to": "origin",
+        "cargo": [
+          700,
+          950
+        ],
+        "margin": 1.43,
+        "slack": 120
+      },
+      {
+        "id": "heavy",
+        "from": "origin",
+        "to": "summit",
+        "cargo": [
+          1800,
+          2280
+        ],
+        "margin": 1.38,
+        "slack": 120
+      }
+    ]
+  },
+  "tasks": {
+    "turnCap": 560,
+    "tiers": [
+      {
+        "radius": [
+          7370,
+          9370
+        ],
+        "offset": [
+          40,
+          205
+        ],
+        "along": [
+          -305,
+          500
+        ],
+        "cargo": [
+          480,
+          650
+        ],
+        "budget": 135,
+        "deadlineTicks": [
+          10,
+          32
+        ]
+      },
+      {
+        "radius": [
+          6870,
+          8370
+        ],
+        "offset": [
+          1400,
+          4400
+        ],
+        "cargo": [
+          480,
+          650
+        ],
+        "margin": 1.46,
+        "slack": 65
+      },
+      {
+        "radius": [
+          6870,
+          8370
+        ],
+        "offset": [
+          1400,
+          4400
+        ],
+        "cargo": [
+          480,
+          650
+        ],
+        "margin": 1.37,
+        "slack": 52,
+        "aheadDegrees": [
+          30,
+          45
+        ],
+        "catchCargo": [
+          380,
+          510
+        ],
+        "catchSlack": 76
+      },
+      {
+        "radius": [
+          6870,
+          8370
+        ],
+        "offset": [
+          1400,
+          4400
+        ],
+        "cargo": [
+          480,
+          650
+        ],
+        "margin": 1.28,
+        "slack": 38,
+        "aheadDegrees": [
+          30,
+          45
+        ],
+        "catchCargo": [
+          380,
+          510
+        ],
+        "catchSlack": 62,
+        "returnCargo": [
+          1800,
+          2280
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "sources": [
+    {
+      "id": "farm",
+      "title": "Farming crops 16x16",
+      "author": "josehzz",
+      "version": "2018-09-09 / ZIP SHA-256",
+      "release": "https://opengameart.org/content/farming-crops-16x16",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.en",
+      "files": [
+        {
+          "path": "crops.zip",
+          "url": "https://opengameart.org/sites/default/files/FarmingCrops16x16.zip",
+          "bytes": 24723,
+          "sha256": "bb22bea539a7c8c2b8c8f481bd9f45fe087671dafb9c418d7f3acab843160377"
+        },
+        {
+          "path": "crops.png",
+          "archive": "crops.zip",
+          "member": "Crop_Spritesheet.png",
+          "bytes": 24107,
+          "sha256": "c98fe9cd765698738678f4a64c5ac51c713c63624ca73da05bea7be995946c46"
+        }
+      ]
+    },
+    {
+      "id": "farm-structures",
+      "title": "Home Tile Set",
+      "author": "Chasersgaming",
+      "version": "2016-11-15 / unpadded PNG SHA-256",
+      "release": "https://opengameart.org/content/home-tile-set",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.en",
+      "files": [
+        {
+          "path": "farm-structures.png",
+          "url": "https://opengameart.org/sites/default/files/spr_hometiles_32x32_0.png",
+          "bytes": 5323,
+          "sha256": "2a1730ff2e59946d5ca93961e60e162c1058dc9ab561b39d390256d4b8f1b0cd"
+        }
+      ]
+    },
+    {
+      "id": "interior",
+      "title": "Interior Mini-Tileset",
+      "author": "Julie Damsgaard / Spring Spring / Spring Enterprises",
+      "version": "2019-06-02 / PNG SHA-256",
+      "release": "https://opengameart.org/content/interior-mini-tilesetsitting-inside-being-scared-of-people",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.en",
+      "files": [
+        {
+          "path": "interior.png",
+          "url": "https://opengameart.org/sites/default/files/minitileset_0.png",
+          "bytes": 5046,
+          "sha256": "c54f485d739516d8ca89bde4da743e8ef6f45a844d2b64a69f4217fbbfacb0f9"
+        }
+      ]
+    },
+    {
+      "id": "hi-bit",
+      "title": "Nature Tilecollection (32x32)",
+      "author": "g4mersylver",
+      "version": "2016-07-05 / PNG SHA-256",
+      "release": "https://opengameart.org/content/nature-tilecollection-32x32",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.en",
+      "files": [
+        {
+          "path": "nature.png",
+          "url": "https://opengameart.org/sites/default/files/TileCollection.png",
+          "bytes": 50598,
+          "sha256": "718aabcd601ad844db20a50d91d3d082cc5e4767ee901cdd487023da8797cd91"
+        }
+      ]
+    },
+    {
+      "id": "isometric",
+      "title": "Terrain Renderer",
+      "author": "Clint Bellanger",
+      "version": "2012-05-10 entry, updated grass PNG / SHA-256",
+      "release": "https://lpc.opengameart.org/content/terrain-renderer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.en",
+      "files": [
+        {
+          "path": "iso.png",
+          "url": "https://lpc.opengameart.org/sites/default/files/tiles_grass_0.png",
+          "bytes": 20230,
+          "sha256": "f08cff61cc1a2214ccea4cc132106ddecd13deeb1ede2841cd8ed89257f1f922"
+        }
+      ]
+    },
+    {
+      "id": "model",
+      "title": "Wooden Crate 02",
+      "author": "James Ray Cock (modeling), Jurita Burger (graphic design)",
+      "version": "wooden_crate_02 / 1K glTF + dependencies / SHA-256",
+      "release": "https://polyhaven.com/a/wooden_crate_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.en",
+      "files": [
+        {
+          "path": "crate/wooden_crate_02_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_crate_02/wooden_crate_02_1k.gltf",
+          "bytes": 4150,
+          "sha256": "e90985d317664668988cb95ce707784c94ab0ccc6d13c980ca789fa69a5cf7b6"
+        },
+        {
+          "path": "crate/textures/wooden_crate_02_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_02/wooden_crate_02_arm_1k.jpg",
+          "bytes": 819577,
+          "sha256": "a76af97005a66fe8c7cdcabf20174f06813e6a6d5cd9502157c93a57f3c89d5a"
+        },
+        {
+          "path": "crate/textures/wooden_crate_02_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_02/wooden_crate_02_diff_1k.jpg",
+          "bytes": 716110,
+          "sha256": "a6e57123110d2899af9493c22b1918174f1c96c707e7126ac67738d98ee10c07"
+        },
+        {
+          "path": "crate/textures/wooden_crate_02_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_02/wooden_crate_02_nor_gl_1k.jpg",
+          "bytes": 546319,
+          "sha256": "59342f730c9f336950f796ef5e4c3b8c794ce5adbd54d98a2ecb679a7e4ae5e8"
+        },
+        {
+          "path": "crate/wooden_crate_02.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_02/wooden_crate_02.bin",
+          "bytes": 150064,
+          "sha256": "e68e272641f704e5241e4108894f0b97363d511944db8b991a48787d0160ea5e"
+        }
+      ]
+    },
+    {
+      "id": "texture",
+      "title": "Wood Planks",
+      "author": "Amal Kumar",
+      "version": "wood_planks / 1K JPG Diffuse + nor_gl + ARM / SHA-256",
+      "release": "https://polyhaven.com/a/wood_planks",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.en",
+      "files": [
+        {
+          "path": "wood/wood_planks_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_diff_1k.jpg",
+          "bytes": 609525,
+          "sha256": "3b0669f683e4bf10f5a55a381cfa9669a7b8dfd921901829daa3b35acc2bbdec"
+        },
+        {
+          "path": "wood/wood_planks_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_nor_gl_1k.jpg",
+          "bytes": 652441,
+          "sha256": "d02abf113e17a8abe97e1be3e9d6d88add242e8c2291e2200d37aa8c68909f25"
+        },
+        {
+          "path": "wood/wood_planks_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_arm_1k.jpg",
+          "bytes": 383696,
+          "sha256": "42ffe7f755e1a74c051342e8e5d48e573b6640f4313549f04ea127f19248babd"
+        }
+      ]
+    },
+    {
+      "id": "controller",
+      "title": "Mr. Breakfast's Free Prompts",
+      "author": "Mr. Breakfast",
+      "version": "b933eac1b6804c4e5bd25ed45a7dab1d8ce691bd",
+      "release": "https://mrbreakfastsdelight.itch.io/mr-breakfasts-free-prompts",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/mr-breakfast/mrbreakfasts_free_prompts/blob/b933eac1b6804c4e5bd25ed45a7dab1d8ce691bd/LICENSE",
+      "files": [
+        {
+          "path": "controller.png",
+          "url": "https://raw.githubusercontent.com/mr-breakfast/mrbreakfasts_free_prompts/b933eac1b6804c4e5bd25ed45a7dab1d8ce691bd/png/generic_start_dark.png",
+          "bytes": 1200,
+          "sha256": "dc38b74f1e01d7ce03e89abbce8ede6816760e2a2ee81c1cd7665fba08fd5d18"
+        },
+        {
+          "path": "controller-license.txt",
+          "url": "https://raw.githubusercontent.com/mr-breakfast/mrbreakfasts_free_prompts/b933eac1b6804c4e5bd25ed45a7dab1d8ce691bd/LICENSE",
+          "bytes": 7048,
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+        }
+      ]
+    },
+    {
+      "id": "cjk",
+      "title": "Noto Sans SC",
+      "author": "Adobe and Noto CJK contributors",
+      "version": "Sans2.004 / 523d033d6cb47f4a80c58a35753646f5c3608a78",
+      "release": "https://github.com/notofonts/noto-cjk/releases/tag/Sans2.004",
+      "license": "OFL-1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE",
+      "copyright": "© 2014-2021 Adobe (http://www.adobe.com/).",
+      "files": [
+        {
+          "path": "cjk.otf",
+          "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/SC/NotoSansSC-Regular.otf",
+          "bytes": 8331336,
+          "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9"
+        },
+        {
+          "path": "OFL.txt",
+          "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE",
+          "bytes": 4301,
+          "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+        }
+      ]
+    }
+  ]
+}

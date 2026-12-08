@@ -1,0 +1,40 @@
+{
+  "id": "archive-after-dark",
+  "world": "Archive surveying",
+  "pack": "monochrome-dither",
+  "art": {
+    "site": "archive"
+  },
+  "locales": {
+    "en": {
+      "title": "Archive After Dark",
+      "site": "Night survey",
+      "marker": "Shelf fiducial",
+      "record": "Record reference",
+      "goal": "Log {target} shelf references before lights out.",
+      "first": "Move A onto the marked tile.",
+      "confirm": "A is on the survey stand.",
+      "next": "Move B to the lower stand.",
+      "openingDone": "Tap the shelf marker to record it.",
+      "win": "Archive indexed",
+      "loss": "Index left incomplete",
+      "surveyWon": "Every required reference is in the index.",
+      "surveyMiss": "The night survey is over."
+    },
+    "zh-CN": {
+      "title": "深夜档案室",
+      "site": "夜间测绘",
+      "marker": "书架定位标",
+      "record": "记录定位标",
+      "goal": "熄灯前测定 {target} 个书架定位标。",
+      "first": "将 A 车移到标记格。",
+      "confirm": "A 车到达测站。",
+      "next": "将 B 车移到底部测站。",
+      "openingDone": "点击书架定位标完成测定。",
+      "win": "档案定位完成",
+      "loss": "定位记录未完成",
+      "surveyWon": "所需的定位标均已入档。",
+      "surveyMiss": "夜间测绘已结束。"
+    }
+  }
+}

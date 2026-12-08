@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "goal": "tutorial.goal",
+  "steps": [
+    { "action": "pull-lever", "prompt": "tutorial.pull", "confirm": "tutorial.aligned" },
+    { "action": "clear-signal", "prompt": "tutorial.clear", "confirm": "tutorial.green" }
+  ]
+}

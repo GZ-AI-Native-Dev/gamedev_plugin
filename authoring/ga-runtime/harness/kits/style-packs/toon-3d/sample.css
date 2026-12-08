@@ -1,0 +1,6 @@
+#room { background: #aaa6d7; }
+#room .spill-top { display: none; }
+#identity h1 { color: #36244d; text-transform: uppercase; font-style: italic; letter-spacing: -.03em; }
+#tools p { border-left: 7px solid #ab3563; }
+#score { padding-inline: 1em; }
+.target span { border-inline-start: 6px solid #ab3563; background: #faef9d; }

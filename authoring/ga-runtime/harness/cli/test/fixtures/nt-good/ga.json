@@ -1,0 +1,10 @@
+{
+  "id": "nt-good",
+  "title": "Canal Signals",
+  "knowledgeGoal": "Open the floodgate before releasing a boat.",
+  "genre": "puzzle",
+  "entry": "game/index.html",
+  "version": "0.1.0",
+  "viewport": { "width": 640, "height": 360 },
+  "playtest": { "episodes": 2, "maxSteps": 8, "rollouts": 1, "rolloutDepth": 3 }
+}

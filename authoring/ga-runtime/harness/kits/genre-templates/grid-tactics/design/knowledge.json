@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "sourceId": "direct-sight",
+      "section": "Visibility between observer and target; first obstruction",
+      "statement": "A straight sightline must clear every solid obstacle at exposure, including the screen’s announced destination.",
+      "misconception": "Stand where terrain or the moving screen cuts the rover’s sightline, or take a fix through the obstruction.",
+      "verification": "In the default, seed 1 with south, wait, record succeeds at low-wall height 2 and is obstructed at height 3. North, wait, record is intercepted by the screen.",
+      "boundary": "simplified",
+      "boundaryNote": "Cells contain closed, flat-topped prisms. Terrain curvature, optical refraction, and instrument field of view are outside the model.",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "kind": "skill",
+      "sourceId": "survey-triangulation",
+      "section": "Surveying, figure 24 and p. 26",
+      "statement": "A fix needs two bearings with enough angular separation to define a usable triangle.",
+      "misconception": "Take two clear readings from nearly parallel or antiparallel bearings and treat them as a usable fix.",
+      "verification": "In the default, seed 1 with south, west, record is rejected at 11 degrees and succeeds at 9 degrees. A collinear pair is rejected on clear terrain.",
+      "boundary": "simplified",
+      "boundaryNote": "The threshold is a game parameter. The known baseline is modeled by grid positions. The game does not estimate a coordinate, angular error, or field accuracy.",
+      "dependsOn": [
+        "K1"
+      ]
+    },
+    {
+      "id": "K3",
+      "kind": "fact",
+      "sourceId": "site-rules",
+      "section": "Site turn and settlement",
+      "statement": "A and B have one step each. The moving screen advances when the survey team tries a fix.",
+      "boundary": "fictionalised",
+      "boundaryNote": "Movement limits and site deadlines are authored rules for the turn-based game.",
+      "dependsOn": []
+    }
+  ]
+}

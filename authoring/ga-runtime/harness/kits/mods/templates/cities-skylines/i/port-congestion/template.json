@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "port-congestion",
+  "gameId": "cities-skylines",
+  "edition": "i",
+  "stage": "candidate",
+  "objectiveTags": { "en": ["traffic", "bottleneck", "urban planning", "congestion"], "zh-CN": ["交通", "瓶颈", "城市规划", "拥堵"] },
+  "aliases": { "en": ["traffic jam", "road design", "logistics", "supply chain", "freight"], "zh-CN": ["堵车", "路网", "物流", "供应链", "货运"] },
+  "actions": { "en": ["follow the longest-blocked truck to its junction and change one thing"], "zh-CN": ["跟着堵得最久的货车找到路口，只改一处"] },
+  "card": {
+    "en": { "title": "Port Congestion", "objective": "Find the junction that holds freight back and fix only that.",
+      "role": "Traffic planner of your own city (single player)",
+      "firstAction": "Load a city with a cargo harbour or industry. Read the freight panel, press F9 to jump to the truck blocked longest, and follow the queue to its front.",
+      "success": "After one change, the blocked share falls and trips finished per report rise.",
+      "replay": "Each fix moves the queue; the panel shows where the next front is.",
+      "feedback": "Freight panel: trucks, blocked share, trips finished per report, and a jump to the worst jam", "minutes": 30 },
+    "zh-CN": { "title": "港口拥堵", "objective": "找出卡住货运的那个路口，只改那一处。",
+      "role": "你自己城市的交通规划师（单人）",
+      "firstAction": "读取一座有货运港或工业区的城市。看货运面板，按 F9 跳到堵得最久的货车，沿队伍找到队头。",
+      "success": "改一处之后，被堵货车的比例下降，每次报告的送达车次上升。",
+      "replay": "每修好一处，队伍会移到别处；面板会显示新的队头。",
+      "feedback": "货运面板：货车数、被堵比例、每次报告的送达车次，以及一键跳到最堵的地方", "minutes": 30 }
+  },
+  "parameters": {
+    "reportSeconds": { "type": "integer", "min": 10, "max": 120 },
+    "blockedAt": { "type": "integer", "min": 8, "max": 200 },
+    "hotkey": { "type": "enum", "values": ["F9", "F10", "F11"] }
+  },
+  "defaults": { "reportSeconds": 30, "blockedAt": 32, "hotkey": "F9" },
+  "bindings": [
+    { "ruleId": "K1", "action": "Change one junction where the queue starts", "stateChange": "Lane connections or junction layout at the front of the queue",
+      "feedback": "Blocked share and trips per report in the next reports", "counterexample": "Widening the road behind the queue: the panel shows the same blocked share" },
+    { "ruleId": "K2", "action": "Add a bypass road", "stateChange": "Trucks re-route", "feedback": "Blocked share may rise at a new junction", "counterexample": "A new link that funnels every truck into one turn" }
+  ]
+}

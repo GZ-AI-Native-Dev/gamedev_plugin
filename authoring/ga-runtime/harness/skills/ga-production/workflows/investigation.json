@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/investigation.md": {
+      "Claims and evidence": 16,
+      "Competing explanations": 16,
+      "Reveal and replay": 14
+    }
+  },
+  "data": [
+    {
+      "path": "design/evidence-map.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "beat": "id",
+        "claim": "text",
+        "object": "text",
+        "relation": [
+          "supports",
+          "contradicts",
+          "ambiguous"
+        ],
+        "source": "text"
+      },
+      "uniqueBy": "id",
+      "covers": {
+        "relation": [
+          "supports",
+          "contradicts",
+          "ambiguous"
+        ]
+      },
+      "references": [
+        {
+          "field": "beat",
+          "path": "design/levels.json",
+          "target": "id"
+        }
+      ]
+    }
+  ],
+  "files": []
+}

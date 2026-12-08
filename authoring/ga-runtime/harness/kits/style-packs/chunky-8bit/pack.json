@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "id": "chunky-8bit",
+  "name": {
+    "en": "Chunky 8-bit",
+    "zh-CN": "粗粒 8-bit 像素"
+  },
+  "description": {
+    "en": "A dusk orchard in ten colours. Walk the rail, pick two lantern fruits, and watch the first one raise the gate.",
+    "zh-CN": "十色画出暮色果园。沿轨道采下两颗灯果，第一颗会抬起挡路的闸门。"
+  },
+  "sampleTitle": {
+    "en": "Lanternfruit Run",
+    "zh-CN": "灯果小径"
+  },
+  "dimension": "2d",
+  "style": "chunky-8bit",
+  "engines": [
+    "plain",
+    "realtime",
+    "scene"
+  ],
+  "references": [
+    {
+      "title": "Reference: 1-Bit Platformer Pack, 2020-06-05 release (CC0-1.0)",
+      "page": "https://opengameart.org/content/1-bit-platformer-pack",
+      "screenshot": "https://opengameart.org/sites/default/files/sample_67.png",
+      "observation": "Read the hard edges, open gaps and small prop silhouettes in the CC0 sample. Build the orchard from its own rail and gate geometry."
+    }
+  ],
+  "tokens": {
+    "palette": {
+      "sky": "#557A76",
+      "surface": "#F5DEA5",
+      "ink": "#182626",
+      "accent": "#8C472E",
+      "on-accent": "#FFF1CC",
+      "danger": "#E18167",
+      "success": "#8BC49A",
+      "mid": "#365854",
+      "night": "#263837",
+      "ground": "#BB834C"
+    },
+    "type": {
+      "family": "Silkscreen",
+      "weight": 400,
+      "serif": false,
+      "scale": [
+        14,
+        18,
+        24,
+        32,
+        48
+      ]
+    },
+    "spacing": [
+      4,
+      8,
+      12,
+      20,
+      32
+    ],
+    "radii": [
+      0,
+      0
+    ],
+    "border": 2,
+    "shadow": "3px 3px 0 #182626"
+  },
+  "render": {
+    "camera": "Fixed-height side view with an integer source-pixel follow camera and a one-tile walking step.",
+    "recipe": "Draw 8px tiles and 16px cels into a 160×96 raster, with a 144×96 crop for a narrow 1× display. Present the raster at an integer device-pixel scale using nearest-neighbour."
+  },
+  "motion": {
+    "fastMs": 112,
+    "actionMs": 220,
+    "idleMs": 2800,
+    "ease": "steps(4, end)",
+    "direction": "Land the feet and pointer on one shared camera grid. At reduced motion, apply movement, the gate state, and fruit collection at once."
+  },
+  "audio": {
+    "mood": "A short contact click on harvest and delivery.",
+    "cue": "contact.ogg",
+    "moodId": "retro-arcade"
+  },
+  "rules": {
+    "do": [
+      "Keep all opaque world pixels in ten palette roles. Keep edges, silhouettes, and contact marks visible at the smallest supported scale.",
+      "Use shape as well as colour: a low crossbar blocks, a raised bar clears the rail, empty stems mark harvest and a lit beacon marks delivery."
+    ],
+    "avoid": [
+      "Avoid fractional camera positions, CSS stretch, filtered cels, and scaling interface fonts with the sprite raster."
+    ]
+  },
+  "assets": [
+    {
+      "path": "display.woff2",
+      "kind": "font",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/silkscreen@5.3.0/files/silkscreen-latin-400-normal.woff2",
+      "sha256": "e6c72ea4702249202bcdd79d3343057e4e25ef1f04e3fcffd8602ab53b40b4cc",
+      "license": "OFL-1.1",
+      "author": "Silkscreen Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/silkscreen/about",
+      "licensePath": "OFL.txt"
+    },
+    {
+      "path": "OFL.txt",
+      "kind": "reference",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/silkscreen@5.3.0/LICENSE",
+      "sha256": "5e647e94c4b72dc6c92dabfabb3c32225fbeff0f5f9e38db93c118b5bcb85d0c",
+      "license": "OFL-1.1",
+      "author": "Silkscreen Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/silkscreen/about"
+    },
+    {
+      "path": "contact.ogg",
+      "kind": "audio",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactPlate_light_001.ogg",
+      "sha256": "947915c2eb6ac57ee08fd3a48b297fd108d69abc72076e79882c21cad0eef56e",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds",
+      "licensePath": "CC0.txt"
+    },
+    {
+      "path": "CC0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/License.txt",
+      "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds"
+    },
+    {
+      "path": "orchard-atlas.png",
+      "kind": "tile",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/1-bit_platformer_tilemap_packed.png",
+      "sha256": "504b9fd59ea854157d10c5b67a61cfdcc7a3e9b88d9db03ea223479987257e07",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://opengameart.org/content/1-bit-platformer-pack",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "art-cc0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://opengameart.org/content/1-bit-platformer-pack"
+    }
+  ],
+  "family": {
+    "id": "one-bit-platformer-pack",
+    "author": "Kenney Vleugels",
+    "sourceUrl": "https://opengameart.org/content/1-bit-platformer-pack"
+  }
+}

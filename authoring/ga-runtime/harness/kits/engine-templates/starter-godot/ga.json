@@ -1,0 +1,199 @@
+{
+  "id": "new-game",
+  "title": "Template Sample",
+  "knowledgeGoal": "Replace the sample rules before shipping.",
+  "genre": "placeholder",
+  "engine": "godot",
+  "version": "0.1.0",
+  "entry": "game/web/index.html",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "art": {
+    "line": "code",
+    "staging": { "grounding": "not-applicable", "reason": "The sorting board uses abstract circuit markers that hover over the diagram." }
+  },
+  "anim": {
+    "cases": [
+      {
+        "id": "left-batch",
+        "seed": 17,
+        "prefix": [],
+        "action": "left"
+      },
+      {
+        "id": "right-batch",
+        "seed": 17,
+        "prefix": [],
+        "action": "right"
+      },
+      {
+        "id": "batch-b-left",
+        "seed": 17,
+        "prefix": [
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "action": "left"
+      },
+      {
+        "id": "batch-b-right",
+        "seed": 17,
+        "prefix": [
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "action": "right"
+      },
+      {
+        "id": "batch-c-left",
+        "seed": 17,
+        "prefix": [
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "action": "left"
+      },
+      {
+        "id": "batch-c-right",
+        "seed": 17,
+        "prefix": [
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "action": "right"
+      }
+    ]
+  },
+  "baselines": {
+    "informed": "policies/sample.mjs"
+  },
+  "mastery": {
+    "difficulty": 3
+  },
+  "i18n": {
+    "locales": [
+      "zh-CN",
+      "en"
+    ],
+    "default": "en",
+    "dir": "game/i18n"
+  },
+  "env": {
+    "version": 1,
+    "observationSpace": {
+      "type": "object",
+      "properties": {
+        "capacity": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 4
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 5
+        },
+        "turn": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 24
+        },
+        "target": {
+          "type": "integer",
+          "minimum": 7,
+          "maximum": 20
+        },
+        "delivered": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 24
+        }
+      }
+    },
+    "actionSpace": {
+      "left": {},
+      "right": {},
+      "wait": {}
+    },
+    "tasks": {
+      "splits": {
+        "train": {
+          "from": 100000,
+          "to": 199999
+        },
+        "heldout": {
+          "from": 400000,
+          "to": 499999
+        }
+      },
+      "difficulties": [
+        1,
+        2,
+        3
+      ],
+      "defaultDifficulty": 1
+    },
+    "capabilities": [
+      {
+        "id": "size-comparison",
+        "description": "Route pieces using the current size and capacity while future pieces are hidden.",
+        "eval": {
+          "split": "heldout",
+          "difficulties": [
+            1,
+            2,
+            3
+          ],
+          "metrics": [
+            "success",
+            "score"
+          ]
+        },
+        "leakCheck": "Change unobserved future arrivals, episode seed and kernel RNG."
+      }
+    ]
+  },
+  "starterSample": "engine-bridge-sorting"
+}

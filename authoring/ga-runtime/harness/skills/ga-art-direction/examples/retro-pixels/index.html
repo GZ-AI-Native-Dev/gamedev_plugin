@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>窑口接火</title>
+  <link rel="stylesheet" href="./sample.css">
+  <script type="module" src="./sample.mjs"></script>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <div>
+        <h1 data-copy="title">窑口接火</h1>
+        <p data-copy="goal">先放热，再抬闸，把火种引进陶盏。</p>
+      </div>
+      <label class="locale"><span class="visually-hidden" data-copy="language">语言</span>
+        <select id="locale"><option value="zh-CN">简体中文</option><option value="en" lang="en">English</option></select>
+      </label>
+    </header>
+
+    <div class="render-controls" aria-label="画法" data-label="modes" role="group">
+      <button type="button" data-mode="8-bit" aria-pressed="false">8-bit</button>
+      <button type="button" data-mode="16-bit" aria-pressed="true">16-bit</button>
+      <button type="button" data-mode="hi-bit" aria-pressed="false">Hi-bit</button>
+      <button type="button" data-mode="low-3d" data-copy="low3d" aria-pressed="false">低清 3D</button>
+      <button type="button" data-mode="crt" data-copy="crt" aria-pressed="false">磷光 CRT</button>
+    </div>
+
+    <div class="stage" data-ga-art-stage data-ga-world>
+      <canvas id="view" aria-hidden="true"></canvas>
+    </div>
+    <div class="action-ribbon">
+      <div class="actions" aria-label="窑场操作" data-label="actions" role="group">
+        <button type="button" data-station="vent" data-copy="vent" aria-keyshortcuts="1">1 放热</button>
+        <button type="button" data-station="latch" data-copy="latch" aria-keyshortcuts="2">2 抬闸</button>
+        <button type="button" data-station="cup" data-copy="cup" aria-keyshortcuts="3">3 接火</button>
+        <button type="button" id="reset" data-copy="reset">重来</button>
+      </div>
+      <p id="feedback" role="status">先打开风口。</p>
+    </div>
+
+    <details>
+      <summary data-copy="diagnostics">显示与取样</summary>
+      <div class="diagnostics">
+        <label class="control"><input type="checkbox" id="blur"> <span data-copy="blur">CSS 拉伸对照</span></label>
+        <dl>
+          <div><dt data-copy="source">离屏</dt><dd id="source"></dd></div>
+          <div><dt data-copy="backing">可见 backing</dt><dd id="backing"></dd></div>
+          <div><dt data-copy="display">显示尺寸</dt><dd id="display"></dd></div>
+          <div><dt data-copy="motion">减动</dt><dd id="motion"></dd></div>
+        </dl>
+        <p data-copy="swatch">右下两片陶砖用来比较边缘。取样读取画布像素，可在控制台运行 retroPixels.sample()。</p>
+      </div>
+    </details>
+    <p id="render-notice" role="status" hidden></p>
+    <noscript>请启用 JavaScript 试画。 Enable JavaScript to try the scene.</noscript>
+  </main>
+</body>
+</html>

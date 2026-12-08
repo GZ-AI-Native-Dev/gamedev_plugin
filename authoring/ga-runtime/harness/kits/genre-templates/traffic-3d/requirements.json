@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "frozen": true,
+  "requirements": [
+    {
+      "id": "R1",
+      "source": "template",
+      "text": "The first visible timing edit consumes one edit and adds green to the first through route.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "main-0"
+        ],
+        "expect": "st === \"playing\" && s.junctions[0].share === 55 && s.changes === 2"
+      }
+    },
+    {
+      "id": "R2",
+      "source": "template",
+      "text": "Present the fictional dispatch facility with an anchored opening hint and a clear first action on desktop and phone.",
+      "check": {
+        "kind": "visual"
+      }
+    },
+    {
+      "id": "R3",
+      "source": "template",
+      "text": "A player can switch between both locales during a run, pause, finish, and replay.",
+      "check": {
+        "kind": "play"
+      }
+    },
+    {
+      "id": "R4",
+      "source": "template",
+      "text": "The same rule and scene source builds three distinct dispatch facilities with authored demand and compatible style treatments.",
+      "check": {
+        "kind": "visual"
+      }
+    }
+  ],
+  "ruleSources": [
+    {
+      "id": "yard-spec",
+      "file": "game/data/rules.json",
+      "publisher": "Template authors",
+      "version": "1",
+      "summary": "Fictional dispatch rates, switching windows, storage and service limits.",
+      "scope": "public"
+    }
+  ]
+}

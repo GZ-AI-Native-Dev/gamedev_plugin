@@ -1,0 +1,15 @@
+.ga-panel, .ga-card, .ga-menu, .ga-dialogue {
+  border-block-start: var(--ga-border) solid var(--ga-ground);
+  border-inline-start: var(--ga-border) solid var(--ga-ground);
+}
+
+.ga-button, .ga-toast {
+  border-block-end: calc(2 * var(--ga-border)) solid var(--ga-ink);
+}
+
+.ga-button[data-primary] {
+  outline: var(--ga-border) solid var(--ga-on-accent);
+  outline-offset: calc(-1 * var(--ga-space-xs));
+}
+
+.ga-hud { box-shadow: none; }

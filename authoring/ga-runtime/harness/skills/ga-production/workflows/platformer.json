@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/platformer.md": {
+      "Movement contract": 16,
+      "Teaching geometry": 16,
+      "Measured reach": 14
+    }
+  },
+  "data": [
+    {
+      "path": "design/jump-tuning.json",
+      "minRows": 2,
+      "fields": {
+        "id": "id",
+        "tickHz": "positiveInt",
+        "bufferMs": "nonnegative",
+        "coyoteMs": "nonnegative",
+        "apexPx": "positive",
+        "reachPx": "positive",
+        "requiredGapPx": "nonnegative"
+      },
+      "uniqueBy": "id",
+      "ordered": [
+        [
+          "requiredGapPx",
+          "reachPx"
+        ]
+      ]
+    }
+  ],
+  "files": []
+}

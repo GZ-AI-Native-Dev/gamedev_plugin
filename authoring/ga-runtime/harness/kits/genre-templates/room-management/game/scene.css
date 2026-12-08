@@ -1,0 +1,9 @@
+.annotation.order-ticket {
+  padding: var(--ga-space-sm); border: var(--ga-border) solid var(--ga-ink);
+  box-shadow: var(--ga-shadow); rotate: -2deg; font-weight: var(--ga-weight);
+}
+.annotation.name { border: var(--ga-border) solid var(--ga-ink); border-radius: var(--ga-radius-edge); }
+.annotation.current { background: var(--ga-ink); color: var(--ga-surface); }
+.station { min-height: 50px; }
+.measure.clock { border-radius: var(--ga-radius-edge); }
+#mast h1, #mast .goal { color: var(--ga-ink); background: var(--ga-surface); }

@@ -1,0 +1,59 @@
+{
+  "id": "fishing",
+  "family": {
+    "en": "Fishing",
+    "zh-CN": "钓鱼"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Redwillow Water",
+        "zh-CN": "红柳水记"
+      },
+      "stylePack": "textured-wash"
+    },
+    {
+      "id": "lantern",
+      "title": {
+        "en": "Lantern Oxbow",
+        "zh-CN": "灯下牛轭湾"
+      },
+      "stylePack": "cozy-pixel"
+    },
+    {
+      "id": "spillway",
+      "title": {
+        "en": "Below Coppergate",
+        "zh-CN": "铜闸下游"
+      },
+      "stylePack": "flat-vector"
+    }
+  ],
+  "readme": [
+    "Fishing (`fishing`)",
+    "**Redwillow Water**, Textured Wash. Match the rig to the water and land a mixed-species survey.",
+    "**Below Coppergate**, Flat Vector. **Lantern Oxbow**, Cozy Pixel."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      2500,
+      2400,
+      750,
+      3000
+    ],
+    "phone": [
+      2400,
+      1750,
+      1650,
+      600,
+      2200
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "filesForFishing"
+  }
+}

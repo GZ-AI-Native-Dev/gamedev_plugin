@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "sessionMinutes": 2,
+  "beats": [
+    {"id":"opening","kind":"teach","intendedDifficulty":1,"rules":["K1","K2","K3"],"goal":"Get a rock near the button and decide whether to sweep."},
+    {"id":"middle","kind":"practise","intendedDifficulty":3,"rules":["K1","K2","K3"],"goal":"Get around the guards or clear a scoring rival stone."},
+    {"id":"final","kind":"climax","intendedDifficulty":5,"rules":["K1","K2","K3"],"goal":"Use the last rocks and remaining sweep energy to win on points."}
+  ],
+  "turnPressure": {
+    "turnPath": ["round"],
+    "pressurePath": ["pressure"],
+    "checkpoints": [{"turn":0,"intendedDifficulty":1},{"turn":1,"intendedDifficulty":3},{"turn":2,"intendedDifficulty":5}]
+  }
+}

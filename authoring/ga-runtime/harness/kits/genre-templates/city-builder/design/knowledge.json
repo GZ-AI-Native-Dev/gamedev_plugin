@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Hold peak runoff upstream of a low crossing so deliveries can reach the homes that depend on it.",
+      "misconception": "Build another housing block even when the added runoff will close the low road at the forecast peak.",
+      "sourceId": "epa-dry-detention",
+      "section": "Description and Flood Control",
+      "boundary": "simplified",
+      "boundaryNote": "Each season represents one peak. Paving scales runoff, basin storage subtracts from the peak, and storage drains between seasons. Units, closure level, bypass and exact storm timings are fictional.",
+      "dependsOn": ["K2"],
+      "mechanic": "When predicted water exceeds the crossing limit, the low trunk stops delivering and households can move out. Replacing a proposed housing block with a basin adds storage and avoids its roof runoff.",
+      "verification": "The matched basin-versus-homes and storage boundary cases in rules/check.mjs."
+    },
+    {
+      "id": "K2",
+      "kind": "fact",
+      "statement": "Roofs and other hard surfaces increase surface runoff relative to permeable ground.",
+      "sourceId": "epa-urban-runoff",
+      "section": "How Urbanized Areas Affect Water Quality, Increased Runoff",
+      "boundary": "simplified",
+      "boundaryNote": "The fictional catchment uses positive integer runoff increments for roads and roofs, with a constant contribution from the remainder of the watershed.",
+      "dependsOn": [],
+      "verification": "The matched housing and paving projections in rules/check.mjs."
+    },
+    {
+      "id": "K3",
+      "kind": "fact",
+      "statement": "Local rules set delivery eligibility, seasonal grants and dues, road and storage upkeep, and housing turnover.",
+      "sourceId": "borough-charter",
+      "section": "Service and upkeep",
+      "boundary": "fictionalised",
+      "boundaryNote": "The grant, household growth and tax schedules are the local game charter. All cash, families and costs are discrete resource counts.",
+      "dependsOn": [],
+      "verification": "The onboarding and seasonal ledger cases in rules/check.mjs."
+    }
+  ]
+}

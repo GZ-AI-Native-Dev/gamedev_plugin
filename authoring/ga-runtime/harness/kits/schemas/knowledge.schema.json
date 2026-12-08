@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Game-Anything internal domain rule table",
+  "description": "Sourced domain rules, player decisions and evidence that the shared simulation follows those rules.",
+  "type": "object",
+  "required": [
+    "version",
+    "goal",
+    "rules"
+  ],
+  "anyOf": [
+    { "required": ["player"] },
+    { "required": ["learner"] }
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "goal": {
+      "type": "string",
+      "description": "An observable practitioner decision the player should improve through repeated play."
+    },
+    "player": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "The intended player and their starting familiarity with the activity or genre."
+    },
+    "learner": {
+      "type": "string",
+      "deprecated": true,
+      "description": "Earlier name for player. Existing maps remain valid."
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "statement",
+          "kind",
+          "boundary",
+          "misconception",
+          "dependsOn"
+        ],
+        "anyOf": [
+          { "required": ["sourceId", "section"] },
+          { "required": ["source"] }
+        ],
+        "dependentRequired": {
+          "sourceId": ["section"],
+          "section": ["sourceId"]
+        },
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^K[0-9]+$"
+          },
+          "statement": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "skill",
+              "fact"
+            ]
+          },
+          "boundary": {
+            "description": "Accuracy in the stated scope. Contested is retained for existing maps. Resolve material uncertainty before treating a rule as ground truth.",
+            "enum": [
+              "exact",
+              "simplified",
+              "fictionalised",
+              "contested"
+            ]
+          },
+          "boundaryNote": {
+            "type": "string",
+            "description": "Applicable conditions, omitted details or deliberate departures from the source."
+          },
+          "misconception": {
+            "type": "string",
+            "description": "A plausible belief behind a tempting decision with a visible cost for a skill rule."
+          },
+          "source": {
+            "type": "string",
+            "description": "Retrievable source with issuer, edition or effective date where available, and the relevant section or data variable."
+          },
+          "sourceId": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "description": "ID from requirements.json ruleSources."
+          },
+          "section": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Section, page, constraint ID or table column used by this rule."
+          },
+          "dependsOn": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "mechanic": {
+            "type": "string",
+            "description": "The situation, action, state change, visible response and outcome the rule affects."
+          },
+          "verification": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Test or replay locator for the rule's deciding transition and outcome."
+          },
+          "objective": {
+            "type": "string",
+            "description": "Optional evidence target covering the observable action, situation and success criterion."
+          },
+          "misconceptionSource": {
+            "type": "string",
+            "description": "Evidence of a recurring mistake in the domain, or 'hypothesised'."
+          },
+          "transfer": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Optional independent cases for assessing whether the same decision holds in a different setting."
+          },
+          "jurisdiction": {
+            "type": "string"
+          },
+          "asOf": {
+            "type": "string",
+            "description": "Date on which the source applies or was reviewed for the stated scope. Use YYYY-MM-DD in new maps."
+          }
+        }
+      }
+    }
+  }
+}

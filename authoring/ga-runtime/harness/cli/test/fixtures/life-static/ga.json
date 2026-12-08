@@ -1,0 +1,9 @@
+{
+  "id": "life-static",
+  "title": "Life gate fixture",
+  "knowledgeGoal": "Exercise the renderer witness after a world action.",
+  "genre": "fixture",
+  "entry": "index.html",
+  "version": 1,
+  "playtest": { "maxSteps": 5, "rollouts": 1, "rolloutDepth": 1 }
+}

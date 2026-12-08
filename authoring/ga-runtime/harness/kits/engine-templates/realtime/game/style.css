@@ -1,0 +1,17 @@
+body { margin: 0; min-height: 100svh; }
+main { position: fixed; inset: 0; display: flex; flex-direction: column; pointer-events: none; padding: var(--ga-space-md); }
+main button { pointer-events: auto; }
+main > :not(canvas) { position: relative; z-index: 1; }
+canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; z-index: 0; }
+header, .status { display: flex; align-items: center; justify-content: space-between; gap: var(--ga-space-sm); }
+h1, p { margin: 0; }
+h1 { font-size: var(--ga-type-fluid-display); }
+#score { white-space: nowrap; }
+#goal { align-self: flex-start; margin-block: var(--ga-space-sm); }
+.status { margin-block: auto var(--ga-space-xs); }
+.controls { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--ga-space-sm); }
+.controls button { touch-action: none; }
+.acknowledged { transform: translateY(var(--ga-space-xs)); }
+.keys { margin-top: var(--ga-space-xs); }
+@media (pointer: coarse) { .keys { display: none; } }
+@media (prefers-reduced-motion: reduce) { .acknowledged { transform: none; } }

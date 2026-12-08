@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "player": "shift lead",
+      "statement": "Allocate service capacity at the limiting posts. A post with a full receiving bay cannot work, even when its own input and crew are ready.",
+      "misconception": "Assign a hire to an open post where it reduces achievable shipments, even though the same hire could cover the limiting post and ship more.",
+      "sourceId": "serial-flow",
+      "section": "Section 1, hypotheses for machines, finite buffers and simultaneous cycles, and equations (1)–(3).",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "Three serial posts, integer service and FIFO bays under blocking before service. Local rates, batches, credits, fixed rival delays and the early-delivery tiebreak are game parameters. Models neither breakdown probabilities nor actual commercial cycle times.",
+      "verification": "Run an identical batch with the same hires, then swap two posts. The simulator records a changed delivery count or arrival time. test/rules.test.mjs also compares capacity 1 with capacity 2 at fixed demand.",
+      "dependsOn": []
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "frozen": true,
+  "ruleSources": [
+    {
+      "id": "fhwa-hds-5",
+      "publisher": "Federal Highway Administration",
+      "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/12026/hif12026.pdf",
+      "version": "HDS 5, Third Edition, FHWA-HIF-12-026 (April 2012)",
+      "summary": "Combined parallel conveyance under a common headwater and discharge that overtops the road.",
+      "scope": "public"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "source": "template",
+      "text": "The near parts stock starts the hauler and delivers one load.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "gather-0"
+        ],
+        "expect": "st === 'playing' && s.turn === 1 && s.stock > 0 && s.hauler.place === 0"
+      }
+    },
+    {
+      "id": "R2",
+      "source": "domain",
+      "quote": "a domain where real rules decide the outcome",
+      "text": "An unserved forecast leaves each crossing with measurable overflow.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait"
+        ],
+        "expect": "s.report.length === 1 && s.report[0].every(r => r.spill === r.flow - r.limit && r.spill > 0)"
+      }
+    },
+    {
+      "id": "R3",
+      "source": "template",
+      "text": "In play, finish all three surges and retry the same map.",
+      "check": {
+        "kind": "play"
+      }
+    },
+    {
+      "id": "R4",
+      "source": "template",
+      "text": "Review a live map and its controls in the supplied style and both languages.",
+      "check": {
+        "kind": "visual"
+      }
+    }
+  ]
+}

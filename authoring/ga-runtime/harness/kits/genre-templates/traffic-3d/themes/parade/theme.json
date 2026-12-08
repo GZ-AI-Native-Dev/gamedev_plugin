@@ -1,0 +1,72 @@
+{
+  "id": "lantern-marshal",
+  "world": "An inland fairground where lantern wagons and drum crews merge into the evening procession.",
+  "domain": "Procession release windows and marshal pen storage (fictional festival rules, v1)",
+  "pack": "toon-3d",
+  "setting": "lantern-fairground",
+  "era": "festival-evening",
+  "art": {
+    "landmark": "pavilions",
+    "vehicle": "float",
+    "finish": "cel",
+    "ground": "#7777b7",
+    "edge": "#434365",
+    "road": "#484266",
+    "building": "#b778b9",
+    "trim": "#ffc782",
+    "main": "#9fe4c9",
+    "cross": "#ffd17e",
+    "sky": "#aaa8e4",
+    "deep": "#605684",
+    "lamp": "#fa737c",
+    "sun": "#ffe0bd",
+    "fill": "#c7c3f4",
+    "deck": "#e2bdd9",
+    "awning": "#794e9e",
+    "cargo": "#ffa372"
+  },
+  "locales": {
+    "en": {
+      "title": "Lantern Marshal",
+      "subtitle": "Send the lanterns through together.",
+      "goal": "Finish with average waits of {limit} s or less. Two blocked windows in a row halt the parade.",
+      "main": "Parade",
+      "cross": "Crew",
+      "junctions": [
+        "Ribbon",
+        "Drum",
+        "Lantern"
+      ],
+      "phases": [
+        "Lead wagons",
+        "Drums arrive",
+        "Lantern finale"
+      ],
+      "win": "Parade through",
+      "loss": "Parade halted",
+      "delayLoss": "The finale missed its cue",
+      "intro": "Give the parade more green."
+    },
+    "zh-CN": {
+      "title": "灯游巡场",
+      "subtitle": "让灯车一串串驶过。",
+      "goal": "散场时平均等待不超过 {limit} 秒。连续两轮堵住，灯游暂停。",
+      "main": "灯车道",
+      "cross": "支队",
+      "junctions": [
+        "彩绸",
+        "鼓队",
+        "灯阵"
+      ],
+      "phases": [
+        "头车集合",
+        "鼓队入场",
+        "压轴灯阵"
+      ],
+      "win": "灯游顺利通过",
+      "loss": "灯游暂停",
+      "delayLoss": "压轴灯阵误了点",
+      "intro": "多给灯车道一点绿灯。"
+    }
+  }
+}

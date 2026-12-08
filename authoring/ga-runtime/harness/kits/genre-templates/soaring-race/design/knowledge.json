@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "section": "Bank and stall",
+      "statement": "A steeper bank raises the stall speed.",
+      "misconception": "Slow down further when banking hard.",
+      "verification": "From the same airspeed, compare sharp and shallow turns near stall speed.",
+      "kind": "skill",
+      "sourceId": "cup-rulebook",
+      "source": "design/domain.md",
+      "accuracy": "fictionalised",
+      "boundary": "fictionalised",
+      "boundaryNote": "Point-mass flight on one track with a cross-track orbit. The equipment and airflow values are fictional.",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "section": "Straight glide",
+      "statement": "Faster flight through sink can preserve altitude over distance.",
+      "misconception": "Use the same low target speed in sink and lift.",
+      "verification": "At the same wind, change vertical air and compare the minimizing target.",
+      "kind": "fact",
+      "sourceId": "cup-rulebook",
+      "source": "design/domain.md",
+      "accuracy": "fictionalised",
+      "boundary": "fictionalised",
+      "boundaryNote": "Point-mass flight on one track with a cross-track orbit. The equipment and airflow values are fictional.",
+      "dependsOn": []
+    },
+    {
+      "id": "K3",
+      "section": "Lift",
+      "statement": "Bank in positive lift to build altitude for the next leg.",
+      "misconception": "Circle in sink or keep going straight through a useful column when the finish is short.",
+      "verification": "At the same column entrance, compare circling with waiting in a straight line.",
+      "kind": "skill",
+      "sourceId": "cup-rulebook",
+      "source": "design/domain.md",
+      "accuracy": "fictionalised",
+      "boundary": "fictionalised",
+      "boundaryNote": "Point-mass flight on one track with a cross-track orbit. The equipment and airflow values are fictional.",
+      "dependsOn": []
+    },
+    {
+      "id": "K4",
+      "section": "Arrival",
+      "statement": "A ridge can reduce the direct-glide margin even when the finish elevation is reachable.",
+      "misconception": "Use only the clearance at the finish line.",
+      "verification": "Change the ridge height with the seed and aircraft held fixed.",
+      "kind": "fact",
+      "sourceId": "cup-rulebook",
+      "source": "design/domain.md",
+      "accuracy": "fictionalised",
+      "boundary": "fictionalised",
+      "boundaryNote": "Point-mass flight on one track with a cross-track orbit. The equipment and airflow values are fictional.",
+      "dependsOn": []
+    },
+    {
+      "id": "K5",
+      "section": "Visibility",
+      "statement": "A cloudless source can still lift the wing.",
+      "misconception": "Ignore a positive instrument when the sky is clear.",
+      "verification": "Change only the visibility flag and check equal physical lift and different cloud cues.",
+      "kind": "fact",
+      "sourceId": "cup-rulebook",
+      "source": "design/domain.md",
+      "accuracy": "fictionalised",
+      "boundary": "fictionalised",
+      "boundaryNote": "Point-mass flight on one track with a cross-track orbit. The equipment and airflow values are fictional.",
+      "dependsOn": []
+    }
+  ]
+}

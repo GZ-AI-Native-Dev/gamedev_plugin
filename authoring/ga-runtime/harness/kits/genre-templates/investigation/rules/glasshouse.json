@@ -1,0 +1,10 @@
+{
+  "rounds": 6,
+  "browserTier": 2,
+  "targets": [1, 3, 5],
+  "budgets": [[18, 16, 15], [13, 12, 10], [12, 9, 7]],
+  "wrongCost": 3,
+  "window": [4, 7],
+  "offsets": [-11, -7, 6, 10],
+  "openingCause": 1
+}

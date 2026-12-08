@@ -1,0 +1,140 @@
+:root {
+  --tutorial-top: 100px;
+  --font-readable: max(18px, var(--ga-type-body));
+}
+body { background: var(--ga-sky); }
+#mast { max-width: 1260px; margin-inline: auto; }
+#mast h1 {
+  letter-spacing: -.045em;
+  font-size: clamp(38px, 4.4vw, 65px);
+  overflow-wrap: anywhere;
+}
+#mast .goal {
+  background: var(--ga-surface);
+  padding: 4px 8px;
+  margin-inline-start: -3px;
+}
+#mast .measure {
+  border: 1px solid var(--ga-ink);
+  font-size: var(--font-readable);
+  padding: 3px 9px;
+}
+.measure [data-ga-meter-label] { margin-inline-end: .35em; }
+#mast .round { background: var(--ga-ink); color: var(--ga-surface); }
+#mast .cash { border-style: dashed; }
+#settings .setting, #menu button, #end button { font-size: var(--font-readable); }
+.annotation, .ga-tutorial :is(.ga-tooltip, .ga-toast, .ga-button), #news, .target {
+  font-size: var(--font-readable);
+}
+.rail-side, .rail-clock {
+  background: transparent;
+  padding: 3px 4px;
+  font-weight: 700;
+  translate: 0 0;
+  line-height: 1.1;
+}
+.rail-side { border-block-end: 2px solid currentColor; }
+.rail-clock { translate: -100% 0; width: max-content; }
+.rail-count {
+  background: var(--ga-ink);
+  color: var(--ga-surface);
+  padding: 1px 7px;
+  line-height: 1.13;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.post-name {
+  background: var(--ga-surface);
+  padding: 1px 8px;
+  border: 1px solid color-mix(in srgb, var(--ga-ink) 40%, transparent);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.tray-caption {
+  background: transparent;
+  padding: 3px 11px;
+  font-weight: 600;
+}
+.tray-caption.selected-crew { padding-block: 8px; }
+.target {
+  max-width: none;
+  min-height: 45px;
+  padding: 6px 6px;
+  white-space: normal;
+}
+.target:focus-visible { outline: 3px solid var(--ga-accent); outline-offset: 4px; }
+.target.hire {
+  min-height: 70px;
+  box-shadow: 3px 4px 0 color-mix(in srgb, var(--ga-ink) 48%, transparent);
+}
+.target.hire .symbol, .target.lever .symbol { color: var(--ga-accent); }
+.target.hire[data-primary] .symbol, .target.lever[data-primary] .symbol { color: inherit; }
+.target .action-sub { margin-top: 3px; font-size: var(--font-readable); line-height: 1.02; white-space: nowrap; }
+.target.pass { box-shadow: none; }
+#news {
+  bottom: 21px;
+  left: 50%;
+  translate: -50% 0;
+  width: max-content;
+  max-width: min(55vw, 530px);
+  text-align: center;
+  font-weight: 700;
+}
+#news[data-tone="success"] {
+  background: var(--ga-surface);
+  color: var(--ga-ink);
+  border-color: var(--ga-success);
+}
+#news[data-tone="danger"] {
+  background: var(--ga-surface);
+  color: var(--ga-ink);
+  border-color: var(--ga-danger);
+}
+.ga-tutorial__controls { inset: auto auto var(--safe) var(--safe); }
+.ga-tutorial__prompt, .ga-tutorial__confirmed { line-height: 1.14; }
+[data-pack="bold-comic"] #mast h1 { font-family: Impact, system-ui, sans-serif; letter-spacing: -.02em; }
+[data-pack="flat-vector"] .rail-side { border-color: var(--ga-success); }
+[data-pack="ink-and-paper"] .hire { border-block-start-width: 3px; }
+@media (max-width: 679px) {
+  #mast { inset-inline: 13px; top: 56px; }
+  #mast h1 { font-size: clamp(29px, 8.1vw, 44px); }
+  #mast .goal { margin-top: 4px; font-size: 16px; }
+  #mast .measure { font-size: 14px; padding: 3px 6px; }
+  #settings { top: -47px; }
+  #settings .setting { font-size: 14px; min-height: 44px; padding: 4px 9px; }
+  .ga-tutorial__controls { inset: 10px auto auto 13px; }
+  .ga-tutorial__controls .ga-button { font-size: 13px; min-height: 44px; padding: 4px 8px; }
+  .rail-side, .rail-clock { font-size: 15px; }
+  .post-name, .target, .target .action-sub { font-size: 14px; padding-inline: 3px; }
+  .target.hire .symbol { display: block; margin: 0 0 3px; }
+  .tray-caption { font-size: 14px; }
+  #news { bottom: 13px; left: auto; right: 12px; translate: none; max-width: 62vw; font-size: 14px; }
+  .ga-tutorial__prompt, .ga-tutorial__confirmed { font-size: 15px !important; max-inline-size: 210px; }
+}
+@media (max-height: 710px) and (min-width: 680px) {
+  #mast h1 { font-size: 42px; }
+  #mast .measure { padding-block: 2px; }
+}
+
+#mast .subtitle { font-size: var(--font-readable); font-weight: 600; padding-block: 3px; }
+[data-ga-race-running] :is(.race-reveal, #stats .score) { visibility: hidden; }
+@media (min-width: 900px) {
+  #mast .goal { position: absolute; right: 0; top: 47px; }
+  #mast #stats { position: absolute; right: 0; top: 77px; }
+}
+@media (min-width: 680px) and (max-width: 899px) {
+  #mast h1 { font-size: 37px; }
+}
+@media (max-width: 679px) {
+  #mast .subtitle { font-size: 15px; padding-block: 2px 0; }
+}
+
+#end { padding: 16px; }
+#heat-ledger {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 64 / 25;
+  margin: 0 auto 12px;
+}
+#end #restart { width: 100%; }

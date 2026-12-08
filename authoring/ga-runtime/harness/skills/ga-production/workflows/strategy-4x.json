@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/strategy-4x.md": {
+      "Era and victory model": 20,
+      "Civilizations and asymmetry": 18,
+      "Turn order and diplomacy": 18,
+      "AI and counterplay": 18,
+      "Campaign scale": 20
+    }
+  },
+  "data": [
+    {
+      "path": "game/data/factions.json",
+      "minRows": 2,
+      "fields": {
+        "id": "id",
+        "country": "text",
+        "startRegion": "id",
+        "uniqueRule": "text",
+        "openingUnit": "id"
+      },
+      "uniqueBy": "id",
+      "distinct": [
+        "country"
+      ],
+      "references": [
+        {
+          "field": "startRegion",
+          "path": "game/data/regions.json",
+          "target": "id"
+        },
+        {
+          "field": "openingUnit",
+          "path": "game/data/units.json",
+          "target": "id"
+        }
+      ]
+    },
+    {
+      "path": "game/data/techs.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "era": "positiveInt",
+        "requires": "ids",
+        "cost": "positive",
+        "unlock": "text"
+      },
+      "uniqueBy": "id",
+      "acyclic": "requires",
+      "references": [
+        {
+          "field": "requires",
+          "path": "game/data/techs.json",
+          "target": "id"
+        }
+      ]
+    },
+    {
+      "path": "game/data/regions.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "terrain": "text",
+        "yields": "text",
+        "neighbors": "nonemptyIds"
+      },
+      "uniqueBy": "id",
+      "references": [
+        {
+          "field": "neighbors",
+          "path": "game/data/regions.json",
+          "target": "id"
+        }
+      ]
+    },
+    {
+      "path": "game/data/units.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "role": "text",
+        "cost": "nonnegative",
+        "movement": "positive",
+        "counteredBy": "id"
+      },
+      "uniqueBy": "id",
+      "references": [
+        {
+          "field": "counteredBy",
+          "path": "game/data/units.json",
+          "target": "id"
+        }
+      ]
+    },
+    {
+      "path": "game/data/scenarios.json",
+      "minRows": 3,
+      "fields": {
+        "beat": "id",
+        "region": "id",
+        "factions": "nonemptyIds",
+        "seed": "integer",
+        "victoryRule": "text"
+      },
+      "uniqueBy": "beat",
+      "coverBeats": "beat",
+      "references": [
+        {
+          "field": "region",
+          "path": "game/data/regions.json",
+          "target": "id"
+        },
+        {
+          "field": "factions",
+          "path": "game/data/factions.json",
+          "target": "id"
+        }
+      ]
+    }
+  ],
+  "files": []
+}

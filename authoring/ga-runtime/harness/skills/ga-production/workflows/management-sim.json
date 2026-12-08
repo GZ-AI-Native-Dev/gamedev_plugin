@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/management.md": {
+      "Stock and flow": 18,
+      "Policy comparisons": 16,
+      "Distress and recovery": 14
+    }
+  },
+  "data": [
+    {
+      "path": "design/economy-runs.json",
+      "minRows": 3,
+      "fields": {
+        "seed": "integer",
+        "scenario": [
+          "baseline",
+          "misconception",
+          "stress"
+        ],
+        "policy": "text",
+        "turns": "positiveInt",
+        "outcome": [
+          "won",
+          "lost"
+        ],
+        "metric": "text",
+        "value": "number"
+      },
+      "covers": {
+        "scenario": [
+          "baseline",
+          "misconception",
+          "stress"
+        ]
+      }
+    }
+  ],
+  "files": []
+}

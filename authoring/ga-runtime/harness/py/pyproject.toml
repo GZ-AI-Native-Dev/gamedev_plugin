@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ga-harness"
+version = "0.1.1"
+requires-python = ">=3.10"
+dependencies = ["numpy", "playwright"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["ga_harness*"]

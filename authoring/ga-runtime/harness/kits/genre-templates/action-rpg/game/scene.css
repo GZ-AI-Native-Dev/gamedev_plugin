@@ -1,0 +1,130 @@
+:root {
+  --tutorial-top: 80px;
+  --safe: clamp(14px, 4vw, 60px);
+  --panel-light: color-mix(in srgb, var(--ga-surface) 83%, var(--ga-sky));
+}
+#stage { isolation: isolate; background: var(--ga-night); }
+#mast { top: clamp(17px, 4vh, 44px); }
+#mast h1 {
+  color: var(--ga-surface);
+  max-width: calc(100% - 260px);
+  letter-spacing: -.065em;
+  text-shadow: 0 3px var(--ga-night), 0 0 20px var(--ga-night);
+}
+#mast .subtitle {
+  width: fit-content;
+  margin-top: 9px;
+  color: var(--ga-surface);
+  font-size: 15px;
+  line-height: 1.25;
+  letter-spacing: .065em;
+  font-weight: 650;
+  text-shadow: 0 2px var(--ga-night), 0 0 10px var(--ga-night);
+}
+#mast .goal {
+  width: fit-content;
+  max-width: 100%;
+  color: var(--ga-ink);
+  background: var(--ga-surface);
+  padding: 4px 8px;
+  margin-top: 7px;
+  font-size: 16px;
+  box-shadow: 2px 2px 0 var(--ga-ink);
+}
+#stats { margin-top: 8px; gap: 5px; }
+#stats .measure { font-size: 14px; border: 1px solid var(--ga-ink); padding: 4px 7px; }
+#stats .measure.round { background: var(--ga-ground); }
+#stats .measure[data-ga-level="danger"] { color: var(--ga-on-accent); }
+#settings .setting { font-size: 14px; padding-inline: 9px; }
+
+.annotation.bay-name {
+  padding: 7px 15px;
+  border: 1px solid var(--ga-ink);
+  color: var(--ga-surface);
+  background: var(--ga-ink);
+  font-size: 15px;
+  white-space: nowrap;
+  letter-spacing: .09em;
+}
+.annotation.drive-label, .annotation.torque {
+  color: var(--ga-ink);
+  background: var(--ga-surface);
+  border: 1px solid var(--ga-ink);
+  white-space: nowrap;
+  font-size: 14px;
+  min-width: 85px;
+}
+.annotation.drive-label { border-bottom-width: 2px; }
+.annotation.drive-label.warning { color: var(--ga-on-accent); background: var(--ga-danger); }
+.annotation.torque { font-variant-numeric: tabular-nums; }
+.target.strike { white-space: nowrap; padding: 7px 9px; }
+.target.footstep {
+  padding: 0;
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  color: var(--ga-surface);
+  background: var(--ga-ink);
+  border: 1px solid var(--ga-surface);
+  box-shadow: 0 3px 0 var(--ga-night);
+  font-size: 23px;
+}
+.target.footstep:is(:hover, :focus-visible) { color: var(--ga-ink); background: var(--ga-surface); }
+.target.footstep .symbol { margin: 0; }
+.target.pivot { color: var(--ga-on-accent); background: var(--ga-accent); }
+.target.command { padding: 5px 9px; white-space: nowrap; }
+.target.fitting { border-width: 2px; min-height: 67px; }
+.target.fitting .action-sub { font-size: 14px; }
+.target.fitting.weak .action-sub { text-decoration: underline; text-decoration-color: var(--ga-danger); }
+.annotation.equipped, .annotation.controls-hint, .annotation.bench-hint {
+  color: var(--ga-surface);
+  background: var(--ga-ink);
+  border: 1px solid var(--ga-surface);
+  font-size: 14px;
+  white-space: nowrap;
+}
+.annotation.equipped { max-width: 116px; white-space: normal; }
+.annotation.plate-label { border: 2px solid var(--ga-ink); font-weight: 750; }
+#news { max-width: min(350px, calc(100% - 28px)); padding: 7px 11px; font-size: 15px; }
+.ga-tutorial { display: contents; }
+.ga-tutorial > * { position: fixed; z-index: 9; }
+.ga-tutorial__live { inset-inline-end: 100%; inline-size: max-content; white-space: nowrap; }
+.ga-tutorial__prompt, .ga-tutorial__confirmed {
+  padding: 8px 11px;
+  font-size: 15px;
+  line-height: 1.17;
+  max-inline-size: min(230px, calc(100% - 16px));
+}
+.ga-tutorial__toggle { font-size: 14px; }
+#menu button { margin: 5px; }
+html[data-pack="bold-comic"] #mast h1 { letter-spacing: -.04em; text-transform: uppercase; }
+html[data-pack="ink-and-paper"] #mast h1 { letter-spacing: -.05em; }
+html[data-pack="ink-and-paper"] .annotation.bay-name { letter-spacing: .04em; }
+@media (max-width: 679px) {
+  :root { --tutorial-top: 166px; --safe: 14px; }
+  #mast { top: 57px; }
+  #mast h1 { font-size: clamp(25px, 8vw, 34px); max-width: 100%; }
+  #mast .subtitle { margin-top: 5px; font-size: 14px; }
+  #mast .goal { font-size: 14px; margin-top: 4px; }
+  #settings { top: -46px; gap: 4px; }
+  #settings .setting { font-size: 13px; min-block-size: 44px; padding: 3px 8px; }
+  #stats { margin-top: 6px; }
+  #stats .measure { padding: 4px 5px; font-size: 13px; }
+  .annotation.bay-name { font-size: 14px; letter-spacing: .05em; }
+  .target.strike { font-size: 15px; }
+  .target.strike .symbol, .target.dodge .symbol { margin-inline-end: 4px; }
+  .target.command { font-size: 14px; }
+  .annotation.equipped { max-width: 68px; padding-inline: 5px; }
+  .target.fitting { padding-inline: 5px; font-size: 16px; }
+  .target.fitting .action-sub { font-size: 13px; }
+}
+
+@media (min-width: 680px) {
+  #mast .subtitle, #mast .goal, #stats .measure, #settings .setting, #news,
+  .annotation.bay-name, .annotation.drive-label, .annotation.torque, .annotation.equipped,
+  .annotation.controls-hint, .annotation.bench-hint, .target.fitting .action-sub,
+  .ga-tutorial__prompt, .ga-tutorial__confirmed, .ga-tutorial__toggle {
+    font-size: 18px;
+  }
+}

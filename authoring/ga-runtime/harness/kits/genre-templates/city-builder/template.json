@@ -1,0 +1,67 @@
+{
+  "id": "city-builder",
+  "family": {
+    "en": "City builder",
+    "zh-CN": "城市建造"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Rainline Borough",
+        "zh-CN": "雨线小镇"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "silt-gate",
+      "title": {
+        "en": "Silt Gate Ward",
+        "zh-CN": "泥闸街区"
+      },
+      "stylePack": "ink-and-paper"
+    },
+    {
+      "id": "thawlight",
+      "title": {
+        "en": "Thawlight Town",
+        "zh-CN": "融雪小镇"
+      },
+      "stylePack": "cozy-pixel"
+    }
+  ],
+  "readme": [
+    "City builder (`city-builder`)",
+    "**Rainline Borough**, Flat Vector. Zone lots, connect roads, and protect deliveries from floods.",
+    "**Silt Gate Ward**, Ink & Paper. **Thawlight Town**, Cozy Pixel."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      2200,
+      2050,
+      700,
+      2700
+    ],
+    "phone": [
+      2300,
+      1450,
+      1350,
+      550,
+      1900
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "cityBuilderFiles",
+    "args": [
+      "root",
+      "config",
+      "theme",
+      "options",
+      "styleFiles",
+      "dependencies"
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "id": "last-lantern",
+  "world": "ward-council",
+  "pack": "ink-and-paper",
+  "art": {
+    "scene": "ward"
+  },
+  "locales": {
+    "en": {
+      "title": "The Last Lantern",
+      "goal": "Win the last vote and keep the ward lit.",
+      "first": "Open the petition on the lectern.",
+      "confirm": "The petition is open.",
+      "next": "Ask Ila to testify, or walk Renn home.",
+      "roles": [
+        [
+          "Mara",
+          "Keeper",
+          "Show the ledger"
+        ],
+        [
+          "Bo",
+          "Lamplighter",
+          "Vouch for the work"
+        ],
+        [
+          "Sol",
+          "Steward",
+          "Offer a concession"
+        ]
+      ],
+      "chapter": [
+        "The Petition",
+        "The Hearing",
+        "The Last Vote"
+      ],
+      "people": [
+        "Ila · Shopkeeper",
+        "Renn · Night porter",
+        "Sera · Chair"
+      ],
+      "choices": [
+        "Read petition",
+        "Bring Ila as witness",
+        "Escort Renn home",
+        "Call the vote",
+        "Recall the delegates",
+        "Wait"
+      ],
+      "concerns": [
+        "Costs",
+        "Trust",
+        "Access"
+      ],
+      "lines": [
+        [
+          "Who pays for the new oil?",
+          "Let me see last winter’s spending.",
+          "How much is left in the repair fund?"
+        ],
+        [
+          "Who will make the nightly rounds?",
+          "Can you get a crew out in the cold?",
+          "The last crew never came back. Will you?"
+        ],
+        [
+          "The west steps need a lamp too.",
+          "Can the late shift have a share of the oil?",
+          "Give our alley a place on the rota."
+        ]
+      ],
+      "went": [
+        "Ila promised her testimony. Her vote follows the hearing if it passes.",
+        "Renn is counting on an escort. He can bring both delegates back.",
+        "The crew heads in without a promise.",
+        "That answered the objection. One delegate signs on.",
+        "The objection stands.",
+        "The shift bell rang. Two abstaining delegates stepped out.",
+        "Ila has brought her signed testimony.",
+        "Ila kept her word. Her vote stays with you.",
+        "Renn has saved a place by the door.",
+        "The runner brought back one delegate.",
+        "Renn returns with both delegates.",
+        "The hearing backed your crew.",
+        "The hearing went against you. You can still take the next vote."
+      ],
+      "result": [
+        "The lamps stay lit",
+        "A dark ward",
+        "The ward approved the night rota. Your crew can light the west steps.",
+        "The chamber fell below quorum. The chair could not put the motion to a vote.",
+        "The motion fell short of the votes it needed."
+      ],
+      "props": [
+        "Petition",
+        "Council hall",
+        "Ballot box"
+      ],
+      "names": [
+        "Mara",
+        "Bo",
+        "Sol"
+      ]
+    },
+    "zh-CN": {
+      "title": "末盏灯",
+      "goal": "赢得最后一票，让街坊的灯继续亮着。",
+      "first": "打开讲台上的请愿书。",
+      "confirm": "请愿书打开了。",
+      "next": "邀请伊拉作证，或答应送雷恩回家。",
+      "roles": [
+        [
+          "玛拉",
+          "账房",
+          "出示账本"
+        ],
+        [
+          "阿柏",
+          "点灯人",
+          "为灯队担保"
+        ],
+        [
+          "索尔",
+          "管事",
+          "答应让步"
+        ]
+      ],
+      "chapter": [
+        "请愿",
+        "听证",
+        "最后表决"
+      ],
+      "people": [
+        "伊拉 · 店主",
+        "雷恩 · 夜班搬运工",
+        "塞拉 · 主席"
+      ],
+      "choices": [
+        "打开请愿书",
+        "请伊拉作证",
+        "护送雷恩回家",
+        "开始表决",
+        "请代表回来",
+        "等一等"
+      ],
+      "concerns": [
+        "开支",
+        "信用",
+        "灯火分配"
+      ],
+      "lines": [
+        [
+          "添灯油的钱谁出？",
+          "给我看看去年冬天的账。",
+          "维修经费还剩多少？"
+        ],
+        [
+          "谁来晚上巡街？",
+          "天这么冷，你们还能派人来吗？",
+          "上一班人说来就没来了。你们呢？"
+        ],
+        [
+          "西边台阶也得有盏灯。",
+          "能给上晚班的人留点灯油吗？",
+          "把我们巷子也排进巡灯班吧。"
+        ]
+      ],
+      "went": [
+        "伊拉答应作证。听证通过，她会继续投赞成票。",
+        "雷恩在等你护送。他能把两位代表请回来。",
+        "灯队没许下承诺，直接进了会场。",
+        "疑虑解开了。一位代表投向你们。",
+        "代表的疑虑还在。",
+        "换班钟响了。两位弃权的代表离开了会场。",
+        "伊拉带来了她签过字的证词。",
+        "伊拉履行了承诺，继续投赞成票。",
+        "雷恩在门边留了位置。",
+        "传话人请回了一位代表。",
+        "雷恩带着两位代表回来了。",
+        "听证会支持了你们。",
+        "听证没通过。下一场表决仍可争取。"
+      ],
+      "result": [
+        "灯火长明",
+        "街坊熄灯",
+        "议事会通过夜间巡灯方案。你们可以点亮西边的台阶了。",
+        "在场代表不足，主席无法把动议交付表决。",
+        "赞成票没达到门槛。"
+      ],
+      "props": [
+        "请愿书",
+        "议事厅",
+        "票箱"
+      ],
+      "names": [
+        "玛拉",
+        "阿柏",
+        "索尔"
+      ]
+    }
+  }
+}

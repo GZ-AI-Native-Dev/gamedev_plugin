@@ -1,0 +1,25 @@
+:root { color-scheme: dark; font: 500 16px/1.25 system-ui, sans-serif; background: #173f47; color: #f2f3f4; }
+html, body { margin: 0; min-height: 100dvh; overflow: hidden; }
+[hidden] { display: none !important; }
+[data-ga-world] { position: fixed; inset: 0; overflow: hidden; }
+#canvas { display: block; width: 100%; height: 100%; }
+#loading { position: fixed; inset: 50% 0 auto; margin: 0; padding: 0.5rem; text-align: center; }
+#hud { position: fixed; inset: max(1rem, env(safe-area-inset-top)) 0 auto; display: flex; flex-wrap: wrap;
+  justify-content: center; gap: 0.35rem 1rem; pointer-events: none; text-align: center; }
+#hud span, #feedback { padding: 0.45rem 0.7rem; background: #303641; border: 1px solid #9da8b2; border-radius: 0.2rem; }
+#feedback { position: fixed; left: 50%; bottom: 18%; transform: translateX(-50%); text-align: center; pointer-events: none; }
+#feedback:empty { display: none; }
+button { color: #f2f3f4; background: #303641; border: 1px solid #c2cbd4; font: inherit; cursor: pointer; touch-action: manipulation; }
+[data-ga-action] { position: absolute; transform: translate(-50%, -50%); min-width: 64px; min-height: 48px;
+  padding: 0.3rem 0.5rem; border-radius: 0.2rem; }
+[data-ga-action]::before { content: ''; display: block; margin: 0 auto 0.2rem; width: 10px; height: 10px;
+  background: #e2e4e7; transform: rotate(45deg); }
+[data-ga-action="left"] { left: 26%; top: 47%; }
+[data-ga-action="right"] { left: 74%; top: 47%; }
+[data-ga-action="wait"] { left: 50%; top: 81%; }
+button:focus-visible { outline: 3px solid #f2f3f4; outline-offset: 3px; }
+#restart { position: fixed; bottom: 7%; left: 50%; transform: translateX(-50%); min-height: 44px; padding: 0 1rem; }
+#speech { position: absolute; transform: translate(-50%, -100%); display: flex; align-items: center; gap: 0.35rem;
+  max-width: 36vw; padding: 0.28rem 0.44rem; background: #303641; color: #f2f3f4; border: 1px solid #9da8b2;
+  border-radius: 0.3rem; pointer-events: none; }
+#speech canvas { width: 24px; height: 24px; flex: none; image-rendering: pixelated; }

@@ -1,0 +1,59 @@
+{
+  "id": "story-rpg",
+  "family": {
+    "en": "Story RPG",
+    "zh-CN": "剧情角色扮演"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "The Last Lantern",
+        "zh-CN": "末盏灯"
+      },
+      "stylePack": "ink-and-paper"
+    },
+    {
+      "id": "echo-archive",
+      "title": {
+        "en": "Index of Echoes",
+        "zh-CN": "回声索引"
+      },
+      "stylePack": "bold-comic"
+    },
+    {
+      "id": "zenith",
+      "title": {
+        "en": "The Zenith Relay",
+        "zh-CN": "天顶接力"
+      },
+      "stylePack": "flat-vector"
+    }
+  ],
+  "readme": [
+    "Story RPG (`story-rpg`)",
+    "**The Last Lantern**, Ink & Paper. Make a promise, answer objections with a small party, and restore quorum before the last vote.",
+    "**Index of Echoes**, Bold Comic. **The Zenith Relay**, Flat Vector."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      2200,
+      2050,
+      700,
+      2700
+    ],
+    "phone": [
+      2300,
+      1450,
+      1350,
+      550,
+      1900
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "packageFiles"
+  }
+}

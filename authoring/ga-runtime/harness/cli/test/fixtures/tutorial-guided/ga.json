@@ -1,0 +1,11 @@
+{
+  "id": "tutorial-guided",
+  "title": "火车放行",
+  "knowledgeGoal": "Route the train onto the bridge before clearing its signal.",
+  "genre": "Puzzle",
+  "entry": "game/skills/ga-ux-flow/kit/demo/index.html",
+  "version": "1.0.0",
+  "viewport": { "width": 1280, "height": 800 },
+  "i18n": { "locales": ["zh-CN", "en"], "default": "zh-CN", "dir": "game/skills/ga-ux-flow/kit/demo/i18n" },
+  "onboarding": { "firstAction": "pull-lever" }
+}

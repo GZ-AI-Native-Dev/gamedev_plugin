@@ -1,0 +1,15 @@
+{
+  "id": "anim-fixture",
+  "title": "Tide Lock",
+  "knowledgeGoal": "Fixture for coupled sluice and water cues",
+  "genre": "simulation",
+  "entry": "game/index.html",
+  "version": "1.0.0",
+  "viewport": { "width": 640, "height": 380 },
+  "anim": {
+    "cases": [
+      { "id": "lower-sluice", "seed": 7, "prefix": [], "action": "lower" },
+      { "id": "raise-sluice", "seed": 7, "prefix": ["lower"], "action": "raise" }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "id": "voxel-workshop",
+  "name": {
+    "en": "Voxel Workshop",
+    "zh-CN": "体素工坊"
+  },
+  "description": {
+    "en": "A cutaway clay workshop with stepped shapes, matte glazes and a clear line from press to kiln to packing rack.",
+    "zh-CN": "敞顶的陶坯工坊里，台阶轮廓与哑光釉色串起压模、进窑和装箱。"
+  },
+  "sampleTitle": {
+    "en": "Kiln Shift",
+    "zh-CN": "小窑开炉"
+  },
+  "dimension": "3d",
+  "style": "voxel",
+  "engines": [
+    "3d"
+  ],
+  "references": [
+    {
+      "title": "Reference: The Touryst",
+      "page": "https://www.shinen.com/press/sheet.php?p=The_Touryst%28Switch%29",
+      "screenshot": "https://www.shinen.com/press/The_Touryst%28Switch%29/images/screen_02.jpg",
+      "observation": "Compare the separation of block silhouettes at miniature scale and the contrast of lit faces with their sides."
+    }
+  ],
+  "tokens": {
+    "palette": {
+      "sky": "#e4ceaf",
+      "surface": "#fff1d8",
+      "ink": "#322822",
+      "accent": "#215952",
+      "on-accent": "#fff1d8",
+      "danger": "#973d31",
+      "success": "#27634e",
+      "mid": "#a6583c",
+      "night": "#483138",
+      "ground": "#bd9671"
+    },
+    "type": {
+      "family": "Outfit",
+      "weight": 600,
+      "serif": false,
+      "scale": [
+        12,
+        17,
+        22,
+        38,
+        65
+      ]
+    },
+    "spacing": [
+      4,
+      8,
+      14,
+      22,
+      32
+    ],
+    "radii": [
+      4,
+      6
+    ],
+    "border": 2,
+    "shadow": "0 4px 0 #75533d"
+  },
+  "render": {
+    "camera": "Near-frontal orthographic cutaway with deeper pitch on portrait screens. Keep both press faces and the raised rack inside the safe frame.",
+    "recipe": "Use quarter-unit grid blocks, group by opaque material, and interpolate contact anchors over a quiet clay work lane."
+  },
+  "motion": {
+    "fastMs": 120,
+    "actionMs": 1080,
+    "idleMs": 2800,
+    "ease": "cubic-bezier(.22,.75,.27,1)",
+    "direction": "Seat the clay, trace its route to the kiln, hold the firing beat, then land it at the rack or scrap tray."
+  },
+  "audio": {
+    "mood": "A short wooden knock when a finished piece seats in its rack.",
+    "cue": "contact.ogg",
+    "moodId": "cozy",
+    "alternateMoodIds": [
+      "playful"
+    ]
+  },
+  "rules": {
+    "do": [
+      "Keep both press silhouettes and the current order visible above the contact plane.",
+      "Give target, accepted piece and rejected piece distinct shapes as well as colors."
+    ],
+    "avoid": [
+      "Keep tall fixtures off the sightline to a target and reserve bright brass for active contacts."
+    ]
+  },
+  "assets": [
+    {
+      "path": "display.woff2",
+      "kind": "font",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.3.0/files/outfit-latin-600-normal.woff2",
+      "sha256": "8cfe15c2c6de6ef8efff3eedbd52a383ac9ef23d6c23f6cd9f9b838f5f37dc36",
+      "license": "OFL-1.1",
+      "author": "Outfit Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/outfit/about",
+      "licensePath": "OFL.txt"
+    },
+    {
+      "path": "OFL.txt",
+      "kind": "reference",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.3.0/LICENSE",
+      "sha256": "0e5fcef5d93bfcae273c11c00f0bb453d3b5491860e1ac8b658767b7577c938f",
+      "license": "OFL-1.1",
+      "author": "Outfit Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/outfit/about"
+    },
+    {
+      "path": "contact.ogg",
+      "kind": "audio",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactPlank_medium_001.ogg",
+      "sha256": "d7c304319f8beac616231b62041fa8da74045b62d7155965516efb9b19303df4",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds",
+      "licensePath": "CC0.txt"
+    },
+    {
+      "path": "CC0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/License.txt",
+      "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds"
+    },
+    {
+      "path": "lantern.glb",
+      "kind": "model",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/fantasy-town/lantern.glb",
+      "sha256": "f270637e3083d6e84a30626ee05df2b09597a642985a7f5c3e4ab5bb1c7a8d55",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "art-cc0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit"
+    },
+    {
+      "path": "Textures/colormap.png",
+      "kind": "texture",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/fantasy-town/Textures/colormap.png",
+      "sha256": "4aac939dc33195e35caf8c382ee3cb170054da763577f22d3c22692ec6afccdf",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit",
+      "licensePath": "art-cc0.txt"
+    }
+  ],
+  "family": {
+    "id": "fantasy-town-kit",
+    "author": "Kenney Vleugels",
+    "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit"
+  }
+}

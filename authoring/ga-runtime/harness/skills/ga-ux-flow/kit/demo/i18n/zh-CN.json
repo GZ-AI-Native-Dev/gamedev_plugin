@@ -1,0 +1,15 @@
+{
+  "title": "火车放行",
+  "pull": "拉动扳手",
+  "clear": "点亮绿灯",
+  "wait": "等待",
+  "reached": "火车过桥了。",
+  "again": "再来一次",
+  "tutorial.goal": "让火车开过桥。",
+  "tutorial.pull": "拉动扳手。",
+  "tutorial.aligned": "轨道已接通。",
+  "tutorial.clear": "点亮信号绿灯。",
+  "tutorial.green": "绿灯亮了。",
+  "tutorial.skip": "跳过提示",
+  "tutorial.replay": "重玩并显示提示"
+}

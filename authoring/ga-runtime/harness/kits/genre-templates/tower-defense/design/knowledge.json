@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "sourceId": "fao-grain-cleaning",
+      "section": "Winnowers, pre-cleaners and cleaner-separators",
+      "dependsOn": [],
+      "statement": "Match air to light chaff and screens to oversized clods. Each station can only service material in reach and must cycle between pieces.",
+      "misconception": "Fit a device with zero useful coverage or send a batch through while a good fit is affordable.",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "Debris classes stand for aerodynamic and size differences. The map and fixed cycles model local throughput. They carry no engineering units or assumptions about grain loss.",
+      "verification": "Replay the upper-feed opening without a tower, then with the same tower on the upper and the lower bend. Compare what crosses the outlet. In the mixed stage, compare the two station roles and an upgraded station on identical arrivals."
+    }
+  ]
+}

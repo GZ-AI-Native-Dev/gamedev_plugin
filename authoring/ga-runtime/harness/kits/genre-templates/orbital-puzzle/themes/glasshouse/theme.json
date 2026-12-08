@@ -1,0 +1,42 @@
+{
+  "id": "glasshouse-relay",
+  "world": "Glasshouse seed-pod circulation",
+  "pack": "cozy-pixel",
+  "camera": "A gridded overhead chart of a glasshouse built around its floating spindle.",
+  "art": {
+    "terrain": "greenhouse",
+    "craft": "seed"
+  },
+  "locales": {
+    "en": {
+      "title": "Glasshouse Relay",
+      "goal": "Carry seed pods to all {total} benches.",
+      "core": "Spindle",
+      "skiff": "Seed hopper",
+      "load": "seed pods",
+      "stations": {
+        "origin": "Potting Shed",
+        "relay": "Fern Bed",
+        "crossing": "Moss Bed",
+        "summit": "Canopy Rail"
+      },
+      "win": "Every bench is sown.",
+      "reentry": "The hopper clipped the spindle field. Keep the path outside the hatched ring."
+    },
+    "zh-CN": {
+      "title": "温室送种",
+      "goal": "为全部 {total} 张苗床送去种荚。",
+      "core": "浮力轴",
+      "skiff": "种荚车",
+      "load": "种荚",
+      "stations": {
+        "origin": "育苗棚",
+        "relay": "蕨床",
+        "crossing": "苔床",
+        "summit": "顶层轨"
+      },
+      "win": "每张苗床都播好了。",
+      "reentry": "种荚车撞进了浮力轴的禁区。让航线留在斜纹圈外。"
+    }
+  }
+}

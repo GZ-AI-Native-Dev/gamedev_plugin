@@ -1,0 +1,10 @@
+# Production chain capability card
+
+Train short-horizon throughput planning across a shift with recurring deadlines. The operator connects a feeder, selects one of two processors and directs a dispatch conveyor to a buyer. Matching grade and releasing the constrained stage determine sellable flow. Finance rewards shipping instead of stockpiling.
+
+- **Moves** feed toggles the feeder. process-0/1 and ship-0/1 connect a grade line or dock. press-boost and dock-boost buy one tick of additional capacity. wait advances the current configuration and is the single idle move.
+- **Observation** The current tick, pickup deadline, spent-shift profit, shipped counts by grade, raw and graded stock, connections, machine and buyer rates, outstanding demand, price and last visible flow. Future orders and RNG are private. The legal mask exposes presently usable controls.
+- **Reward** Change in net profit for the tick. The sum equals terminal profit. At each pickup, missed lots add to late fees. The terminal verifier uses accepted revenue minus costs and late fees, and succeeds at the tier's profit goal.
+- **Difficulty and splits** Three tiers use ascending profit goals. The relaxed tier has no late fees. Both other tiers charge two credits for each unfilled lot, and the hardest adds one extra unit of strong-side demand. Waves within each run move from a single buyer to simultaneous buyers with different rates and a tighter final mix. Train seeds are 100000–199999, held-out 400000–499999 and showcase 700000–709999.
+- **Baselines** Random samples legal IDs. Informed searches four transitions of the currently visible order with the exact pulse model. It evaluates matched stock, costs and saleable output, and cannot inspect future orders. Held-out order orientation and size are seeded and become visible at pickup.
+- **Reproducibility** Run the package's build-rules.mjs with --check, then ga env and ga arena with --n 8. Reset and snapshot/restore use the same shared kernel in the browser and headless runner.

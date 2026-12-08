@@ -1,0 +1,12 @@
+{
+  "id": "millrace-watch",
+  "world": "Mill access and spillway drainage",
+  "pack": "bold-comic",
+  "art": { "site": "mill" },
+  "locales": {
+    "en": { "title": "Millrace Watch", "goal": "Keep {target} mill crossings dry over three surges.",
+      "win": "Mill lane open", "loss": "Mill lane flooded" },
+    "zh-CN": { "title": "守住磨坊水道", "goal": "三次涨水后，累计保住{target}处磨坊路口。",
+      "win": "磨坊路通了", "loss": "磨坊路淹了" }
+  }
+}

@@ -1,0 +1,7 @@
+:root { color-scheme: dark; background: #203c3c; color: #fbecbd; font: 16px system-ui; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; }
+main { width: min(100%, 820px); }
+canvas { display: block; width: 100%; height: auto; }
+main div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px; }
+button { border: 1px solid #c4ac79; border-radius: 4px; padding: 8px 12px; background: #243a32; color: inherit; font: inherit; }
+output { font-size: .87rem; margin-inline-start: auto; }

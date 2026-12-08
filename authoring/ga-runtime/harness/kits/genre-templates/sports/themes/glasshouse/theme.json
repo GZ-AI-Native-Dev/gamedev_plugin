@@ -1,0 +1,22 @@
+{
+  "id": "glasshouse-curling",
+  "world": "winter-garden",
+  "pack": "flat-vector",
+  "art": {
+    "venue": "winter-garden"
+  },
+  "locales": {
+    "en": {
+      "title": "Glasshouse Curling",
+      "venue": "Winter Garden Rink",
+      "teamYou": "You",
+      "teamRival": "Rivals"
+    },
+    "zh-CN": {
+      "title": "玻璃馆冰壶",
+      "venue": "冬季花房冰场",
+      "teamYou": "我方",
+      "teamRival": "对手"
+    }
+  }
+}

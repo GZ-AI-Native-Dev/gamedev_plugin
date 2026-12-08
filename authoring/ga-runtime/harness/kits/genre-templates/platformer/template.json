@@ -1,0 +1,66 @@
+{
+  "id": "platformer",
+  "family": {
+    "en": "2D platformer",
+    "zh-CN": "二维平台跳跃"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Glasshouse Relay",
+        "zh-CN": "温室接力"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "printworks",
+      "title": {
+        "en": "Pressroom Courier",
+        "zh-CN": "印房飞递"
+      },
+      "stylePack": "bold-comic"
+    },
+    {
+      "id": "quarry",
+      "title": {
+        "en": "Chalkline Run",
+        "zh-CN": "石场越线"
+      },
+      "stylePack": "cozy-pixel"
+    }
+  ],
+  "readme": [
+    "2D platformer (`platformer`)",
+    "**Glasshouse Relay**, Flat Vector. Build takeoff speed and carry seed capsules across five catwalk rooms.",
+    "**Chalkline Run**, Cozy Pixel. **Pressroom Courier**, Bold Comic."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      2500,
+      2400,
+      750,
+      3000
+    ],
+    "phone": [
+      2400,
+      1750,
+      1650,
+      600,
+      2200
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "platformerFiles",
+    "args": [
+      "root",
+      "config",
+      "theme",
+      "options",
+      "repo"
+    ]
+  }
+}

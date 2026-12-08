@@ -1,0 +1,1604 @@
+{
+  "bridge": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "build a bridge", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "alias", "answer": "build the bridge send the truck", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "alias", "answer": "bridge building", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "alias", "answer": "building a truss bridge", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "alias", "answer": "build a truss bridge", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "alias", "answer": "building bridges for trucks", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "alias", "answer": "build a bridge for a truck", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "get the pickup across goat gap", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "alias", "answer": "get the pickup 34 kn across goat gap", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "alias", "answer": "get the pickup across", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "alias", "answer": "get the truck across", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "alias", "answer": "get the truck across the ravine", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "alias", "answer": "send the truck across the bridge", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "alias", "answer": "get the truck across goat gap", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "tap here to add a timber strut", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "add a timber strut", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "build here timber", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "the glowing slot", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "the highlighted slot", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "the glowing slot on the bridge", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "the yellow tap here label", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "timber strut slot", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "timber in", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "alias", "answer": "timber in each piece only pushes or pulls", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "alias", "answer": "a timber strut was added", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "alias", "answer": "a timber strut was placed", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "alias", "answer": "added a timber strut", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "alias", "answer": "a timber member was placed on the bridge", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "alias", "answer": "a timber piece was added to the bridge", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "alias", "answer": "timber placed", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "add one here too", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "alias", "answer": "the next glowing slot", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "alias", "answer": "the next slot", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "alias", "answer": "the next highlighted slot", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "alias", "answer": "add another timber strut", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "alias", "answer": "add one here", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "alias", "answer": "the next timber slot", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "搭桥", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "alias", "answer": "造桥", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "alias", "answer": "搭好桥放卡车过去", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "alias", "answer": "搭桥让卡车过去", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "alias", "answer": "搭桁架桥", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "alias", "answer": "修桥", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "alias", "answer": "搭桥过卡车", "correct": true, "reason": "Accepted wording for bridge construction."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "让小皮卡开过羊角沟", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "alias", "answer": "让小皮卡34千牛开过羊角沟", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "alias", "answer": "让小皮卡开过去", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "alias", "answer": "让卡车开过去", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "alias", "answer": "让卡车过桥", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "alias", "answer": "让卡车开过羊角沟", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "alias", "answer": "把卡车送过沟", "correct": true, "reason": "Accepted wording for getting the truck across."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "点这里装一根木撑杆", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "装一根木撑杆", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "在这里装木杆", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "发光的槽位", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "桥上发光的槽位", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "黄色提示框", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "木撑杆槽位", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "alias", "answer": "点这里", "correct": true, "reason": "Accepted wording for placement of the first timber member."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "木杆装好了", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "alias", "answer": "木杆装好了每根杆不是被压就是被拉", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "alias", "answer": "装上了一根木杆", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "alias", "answer": "装了一根木撑杆", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "alias", "answer": "桥上多了一根木杆", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "alias", "answer": "放上了木杆", "correct": true, "reason": "Accepted wording for a newly placed timber member."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "这里也装一根", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "alias", "answer": "下一个发光的槽位", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "alias", "answer": "下一个槽位", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "alias", "answer": "再装一根木撑杆", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "alias", "answer": "这里也装", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "alias", "answer": "下一根木杆", "correct": true, "reason": "Accepted wording for placement of the next member."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "circuits": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "wiring a town at night", "correct": true, "reason": "Accepted wording for wiring and protecting a town circuit."},
+        {"source": "alias", "answer": "an electrician game", "correct": true, "reason": "Accepted wording for wiring and protecting a town circuit."},
+        {"source": "alias", "answer": "hooking shops up to power lines", "correct": true, "reason": "Accepted wording for wiring and protecting a town circuit."},
+        {"source": "alias", "answer": "electric circuits", "correct": true, "reason": "Accepted wording for wiring and protecting a town circuit."},
+        {"source": "alias", "answer": "ohms law and fuses", "correct": true, "reason": "Accepted wording for wiring and protecting a town circuit."},
+        {"source": "alias", "answer": "keeping the town lit without blowing fuses", "correct": true, "reason": "Accepted wording for wiring and protecting a town circuit."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "Renovating the shops in a neon town", "correct": false, "reason": "The activity is renovation, rather than electricity."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "light every shop", "correct": true, "reason": "Accepted wording for lighting the town within its electrical limits."},
+        {"source": "alias", "answer": "keep the town lit until midnight", "correct": true, "reason": "Accepted wording for lighting the town within its electrical limits."},
+        {"source": "alias", "answer": "do not blow a fuse", "correct": true, "reason": "Accepted wording for lighting the town within its electrical limits."},
+        {"source": "alias", "answer": "light every shop without blowing a fuse", "correct": true, "reason": "Accepted wording for lighting the town within its electrical limits."},
+        {"source": "alias", "answer": "keep the lights on until midnight", "correct": true, "reason": "Accepted wording for lighting the town within its electrical limits."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "Light some shops and blow a fuse before midnight", "correct": false, "reason": "Lowers the coverage goal and reverses the fuse constraint."},
+        {"source": "adversarial", "answer": "Do not light every shop", "correct": false, "reason": "Explicitly negates the stated goal."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "hang", "correct": true, "reason": "Accepted wording for the first house connection."},
+        {"source": "alias", "answer": "hang grandma s house on line a", "correct": true, "reason": "Accepted wording for the first house connection."},
+        {"source": "alias", "answer": "tap hang on line a", "correct": true, "reason": "Accepted wording for the first house connection."},
+        {"source": "alias", "answer": "wire grandma s house to line a", "correct": true, "reason": "Accepted wording for the first house connection."},
+        {"source": "alias", "answer": "connect the first house", "correct": true, "reason": "Accepted wording for the first house connection."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "Click Hang on Line B to wire Grandma Bo’s house", "correct": false, "reason": "Selects line B instead of line A."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "the house lit up", "correct": true, "reason": "Accepted wording for the house lighting up or its measured load."},
+        {"source": "alias", "answer": "grandma s house is lit", "correct": true, "reason": "Accepted wording for the house lighting up or its measured load."},
+        {"source": "alias", "answer": "3 a on line a", "correct": true, "reason": "Accepted wording for the house lighting up or its measured load."},
+        {"source": "alias", "answer": "120 v 40 ohms 3 a", "correct": true, "reason": "Accepted wording for the house lighting up or its measured load."},
+        {"source": "alias", "answer": "lit", "correct": true, "reason": "Accepted wording for the house lighting up or its measured load."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "A shop lit up, drawing 30 A on Line A", "correct": false, "reason": "Misstates the reported current tenfold."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "hang the tea house on line b", "correct": true, "reason": "Accepted wording for the second connection on line B."},
+        {"source": "alias", "answer": "try line b", "correct": true, "reason": "Accepted wording for the second connection on line B."},
+        {"source": "alias", "answer": "wire the tea house to line b", "correct": true, "reason": "Accepted wording for the second connection on line B."},
+        {"source": "alias", "answer": "hang on line b", "correct": true, "reason": "Accepted wording for the second connection on line B."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "Click Hang on Line A", "correct": false, "reason": "Selects line A instead of line B."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "给小镇接电", "correct": true, "reason": "Accepted wording for wiring and protecting a town circuit."},
+        {"source": "alias", "answer": "电工游戏", "correct": true, "reason": "Accepted wording for wiring and protecting a town circuit."},
+        {"source": "alias", "answer": "夜里给小店接电", "correct": true, "reason": "Accepted wording for wiring and protecting a town circuit."},
+        {"source": "alias", "answer": "电路", "correct": true, "reason": "Accepted wording for wiring and protecting a town circuit."},
+        {"source": "alias", "answer": "欧姆定律和保险丝", "correct": true, "reason": "Accepted wording for wiring and protecting a town circuit."},
+        {"source": "alias", "answer": "让小镇亮着不烧保险丝", "correct": true, "reason": "Accepted wording for wiring and protecting a town circuit."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "给霓虹小镇种花", "correct": false, "reason": "Keeps the setting but substitutes gardening."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "点亮每家小店", "correct": true, "reason": "Accepted wording for lighting the town within its electrical limits."},
+        {"source": "alias", "answer": "让小镇一直亮到午夜", "correct": true, "reason": "Accepted wording for lighting the town within its electrical limits."},
+        {"source": "alias", "answer": "别烧断保险丝", "correct": true, "reason": "Accepted wording for lighting the town within its electrical limits."},
+        {"source": "alias", "answer": "点亮每家小店别烧断保险丝", "correct": true, "reason": "Accepted wording for lighting the town within its electrical limits."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "把每家小店都熄灭", "correct": false, "reason": "Reverses the desired lighting outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "并联挂上", "correct": true, "reason": "Accepted wording for the first house connection."},
+        {"source": "alias", "answer": "把奶奶家接到a线", "correct": true, "reason": "Accepted wording for the first house connection."},
+        {"source": "alias", "answer": "点a线的并联挂上", "correct": true, "reason": "Accepted wording for the first house connection."},
+        {"source": "alias", "answer": "接第一户人家", "correct": true, "reason": "Accepted wording for the first house connection."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "点B线的并联挂上", "correct": false, "reason": "Selects the right type of control on the wrong line."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "奶奶家亮了", "correct": true, "reason": "Accepted wording for the house lighting up or its measured load."},
+        {"source": "alias", "answer": "亮了", "correct": true, "reason": "Accepted wording for the house lighting up or its measured load."},
+        {"source": "alias", "answer": "a线3安", "correct": true, "reason": "Accepted wording for the house lighting up or its measured load."},
+        {"source": "alias", "answer": "120伏除以40欧等于3安", "correct": true, "reason": "Accepted wording for the house lighting up or its measured load."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "奶奶家没亮", "correct": false, "reason": "Denies the visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "把茶馆接到b线", "correct": true, "reason": "Accepted wording for the second connection on line B."},
+        {"source": "alias", "answer": "试试b线", "correct": true, "reason": "Accepted wording for the second connection on line B."},
+        {"source": "alias", "answer": "茶馆接b线", "correct": true, "reason": "Accepted wording for the second connection on line B."},
+        {"source": "alias", "answer": "b线并联挂上", "correct": true, "reason": "Accepted wording for the second connection on line B."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "点A线的并联挂上", "correct": false, "reason": "Repeats the action on line A instead of advancing to B."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "ecology": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "running a wildlife reserve", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "keeping a wildlife reserve alive", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "managing wolves and deer", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "a wildlife reserve", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "predator and prey", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "wolves deer and a meadow", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "a game warden", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "balancing an ecosystem", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "keep deer wolves and meadow alive for ten years", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "keep everything alive for ten years", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "keep the deer wolves and meadow alive", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "keep the reserve alive for ten years", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "survive ten years", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "keep the ecosystem alive for ten years", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "keep all three alive for ten years", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "ten winters", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "thin herd", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "alias", "answer": "thin the herd", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "alias", "answer": "cull deer", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "alias", "answer": "cull the deer", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "alias", "answer": "reduce the deer", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "alias", "answer": "thin the deer herd", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "alias", "answer": "remove some deer", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "alias", "answer": "shoot some deer", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "herd thinned", "correct": true, "reason": "Accepted wording for the resulting drop in the deer herd."},
+        {"source": "alias", "answer": "the herd was thinned", "correct": true, "reason": "Accepted wording for the resulting drop in the deer herd."},
+        {"source": "alias", "answer": "fewer deer", "correct": true, "reason": "Accepted wording for the resulting drop in the deer herd."},
+        {"source": "alias", "answer": "the deer herd got smaller", "correct": true, "reason": "Accepted wording for the resulting drop in the deer herd."},
+        {"source": "alias", "answer": "deer count went down", "correct": true, "reason": "Accepted wording for the resulting drop in the deer herd."},
+        {"source": "alias", "answer": "herd thinned by 24", "correct": true, "reason": "Accepted wording for the resulting drop in the deer herd."},
+        {"source": "alias", "answer": "24 fewer deer", "correct": true, "reason": "Accepted wording for the resulting drop in the deer herd."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "replant", "correct": true, "reason": "Accepted wording for meadow replanting or ending the season."},
+        {"source": "alias", "answer": "replant the meadow", "correct": true, "reason": "Accepted wording for meadow replanting or ending the season."},
+        {"source": "alias", "answer": "replant the bare ground", "correct": true, "reason": "Accepted wording for meadow replanting or ending the season."},
+        {"source": "alias", "answer": "end season", "correct": true, "reason": "Accepted wording for meadow replanting or ending the season."},
+        {"source": "alias", "answer": "end the season", "correct": true, "reason": "Accepted wording for meadow replanting or ending the season."},
+        {"source": "alias", "answer": "restore the meadow", "correct": true, "reason": "Accepted wording for meadow replanting or ending the season."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "管理野生动物保护区", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "经营保护区", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "管狼和鹿", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "野生动物保护区", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "捕食者和猎物", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "狼鹿和草甸", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "当护林员", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "alias", "answer": "维持生态平衡", "correct": true, "reason": "Accepted wording for wildlife reserve or predator–prey management."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "让鹿狼和草甸都撑过十年", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "让鹿狼草甸撑过十年", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "撑过十年", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "让保护区撑过十年", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "十年里都活着", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "让三样都活过十年", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "alias", "answer": "十个冬天", "correct": true, "reason": "Accepted wording for keeping the reserve running through ten winters."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "疏减鹿群", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "alias", "answer": "减少鹿群", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "alias", "answer": "减鹿", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "alias", "answer": "捕杀鹿", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "alias", "answer": "疏减", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "alias", "answer": "先疏减鹿群", "correct": true, "reason": "Accepted wording for thinning the deer herd."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "鹿群少了", "correct": true, "reason": "Accepted wording for the resulting drop in the deer herd."},
+        {"source": "alias", "answer": "鹿少了", "correct": true, "reason": "Accepted wording for the resulting drop in the deer herd."},
+        {"source": "alias", "answer": "鹿群少了24头", "correct": true, "reason": "Accepted wording for the resulting drop in the deer herd."},
+        {"source": "alias", "answer": "鹿群变小了", "correct": true, "reason": "Accepted wording for the resulting drop in the deer herd."},
+        {"source": "alias", "answer": "鹿的数量下降了", "correct": true, "reason": "Accepted wording for the resulting drop in the deer herd."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "补种草甸", "correct": true, "reason": "Accepted wording for meadow replanting or ending the season."},
+        {"source": "alias", "answer": "补种", "correct": true, "reason": "Accepted wording for meadow replanting or ending the season."},
+        {"source": "alias", "answer": "把秃了的地补种上", "correct": true, "reason": "Accepted wording for meadow replanting or ending the season."},
+        {"source": "alias", "answer": "结束本季", "correct": true, "reason": "Accepted wording for meadow replanting or ending the season."},
+        {"source": "alias", "answer": "种草", "correct": true, "reason": "Accepted wording for meadow replanting or ending the season."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "genetics": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "breeding flowers", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "plant breeding", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "breeding snapdragons", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "a flower breeding game", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "growing flowers to order", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "a greenhouse breeding game", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "crossing plants", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "flower genetics", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "breed a pink snapdragon for Mrs. Bao", "correct": true, "reason": "Accepted wording for producing the customer’s pink flower."},
+        {"source": "alias", "answer": "breed a pink snapdragon", "correct": true, "reason": "Accepted wording for producing the customer’s pink flower."},
+        {"source": "alias", "answer": "make a pink flower", "correct": true, "reason": "Accepted wording for producing the customer’s pink flower."},
+        {"source": "alias", "answer": "breed a pink flower", "correct": true, "reason": "Accepted wording for producing the customer’s pink flower."},
+        {"source": "alias", "answer": "get a pink snapdragon", "correct": true, "reason": "Accepted wording for producing the customer’s pink flower."},
+        {"source": "alias", "answer": "grow a pink flower for the customer", "correct": true, "reason": "Accepted wording for producing the customer’s pink flower."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "tap Snow", "correct": true, "reason": "Accepted wording for selecting Snow or its white flower."},
+        {"source": "alias", "answer": "pick up Snow", "correct": true, "reason": "Accepted wording for selecting Snow or its white flower."},
+        {"source": "alias", "answer": "pick Snow", "correct": true, "reason": "Accepted wording for selecting Snow or its white flower."},
+        {"source": "alias", "answer": "click the white flower", "correct": true, "reason": "Accepted wording for selecting Snow or its white flower."},
+        {"source": "alias", "answer": "tap the ivory flower", "correct": true, "reason": "Accepted wording for selecting Snow or its white flower."},
+        {"source": "alias", "answer": "select Snow", "correct": true, "reason": "Accepted wording for selecting Snow or its white flower."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "Snow is picked", "correct": true, "reason": "Accepted wording for the selection of Snow or pollen pickup."},
+        {"source": "alias", "answer": "its pollen is on the brush", "correct": true, "reason": "Accepted wording for the selection of Snow or pollen pickup."},
+        {"source": "alias", "answer": "Snow is selected", "correct": true, "reason": "Accepted wording for the selection of Snow or pollen pickup."},
+        {"source": "alias", "answer": "pollen is on your brush", "correct": true, "reason": "Accepted wording for the selection of Snow or pollen pickup."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "tap Ruby", "correct": true, "reason": "Accepted wording for using Ruby or its red flower for the cross."},
+        {"source": "alias", "answer": "dust the pollen on Ruby", "correct": true, "reason": "Accepted wording for using Ruby or its red flower for the cross."},
+        {"source": "alias", "answer": "cross with Ruby", "correct": true, "reason": "Accepted wording for using Ruby or its red flower for the cross."},
+        {"source": "alias", "answer": "pollinate Ruby", "correct": true, "reason": "Accepted wording for using Ruby or its red flower for the cross."},
+        {"source": "alias", "answer": "click the red flower", "correct": true, "reason": "Accepted wording for using Ruby or its red flower for the cross."},
+        {"source": "alias", "answer": "tap Ruby to dust the pollen on", "correct": true, "reason": "Accepted wording for using Ruby or its red flower for the cross."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "培育花", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "育种", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "培育金鱼草", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "花卉育种", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "照单育花", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "温室育种", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "杂交植物", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "alias", "answer": "花的遗传", "correct": true, "reason": "Accepted wording for breeding plants or flowers."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "给包阿姨培育一株粉色金鱼草", "correct": true, "reason": "Accepted wording for producing the customer’s pink flower."},
+        {"source": "alias", "answer": "培育粉色金鱼草", "correct": true, "reason": "Accepted wording for producing the customer’s pink flower."},
+        {"source": "alias", "answer": "培育一株粉色的花", "correct": true, "reason": "Accepted wording for producing the customer’s pink flower."},
+        {"source": "alias", "answer": "种出粉色的花", "correct": true, "reason": "Accepted wording for producing the customer’s pink flower."},
+        {"source": "alias", "answer": "做出粉色金鱼草", "correct": true, "reason": "Accepted wording for producing the customer’s pink flower."},
+        {"source": "alias", "answer": "培育粉色的花", "correct": true, "reason": "Accepted wording for producing the customer’s pink flower."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "点白雪", "correct": true, "reason": "Accepted wording for selecting Snow or its white flower."},
+        {"source": "alias", "answer": "选白雪", "correct": true, "reason": "Accepted wording for selecting Snow or its white flower."},
+        {"source": "alias", "answer": "拿起白雪", "correct": true, "reason": "Accepted wording for selecting Snow or its white flower."},
+        {"source": "alias", "answer": "点白色的花", "correct": true, "reason": "Accepted wording for selecting Snow or its white flower."},
+        {"source": "alias", "answer": "选中白雪", "correct": true, "reason": "Accepted wording for selecting Snow or its white flower."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "选中了白雪", "correct": true, "reason": "Accepted wording for the selection of Snow or pollen pickup."},
+        {"source": "alias", "answer": "花粉沾在刷子上", "correct": true, "reason": "Accepted wording for the selection of Snow or pollen pickup."},
+        {"source": "alias", "answer": "白雪的花粉在刷子上", "correct": true, "reason": "Accepted wording for the selection of Snow or pollen pickup."},
+        {"source": "alias", "answer": "选好了白雪", "correct": true, "reason": "Accepted wording for the selection of Snow or pollen pickup."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "点红宝", "correct": true, "reason": "Accepted wording for using Ruby or its red flower for the cross."},
+        {"source": "alias", "answer": "把花粉刷到红宝上", "correct": true, "reason": "Accepted wording for using Ruby or its red flower for the cross."},
+        {"source": "alias", "answer": "和红宝杂交", "correct": true, "reason": "Accepted wording for using Ruby or its red flower for the cross."},
+        {"source": "alias", "answer": "给红宝授粉", "correct": true, "reason": "Accepted wording for using Ruby or its red flower for the cross."},
+        {"source": "alias", "answer": "点红色的花", "correct": true, "reason": "Accepted wording for using Ruby or its red flower for the cross."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "glider": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "gliding", "correct": true, "reason": "Accepted wording for flying a glider."},
+        {"source": "alias", "answer": "flying a glider", "correct": true, "reason": "Accepted wording for flying a glider."},
+        {"source": "alias", "answer": "soaring", "correct": true, "reason": "Accepted wording for flying a glider."},
+        {"source": "alias", "answer": "sailplane race", "correct": true, "reason": "Accepted wording for flying a glider."},
+        {"source": "alias", "answer": "glider race", "correct": true, "reason": "Accepted wording for flying a glider."},
+        {"source": "alias", "answer": "cross-country soaring", "correct": true, "reason": "Accepted wording for flying a glider."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "get home before sunset", "correct": true, "reason": "Accepted wording for getting home before sunset."},
+        {"source": "alias", "answer": "fly home before sunset", "correct": true, "reason": "Accepted wording for getting home before sunset."},
+        {"source": "alias", "answer": "glide home", "correct": true, "reason": "Accepted wording for getting home before sunset."},
+        {"source": "alias", "answer": "reach home before sunset", "correct": true, "reason": "Accepted wording for getting home before sunset."},
+        {"source": "alias", "answer": "race home before the sun sets", "correct": true, "reason": "Accepted wording for getting home before sunset."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "faster", "correct": true, "reason": "Accepted wording for the faster control."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "sped up", "correct": true, "reason": "Accepted wording for the speed increase or its consequence in sinking air."},
+        {"source": "alias", "answer": "flying faster", "correct": true, "reason": "Accepted wording for the speed increase or its consequence in sinking air."},
+        {"source": "alias", "answer": "faster", "correct": true, "reason": "Accepted wording for the speed increase or its consequence in sinking air."},
+        {"source": "alias", "answer": "less height lost", "correct": true, "reason": "Accepted wording for the speed increase or its consequence in sinking air."},
+        {"source": "alias", "answer": "less time in the sink", "correct": true, "reason": "Accepted wording for the speed increase or its consequence in sinking air."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "circle", "correct": true, "reason": "Accepted wording for the circle control."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "滑翔", "correct": true, "reason": "Accepted wording for flying a glider."},
+        {"source": "alias", "answer": "驾驶滑翔机", "correct": true, "reason": "Accepted wording for flying a glider."},
+        {"source": "alias", "answer": "越野滑翔", "correct": true, "reason": "Accepted wording for flying a glider."},
+        {"source": "alias", "answer": "滑翔机比赛", "correct": true, "reason": "Accepted wording for flying a glider."},
+        {"source": "alias", "answer": "开滑翔机", "correct": true, "reason": "Accepted wording for flying a glider."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "日落前飞回家", "correct": true, "reason": "Accepted wording for getting home before sunset."},
+        {"source": "alias", "answer": "日落前回家", "correct": true, "reason": "Accepted wording for getting home before sunset."},
+        {"source": "alias", "answer": "飞回家", "correct": true, "reason": "Accepted wording for getting home before sunset."},
+        {"source": "alias", "answer": "滑翔回家", "correct": true, "reason": "Accepted wording for getting home before sunset."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "加速", "correct": true, "reason": "Accepted wording for the faster control."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "加速了", "correct": true, "reason": "Accepted wording for the speed increase or its consequence in sinking air."},
+        {"source": "alias", "answer": "飞得更快", "correct": true, "reason": "Accepted wording for the speed increase or its consequence in sinking air."},
+        {"source": "alias", "answer": "加速", "correct": true, "reason": "Accepted wording for the speed increase or its consequence in sinking air."},
+        {"source": "alias", "answer": "少掉高度", "correct": true, "reason": "Accepted wording for the speed increase or its consequence in sinking air."},
+        {"source": "alias", "answer": "更快穿过下沉气流", "correct": true, "reason": "Accepted wording for the speed increase or its consequence in sinking air."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "盘旋", "correct": true, "reason": "Accepted wording for the circle control."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "hanzi": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "building Chinese characters", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "making Chinese characters", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "a calligraphy shop", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "writing shop signs", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "combining character parts", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "a Chinese character game", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "calligraphy stall", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "making signs from radicals", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "hang 11 correct signs", "correct": true, "reason": "Accepted wording for making enough correct signs."},
+        {"source": "alias", "answer": "make 11 correct signs before the market closes", "correct": true, "reason": "Accepted wording for making enough correct signs."},
+        {"source": "alias", "answer": "hang eleven signs", "correct": true, "reason": "Accepted wording for making enough correct signs."},
+        {"source": "alias", "answer": "serve customers correct signs", "correct": true, "reason": "Accepted wording for making enough correct signs."},
+        {"source": "alias", "answer": "make signs before closing", "correct": true, "reason": "Accepted wording for making enough correct signs."},
+        {"source": "alias", "answer": "keep the lanterns lit and hang 11 signs", "correct": true, "reason": "Accepted wording for making enough correct signs."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "tap water", "correct": true, "reason": "Accepted wording for selecting the water radical."},
+        {"source": "alias", "answer": "tap the water radical", "correct": true, "reason": "Accepted wording for selecting the water radical."},
+        {"source": "alias", "answer": "click water", "correct": true, "reason": "Accepted wording for selecting the water radical."},
+        {"source": "alias", "answer": "pick the water part", "correct": true, "reason": "Accepted wording for selecting the water radical."},
+        {"source": "alias", "answer": "tap 氵", "correct": true, "reason": "Accepted wording for selecting the water radical."},
+        {"source": "alias", "answer": "choose the meaning part water", "correct": true, "reason": "Accepted wording for selecting the water radical."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "water is on the paper", "correct": true, "reason": "Accepted wording for placement of the meaning component."},
+        {"source": "alias", "answer": "the meaning half is done", "correct": true, "reason": "Accepted wording for placement of the meaning component."},
+        {"source": "alias", "answer": "water was placed", "correct": true, "reason": "Accepted wording for placement of the meaning component."},
+        {"source": "alias", "answer": "the water part is on the paper", "correct": true, "reason": "Accepted wording for placement of the meaning component."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "tap qing", "correct": true, "reason": "Accepted wording for selecting the sound component Qing."},
+        {"source": "alias", "answer": "tap 青", "correct": true, "reason": "Accepted wording for selecting the sound component Qing."},
+        {"source": "alias", "answer": "pick the sound part qing", "correct": true, "reason": "Accepted wording for selecting the sound component Qing."},
+        {"source": "alias", "answer": "click the sound part", "correct": true, "reason": "Accepted wording for selecting the sound component Qing."},
+        {"source": "alias", "answer": "choose 青 qīng", "correct": true, "reason": "Accepted wording for selecting the sound component Qing."},
+        {"source": "alias", "answer": "tap the sound tile", "correct": true, "reason": "Accepted wording for selecting the sound component Qing."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "拼汉字", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "写招牌", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "偏旁组字", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "书法摊", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "形声字", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "用偏旁拼字", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "写字摊", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "alias", "answer": "汉字游戏", "correct": true, "reason": "Accepted wording for making Chinese characters or signs."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "挂出11块对的招牌", "correct": true, "reason": "Accepted wording for making enough correct signs."},
+        {"source": "alias", "answer": "收市前挂11块招牌", "correct": true, "reason": "Accepted wording for making enough correct signs."},
+        {"source": "alias", "answer": "写对11块招牌", "correct": true, "reason": "Accepted wording for making enough correct signs."},
+        {"source": "alias", "answer": "给客人写对招牌", "correct": true, "reason": "Accepted wording for making enough correct signs."},
+        {"source": "alias", "answer": "灯笼不灭挂满招牌", "correct": true, "reason": "Accepted wording for making enough correct signs."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "点氵", "correct": true, "reason": "Accepted wording for selecting the water radical."},
+        {"source": "alias", "answer": "点水", "correct": true, "reason": "Accepted wording for selecting the water radical."},
+        {"source": "alias", "answer": "点三点水", "correct": true, "reason": "Accepted wording for selecting the water radical."},
+        {"source": "alias", "answer": "选水旁", "correct": true, "reason": "Accepted wording for selecting the water radical."},
+        {"source": "alias", "answer": "点管意思的水", "correct": true, "reason": "Accepted wording for selecting the water radical."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "氵落纸了", "correct": true, "reason": "Accepted wording for placement of the meaning component."},
+        {"source": "alias", "answer": "意思这一半有了", "correct": true, "reason": "Accepted wording for placement of the meaning component."},
+        {"source": "alias", "answer": "水放上纸了", "correct": true, "reason": "Accepted wording for placement of the meaning component."},
+        {"source": "alias", "answer": "水旁写上了", "correct": true, "reason": "Accepted wording for placement of the meaning component."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "点青", "correct": true, "reason": "Accepted wording for selecting the sound component Qing."},
+        {"source": "alias", "answer": "点青qīng", "correct": true, "reason": "Accepted wording for selecting the sound component Qing."},
+        {"source": "alias", "answer": "选管读音的青", "correct": true, "reason": "Accepted wording for selecting the sound component Qing."},
+        {"source": "alias", "answer": "点声旁青", "correct": true, "reason": "Accepted wording for selecting the sound component Qing."},
+        {"source": "alias", "answer": "点读音那一块", "correct": true, "reason": "Accepted wording for selecting the sound component Qing."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "harmony": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "a street band", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "playing chords in a street band", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "music harmony", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "choosing chords for a song", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "a rhythm game about chords", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "busking band", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "playing keytar in a band", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "chord progressions", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "earn 450 tips before the set ends", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "earn 450 tips", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "earn tips before the set ends", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "keep the crowd dancing", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "get 450 tips", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "earn enough tips", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "keep the song going", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "earn 450 tips and keep the crowd", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "tap I", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "the I pad", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "play I", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "the home chord", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "I the home chord", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "the blue I pad", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "the I chord", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "the I chord pad", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "the band is in", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "home chord", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "the band started", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "the band kicked in", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "home chord the band is in", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "the band started playing", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "the chord was right", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "the band joined in", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "IV", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "tap IV", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "play IV", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "the IV pad", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "the next chord", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "the yellow IV pad", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "IV has it", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "the IV chord", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "街头乐队", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "给歌曲选和弦", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "和声", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "乐队演奏", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "选和弦", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "街头卖艺", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "弹键盘的乐手", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "alias", "answer": "和弦进行", "correct": true, "reason": "Accepted wording for making music with a band or choosing chords."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "演出结束前赚到450打赏", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "赚到450打赏", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "赚打赏", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "让观众一直跳舞", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "赚够打赏", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "让歌继续", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "赚到足够打赏", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "alias", "answer": "演出结束前赚够打赏", "correct": true, "reason": "Accepted wording for keeping the audience or earning the required tips."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "点I", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "主和弦", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "弹I", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "I主和弦", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "点I主和弦开场", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "蓝色的I", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "I和弦", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "alias", "answer": "蓝色主和弦", "correct": true, "reason": "Accepted wording for the tonic I control."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "乐队进来了", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "主和弦", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "乐队开始演奏", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "乐队加入了", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "主和弦乐队进来了", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "和弦对了", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "开始演奏了", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "alias", "answer": "乐队跟上了", "correct": true, "reason": "Accepted wording for the band joining on the home chord."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "IV", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "点IV", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "弹IV", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "下一个和弦", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "黄色的IV", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "IV里有它", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "IV和弦", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "alias", "answer": "选IV", "correct": true, "reason": "Accepted wording for the next IV chord."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "monetary": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "running a central bank", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "central bank", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "setting interest rates", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "a central bank press conference", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "monetary policy", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "chairing the central bank", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "an interest rate game", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "central bank chair", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "get inflation back near 2% by meeting 12 without a slump", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "get inflation back near 2%", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "bring inflation back to 2%", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "get inflation to 2% without a slump", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "bring inflation down to 2%", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "get inflation near 2% without a recession", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "keep inflation near 2%", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "control inflation", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "raise ¼", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "raise", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "raise the rate a quarter point", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "raise the rate", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "raise rates", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "raise interest rates", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "hike", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "raise the rate by a quarter point", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "rate up to 4.75%", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "alias", "answer": "the rate went up to 4.75%", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "alias", "answer": "rate rose to 4.75%", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "alias", "answer": "the rate is now 4.75%", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "alias", "answer": "rate raised to 4.75%", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "alias", "answer": "interest rate up to 4.75%", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "alias", "answer": "the rate went up", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "answer the press", "correct": true, "reason": "Accepted wording for responding to the press."},
+        {"source": "alias", "answer": "now answer the press", "correct": true, "reason": "Accepted wording for responding to the press."},
+        {"source": "alias", "answer": "more rises may come", "correct": true, "reason": "Accepted wording for responding to the press."},
+        {"source": "alias", "answer": "say more rises may come", "correct": true, "reason": "Accepted wording for responding to the press."},
+        {"source": "alias", "answer": "answer the reporters", "correct": true, "reason": "Accepted wording for responding to the press."},
+        {"source": "alias", "answer": "pick what to tell the press", "correct": true, "reason": "Accepted wording for responding to the press."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "当央行行长", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "央行行长", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "经营央行", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "定利率", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "调利率", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "货币政策", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "央行议息", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "alias", "answer": "央行发布会", "correct": true, "reason": "Accepted wording for central banking or setting interest rates."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "在第12次会议前把通胀拉回2%附近别把经济拖进衰退", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "把通胀拉回2%附近", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "把通胀拉回2%", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "把通胀降到2%", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "通胀回到2%", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "控制通胀", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "让通胀回到2%附近不衰退", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "alias", "answer": "把物价拉回2%", "correct": true, "reason": "Accepted wording for returning inflation to target."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "加¼", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "加息", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "先加息四分之一个点", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "加息四分之一个点", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "加息0.25", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "加息25个基点", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "加¼印章", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "alias", "answer": "盖加息章", "correct": true, "reason": "Accepted wording for raising the interest rate."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "利率升到4.75%", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "alias", "answer": "利率升到了4.75%", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "alias", "answer": "利率涨到4.75%", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "alias", "answer": "利率提高到4.75%", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "alias", "answer": "加息到4.75%", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "alias", "answer": "利率变成4.75%", "correct": true, "reason": "Accepted wording for the rise in the policy rate."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "回答记者", "correct": true, "reason": "Accepted wording for responding to the press."},
+        {"source": "alias", "answer": "现在回答记者", "correct": true, "reason": "Accepted wording for responding to the press."},
+        {"source": "alias", "answer": "可能还要再加", "correct": true, "reason": "Accepted wording for responding to the press."},
+        {"source": "alias", "answer": "回答记者提问", "correct": true, "reason": "Accepted wording for responding to the press."},
+        {"source": "alias", "answer": "选一句话回答记者", "correct": true, "reason": "Accepted wording for responding to the press."},
+        {"source": "alias", "answer": "说可能还要再加", "correct": true, "reason": "Accepted wording for responding to the press."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "orbit": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "delivering cargo between space stations", "correct": true, "reason": "Accepted wording for orbital cargo delivery."},
+        {"source": "alias", "answer": "orbital delivery", "correct": true, "reason": "Accepted wording for orbital cargo delivery."},
+        {"source": "alias", "answer": "flying a cargo tug in orbit", "correct": true, "reason": "Accepted wording for orbital cargo delivery."},
+        {"source": "alias", "answer": "space cargo delivery game", "correct": true, "reason": "Accepted wording for orbital cargo delivery."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "deliver the cargo to Mustard", "correct": true, "reason": "Accepted wording for delivering cargo to Mustard station."},
+        {"source": "alias", "answer": "deliver 630 kg to Mustard", "correct": true, "reason": "Accepted wording for delivering cargo to Mustard station."},
+        {"source": "alias", "answer": "deliver cargo to Mustard station", "correct": true, "reason": "Accepted wording for delivering cargo to Mustard station."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "burn +200", "correct": true, "reason": "Accepted wording for the 200-unit burn control."},
+        {"source": "alias", "answer": "200", "correct": true, "reason": "Accepted wording for the 200-unit burn control."},
+        {"source": "alias", "answer": "speed up 200", "correct": true, "reason": "Accepted wording for the 200-unit burn control."},
+        {"source": "alias", "answer": "burn 200", "correct": true, "reason": "Accepted wording for the 200-unit burn control."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "the orbit stretched", "correct": true, "reason": "Accepted wording for the higher apoapsis or stretched orbit."},
+        {"source": "alias", "answer": "the high point went up", "correct": true, "reason": "Accepted wording for the higher apoapsis or stretched orbit."},
+        {"source": "alias", "answer": "orbit stretched", "correct": true, "reason": "Accepted wording for the higher apoapsis or stretched orbit."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "burn +50", "correct": true, "reason": "Accepted wording for the 50-unit burn control."},
+        {"source": "alias", "answer": "50", "correct": true, "reason": "Accepted wording for the 50-unit burn control."},
+        {"source": "alias", "answer": "speed up 50", "correct": true, "reason": "Accepted wording for the 50-unit burn control."},
+        {"source": "alias", "answer": "burn 50 more", "correct": true, "reason": "Accepted wording for the 50-unit burn control."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "在空间站之间送货", "correct": true, "reason": "Accepted wording for orbital cargo delivery."},
+        {"source": "alias", "answer": "太空送货", "correct": true, "reason": "Accepted wording for orbital cargo delivery."},
+        {"source": "alias", "answer": "开拖船在轨道上送货", "correct": true, "reason": "Accepted wording for orbital cargo delivery."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "把货送到芥末站", "correct": true, "reason": "Accepted wording for delivering cargo to Mustard station."},
+        {"source": "alias", "answer": "把630公斤货送到芥末站", "correct": true, "reason": "Accepted wording for delivering cargo to Mustard station."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "加速200", "correct": true, "reason": "Accepted wording for the 200-unit burn control."},
+        {"source": "alias", "answer": "200", "correct": true, "reason": "Accepted wording for the 200-unit burn control."},
+        {"source": "alias", "answer": "点火200", "correct": true, "reason": "Accepted wording for the 200-unit burn control."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "轨道拉长了", "correct": true, "reason": "Accepted wording for the higher apoapsis or stretched orbit."},
+        {"source": "alias", "answer": "最高点升高了", "correct": true, "reason": "Accepted wording for the higher apoapsis or stretched orbit."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "再加速50", "correct": true, "reason": "Accepted wording for the 50-unit burn control."},
+        {"source": "alias", "answer": "50", "correct": true, "reason": "Accepted wording for the 50-unit burn control."},
+        {"source": "alias", "answer": "加速50", "correct": true, "reason": "Accepted wording for the 50-unit burn control."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "pharma": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "a nurse giving patients drug doses", "correct": true, "reason": "Accepted wording for dosing patients or medicine half-life."},
+        {"source": "alias", "answer": "pharmacokinetics", "correct": true, "reason": "Accepted wording for dosing patients or medicine half-life."},
+        {"source": "alias", "answer": "drug half life", "correct": true, "reason": "Accepted wording for dosing patients or medicine half-life."},
+        {"source": "alias", "answer": "keeping drug levels in range", "correct": true, "reason": "Accepted wording for dosing patients or medicine half-life."},
+        {"source": "alias", "answer": "a hospital ward dosing game", "correct": true, "reason": "Accepted wording for dosing patients or medicine half-life."},
+        {"source": "alias", "answer": "medicine dosing on a night ward", "correct": true, "reason": "Accepted wording for dosing patients or medicine half-life."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "Managing hospital ward bed assignments", "correct": false, "reason": "Keeps the ward setting but substitutes bed management."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "keep each patient's level inside the green band", "correct": true, "reason": "Accepted wording for keeping ward drug levels in range or reaching handover."},
+        {"source": "alias", "answer": "keep levels in the green band", "correct": true, "reason": "Accepted wording for keeping ward drug levels in range or reaching handover."},
+        {"source": "alias", "answer": "keep the drug level in the safe range", "correct": true, "reason": "Accepted wording for keeping ward drug levels in range or reaching handover."},
+        {"source": "alias", "answer": "keep patients in the green until handover", "correct": true, "reason": "Accepted wording for keeping ward drug levels in range or reaching handover."},
+        {"source": "alias", "answer": "keep everyone in range until the 8 pm handover", "correct": true, "reason": "Accepted wording for keeping ward drug levels in range or reaching handover."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "Keep each patient’s level outside the green band", "correct": false, "reason": "Reverses the target relationship to the green band."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "give the regular dose", "correct": true, "reason": "Accepted wording for the regular dose for the first patient."},
+        {"source": "alias", "answer": "give a regular dose", "correct": true, "reason": "Accepted wording for the regular dose for the first patient."},
+        {"source": "alias", "answer": "tap regular", "correct": true, "reason": "Accepted wording for the regular dose for the first patient."},
+        {"source": "alias", "answer": "regular dose", "correct": true, "reason": "Accepted wording for the regular dose for the first patient."},
+        {"source": "alias", "answer": "dose the first patient", "correct": true, "reason": "Accepted wording for the regular dose for the first patient."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "Click Loading to give Ms. Rivera a loading dose", "correct": false, "reason": "Selects the loading dose on the right patient."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "the level jumped", "correct": true, "reason": "Accepted wording for the first-dose feedback or the stated half-life."},
+        {"source": "alias", "answer": "dose in", "correct": true, "reason": "Accepted wording for the first-dose feedback or the stated half-life."},
+        {"source": "alias", "answer": "the level went up", "correct": true, "reason": "Accepted wording for the first-dose feedback or the stated half-life."},
+        {"source": "alias", "answer": "it halves every few hours", "correct": true, "reason": "Accepted wording for the first-dose feedback or the stated half-life."},
+        {"source": "alias", "answer": "the jar filled up", "correct": true, "reason": "Accepted wording for the first-dose feedback or the stated half-life."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "The level did not go up", "correct": false, "reason": "Denies the recorded increase."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "top up with a small dose", "correct": true, "reason": "Accepted wording for the small top-up dose."},
+        {"source": "alias", "answer": "give a small dose", "correct": true, "reason": "Accepted wording for the small top-up dose."},
+        {"source": "alias", "answer": "small dose", "correct": true, "reason": "Accepted wording for the small top-up dose."},
+        {"source": "alias", "answer": "tap small", "correct": true, "reason": "Accepted wording for the small top-up dose."},
+        {"source": "alias", "answer": "top them up", "correct": true, "reason": "Accepted wording for the small top-up dose."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "Top up with a large dose", "correct": false, "reason": "Names the wrong top-up dose."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "护士给病人打药", "correct": true, "reason": "Accepted wording for dosing patients or medicine half-life."},
+        {"source": "alias", "answer": "药代动力学", "correct": true, "reason": "Accepted wording for dosing patients or medicine half-life."},
+        {"source": "alias", "answer": "药物半衰期", "correct": true, "reason": "Accepted wording for dosing patients or medicine half-life."},
+        {"source": "alias", "answer": "让药物浓度保持在范围内", "correct": true, "reason": "Accepted wording for dosing patients or medicine half-life."},
+        {"source": "alias", "answer": "病房给药游戏", "correct": true, "reason": "Accepted wording for dosing patients or medicine half-life."},
+        {"source": "alias", "answer": "夜班病房给药", "correct": true, "reason": "Accepted wording for dosing patients or medicine half-life."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "在病房照顾病人", "correct": false, "reason": "Gives the setting and general caregiving without dosing."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "让每位病人的药物浓度留在绿色区间", "correct": true, "reason": "Accepted wording for keeping ward drug levels in range or reaching handover."},
+        {"source": "alias", "answer": "让浓度留在绿色区间", "correct": true, "reason": "Accepted wording for keeping ward drug levels in range or reaching handover."},
+        {"source": "alias", "answer": "把药物浓度保持在安全范围", "correct": true, "reason": "Accepted wording for keeping ward drug levels in range or reaching handover."},
+        {"source": "alias", "answer": "坚持到交班", "correct": true, "reason": "Accepted wording for keeping ward drug levels in range or reaching handover."},
+        {"source": "alias", "answer": "直到晚上八点交班", "correct": true, "reason": "Accepted wording for keeping ward drug levels in range or reaching handover."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "让每位病人的药物浓度超出绿色区间", "correct": false, "reason": "Reverses the goal of staying in range."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "打一针常规剂量", "correct": true, "reason": "Accepted wording for the regular dose for the first patient."},
+        {"source": "alias", "answer": "常规剂量", "correct": true, "reason": "Accepted wording for the regular dose for the first patient."},
+        {"source": "alias", "answer": "点常规", "correct": true, "reason": "Accepted wording for the regular dose for the first patient."},
+        {"source": "alias", "answer": "给第一位病人打药", "correct": true, "reason": "Accepted wording for the regular dose for the first patient."},
+        {"source": "alias", "answer": "给药", "correct": true, "reason": "Accepted wording for the regular dose for the first patient."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "点击里维拉女士下方的「负荷」按钮", "correct": false, "reason": "Selects the loading dose on the right patient."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "药进去了", "correct": true, "reason": "Accepted wording for the first-dose feedback or the stated half-life."},
+        {"source": "alias", "answer": "浓度跳了上去", "correct": true, "reason": "Accepted wording for the first-dose feedback or the stated half-life."},
+        {"source": "alias", "answer": "浓度上去了", "correct": true, "reason": "Accepted wording for the first-dose feedback or the stated half-life."},
+        {"source": "alias", "answer": "每几小时会减半", "correct": true, "reason": "Accepted wording for the first-dose feedback or the stated half-life."},
+        {"source": "alias", "answer": "罐子满了一些", "correct": true, "reason": "Accepted wording for the first-dose feedback or the stated half-life."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "药没进去，浓度下降了", "correct": false, "reason": "Denies administration and reverses the level increase."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "补一针小剂量", "correct": true, "reason": "Accepted wording for the small top-up dose."},
+        {"source": "alias", "answer": "小剂量", "correct": true, "reason": "Accepted wording for the small top-up dose."},
+        {"source": "alias", "answer": "点小", "correct": true, "reason": "Accepted wording for the small top-up dose."},
+        {"source": "alias", "answer": "再补一针", "correct": true, "reason": "Accepted wording for the small top-up dose."},
+        {"source": "alias", "answer": "打小剂量", "correct": true, "reason": "Accepted wording for the small top-up dose."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "再补一针常规剂量", "correct": false, "reason": "Names the wrong top-up dose."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "reaction": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "an alchemist shop", "correct": true, "reason": "Accepted wording for running an alchemy shop or mixing to stoichiometric limits."},
+        {"source": "alias", "answer": "alchemy shop game", "correct": true, "reason": "Accepted wording for running an alchemy shop or mixing to stoichiometric limits."},
+        {"source": "alias", "answer": "running an alchemist workshop", "correct": true, "reason": "Accepted wording for running an alchemy shop or mixing to stoichiometric limits."},
+        {"source": "alias", "answer": "mixing chemicals to fill orders", "correct": true, "reason": "Accepted wording for running an alchemy shop or mixing to stoichiometric limits."},
+        {"source": "alias", "answer": "balancing chemical equations", "correct": true, "reason": "Accepted wording for running an alchemy shop or mixing to stoichiometric limits."},
+        {"source": "alias", "answer": "stoichiometry", "correct": true, "reason": "Accepted wording for running an alchemy shop or mixing to stoichiometric limits."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "fill the order", "correct": true, "reason": "Accepted wording for making the ordered product."},
+        {"source": "alias", "answer": "fill the customer order", "correct": true, "reason": "Accepted wording for making the ordered product."},
+        {"source": "alias", "answer": "make the amount the customer ordered", "correct": true, "reason": "Accepted wording for making the ordered product."},
+        {"source": "alias", "answer": "make 2 mol mgo", "correct": true, "reason": "Accepted wording for making the ordered product."},
+        {"source": "alias", "answer": "make the potion the customer wants", "correct": true, "reason": "Accepted wording for making the ordered product."},
+        {"source": "alias", "answer": "fill orders and pay rent", "correct": true, "reason": "Accepted wording for making the ordered product."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "pour", "correct": true, "reason": "Accepted wording for the first reagent pour."},
+        {"source": "alias", "answer": "pour mg", "correct": true, "reason": "Accepted wording for the first reagent pour."},
+        {"source": "alias", "answer": "pour a reagent", "correct": true, "reason": "Accepted wording for the first reagent pour."},
+        {"source": "alias", "answer": "pour the reagent into the flask", "correct": true, "reason": "Accepted wording for the first reagent pour."},
+        {"source": "alias", "answer": "the pour jar", "correct": true, "reason": "Accepted wording for the first reagent pour."},
+        {"source": "alias", "answer": "pour the first ingredient", "correct": true, "reason": "Accepted wording for the first reagent pour."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "1 mol went into the flask", "correct": true, "reason": "Accepted wording for reagent added to the flask."},
+        {"source": "alias", "answer": "+1 mol mg in the flask", "correct": true, "reason": "Accepted wording for reagent added to the flask."},
+        {"source": "alias", "answer": "the reagent was poured into the flask", "correct": true, "reason": "Accepted wording for reagent added to the flask."},
+        {"source": "alias", "answer": "added 1 mol", "correct": true, "reason": "Accepted wording for reagent added to the flask."},
+        {"source": "alias", "answer": "poured into the flask", "correct": true, "reason": "Accepted wording for reagent added to the flask."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "pour", "correct": true, "reason": "Accepted wording for the next reagent or reaction control."},
+        {"source": "alias", "answer": "pour again", "correct": true, "reason": "Accepted wording for the next reagent or reaction control."},
+        {"source": "alias", "answer": "pour o2", "correct": true, "reason": "Accepted wording for the next reagent or reaction control."},
+        {"source": "alias", "answer": "pour the other reagent", "correct": true, "reason": "Accepted wording for the next reagent or reaction control."},
+        {"source": "alias", "answer": "pull the lever", "correct": true, "reason": "Accepted wording for the next reagent or reaction control."},
+        {"source": "alias", "answer": "fire", "correct": true, "reason": "Accepted wording for the next reagent or reaction control."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "炼金铺经营", "correct": true, "reason": "Accepted wording for running an alchemy shop or mixing to stoichiometric limits."},
+        {"source": "alias", "answer": "炼金铺", "correct": true, "reason": "Accepted wording for running an alchemy shop or mixing to stoichiometric limits."},
+        {"source": "alias", "answer": "经营炼金铺", "correct": true, "reason": "Accepted wording for running an alchemy shop or mixing to stoichiometric limits."},
+        {"source": "alias", "answer": "按订单调配药剂", "correct": true, "reason": "Accepted wording for running an alchemy shop or mixing to stoichiometric limits."},
+        {"source": "alias", "answer": "配平化学方程式", "correct": true, "reason": "Accepted wording for running an alchemy shop or mixing to stoichiometric limits."},
+        {"source": "alias", "answer": "化学计量", "correct": true, "reason": "Accepted wording for running an alchemy shop or mixing to stoichiometric limits."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "完成订单", "correct": true, "reason": "Accepted wording for making the ordered product."},
+        {"source": "alias", "answer": "完成顾客的订单", "correct": true, "reason": "Accepted wording for making the ordered product."},
+        {"source": "alias", "answer": "做出顾客要的量", "correct": true, "reason": "Accepted wording for making the ordered product."},
+        {"source": "alias", "answer": "给顾客做2molMgO", "correct": true, "reason": "Accepted wording for making the ordered product."},
+        {"source": "alias", "answer": "做顾客要的药剂", "correct": true, "reason": "Accepted wording for making the ordered product."},
+        {"source": "alias", "answer": "接单交房租", "correct": true, "reason": "Accepted wording for making the ordered product."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "倒入", "correct": true, "reason": "Accepted wording for the first reagent pour."},
+        {"source": "alias", "answer": "倒入Mg", "correct": true, "reason": "Accepted wording for the first reagent pour."},
+        {"source": "alias", "answer": "倒入试剂", "correct": true, "reason": "Accepted wording for the first reagent pour."},
+        {"source": "alias", "answer": "把试剂倒进烧瓶", "correct": true, "reason": "Accepted wording for the first reagent pour."},
+        {"source": "alias", "answer": "点倒入", "correct": true, "reason": "Accepted wording for the first reagent pour."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "烧瓶里加了1mol", "correct": true, "reason": "Accepted wording for reagent added to the flask."},
+        {"source": "alias", "answer": "倒进烧瓶了", "correct": true, "reason": "Accepted wording for reagent added to the flask."},
+        {"source": "alias", "answer": "加入了1molMg", "correct": true, "reason": "Accepted wording for reagent added to the flask."},
+        {"source": "alias", "answer": "烧瓶里+1molMg", "correct": true, "reason": "Accepted wording for reagent added to the flask."},
+        {"source": "alias", "answer": "试剂倒进了烧瓶", "correct": true, "reason": "Accepted wording for reagent added to the flask."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "倒入", "correct": true, "reason": "Accepted wording for the next reagent or reaction control."},
+        {"source": "alias", "answer": "继续倒入", "correct": true, "reason": "Accepted wording for the next reagent or reaction control."},
+        {"source": "alias", "answer": "倒入O2", "correct": true, "reason": "Accepted wording for the next reagent or reaction control."},
+        {"source": "alias", "answer": "倒入另一种试剂", "correct": true, "reason": "Accepted wording for the next reagent or reaction control."},
+        {"source": "alias", "answer": "拉下拉杆", "correct": true, "reason": "Accepted wording for the next reagent or reaction control."},
+        {"source": "alias", "answer": "点火", "correct": true, "reason": "Accepted wording for the next reagent or reaction control."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "sorter": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "sorting crates in a warehouse", "correct": true, "reason": "Accepted wording for warehouse sorting or sorting algorithms."},
+        {"source": "alias", "answer": "sorting algorithms", "correct": true, "reason": "Accepted wording for warehouse sorting or sorting algorithms."},
+        {"source": "alias", "answer": "choosing sorting algorithms", "correct": true, "reason": "Accepted wording for warehouse sorting or sorting algorithms."},
+        {"source": "alias", "answer": "a robot sorting crates", "correct": true, "reason": "Accepted wording for warehouse sorting or sorting algorithms."},
+        {"source": "alias", "answer": "sorting trucks of crates with a robot", "correct": true, "reason": "Accepted wording for warehouse sorting or sorting algorithms."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "sort all 8 trucks", "correct": true, "reason": "Accepted wording for sorting the eight trucks within available charge."},
+        {"source": "alias", "answer": "sort every truck before the battery dies", "correct": true, "reason": "Accepted wording for sorting the eight trucks within available charge."},
+        {"source": "alias", "answer": "sort all the trucks", "correct": true, "reason": "Accepted wording for sorting the eight trucks within available charge."},
+        {"source": "alias", "answer": "sort 8 trucks before the battery runs out", "correct": true, "reason": "Accepted wording for sorting the eight trucks within available charge."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "insertion sort", "correct": true, "reason": "Accepted wording for the insertion sort card."},
+        {"source": "alias", "answer": "tap insertion sort", "correct": true, "reason": "Accepted wording for the insertion sort card."},
+        {"source": "alias", "answer": "play insertion sort", "correct": true, "reason": "Accepted wording for the insertion sort card."},
+        {"source": "alias", "answer": "the insertion sort card", "correct": true, "reason": "Accepted wording for the insertion sort card."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "sorted with 6 weighings", "correct": true, "reason": "Accepted wording for the completed sorting pass or its cost or payout."},
+        {"source": "alias", "answer": "the truck was sorted", "correct": true, "reason": "Accepted wording for the completed sorting pass or its cost or payout."},
+        {"source": "alias", "answer": "the truck paid 11 charge", "correct": true, "reason": "Accepted wording for the completed sorting pass or its cost or payout."},
+        {"source": "alias", "answer": "sorted in 6 weighings", "correct": true, "reason": "Accepted wording for the completed sorting pass or its cost or payout."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "pick a card", "correct": true, "reason": "Accepted wording for the deck choice."},
+        {"source": "alias", "answer": "pick one card for the deck", "correct": true, "reason": "Accepted wording for the deck choice."},
+        {"source": "alias", "answer": "scrap bubble sort", "correct": true, "reason": "Accepted wording for the deck choice."},
+        {"source": "alias", "answer": "choose a card for the deck", "correct": true, "reason": "Accepted wording for the deck choice."},
+        {"source": "alias", "answer": "pick one card or skip", "correct": true, "reason": "Accepted wording for the deck choice."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "在仓库里给箱子排序", "correct": true, "reason": "Accepted wording for warehouse sorting or sorting algorithms."},
+        {"source": "alias", "answer": "排序算法", "correct": true, "reason": "Accepted wording for warehouse sorting or sorting algorithms."},
+        {"source": "alias", "answer": "选择排序算法", "correct": true, "reason": "Accepted wording for warehouse sorting or sorting algorithms."},
+        {"source": "alias", "answer": "机器人给箱子排序", "correct": true, "reason": "Accepted wording for warehouse sorting or sorting algorithms."},
+        {"source": "alias", "answer": "给货车的箱子排序", "correct": true, "reason": "Accepted wording for warehouse sorting or sorting algorithms."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "排好全部8辆车", "correct": true, "reason": "Accepted wording for sorting the eight trucks within available charge."},
+        {"source": "alias", "answer": "在电量耗尽前排好每辆车", "correct": true, "reason": "Accepted wording for sorting the eight trucks within available charge."},
+        {"source": "alias", "answer": "排好所有货车", "correct": true, "reason": "Accepted wording for sorting the eight trucks within available charge."},
+        {"source": "alias", "answer": "排好8辆车", "correct": true, "reason": "Accepted wording for sorting the eight trucks within available charge."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "插入排序", "correct": true, "reason": "Accepted wording for the insertion sort card."},
+        {"source": "alias", "answer": "点插入排序", "correct": true, "reason": "Accepted wording for the insertion sort card."},
+        {"source": "alias", "answer": "打出插入排序", "correct": true, "reason": "Accepted wording for the insertion sort card."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "排好了只称了6次", "correct": true, "reason": "Accepted wording for the completed sorting pass or its cost or payout."},
+        {"source": "alias", "answer": "货车付了11格电", "correct": true, "reason": "Accepted wording for the completed sorting pass or its cost or payout."},
+        {"source": "alias", "answer": "排好了", "correct": true, "reason": "Accepted wording for the completed sorting pass or its cost or payout."},
+        {"source": "alias", "answer": "称了6次", "correct": true, "reason": "Accepted wording for the completed sorting pass or its cost or payout."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "选一张牌", "correct": true, "reason": "Accepted wording for the deck choice."},
+        {"source": "alias", "answer": "选一张牌加入牌组", "correct": true, "reason": "Accepted wording for the deck choice."},
+        {"source": "alias", "answer": "移除冒泡排序", "correct": true, "reason": "Accepted wording for the deck choice."},
+        {"source": "alias", "answer": "选牌或跳过", "correct": true, "reason": "Accepted wording for the deck choice."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "traffic": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "timing traffic lights", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "alias", "answer": "time the traffic lights", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "alias", "answer": "traffic light timing", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "alias", "answer": "signal timing", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "alias", "answer": "run the traffic lights of a town", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "alias", "answer": "traffic signals in rush hour", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "alias", "answer": "timing the lights of a toy town through rush hour", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "reach 9:00 with no queue past its block and waits of 55 s or less", "correct": true, "reason": "Accepted wording for keeping traffic moving through rush hour."},
+        {"source": "alias", "answer": "reach 9 00 without gridlock", "correct": true, "reason": "Accepted wording for keeping traffic moving through rush hour."},
+        {"source": "alias", "answer": "keep traffic moving until 9:00", "correct": true, "reason": "Accepted wording for keeping traffic moving through rush hour."},
+        {"source": "alias", "answer": "reach 9:00 with short waits", "correct": true, "reason": "Accepted wording for keeping traffic moving through rush hour."},
+        {"source": "alias", "answer": "get through rush hour without gridlock", "correct": true, "reason": "Accepted wording for keeping traffic moving through rush hour."},
+        {"source": "alias", "answer": "keep queues inside their blocks until 9:00", "correct": true, "reason": "Accepted wording for keeping traffic moving through rush hour."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "main st", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "alias", "answer": "the main st button", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "alias", "answer": "give main st more green", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "alias", "answer": "the +5% button on main st", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "alias", "answer": "the button under the tip", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "alias", "answer": "more green for main st", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "alias", "answer": "tap to give it more green", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "main st now gets more of the green", "correct": true, "reason": "Accepted wording for the changed green split."},
+        {"source": "alias", "answer": "main st got more green", "correct": true, "reason": "Accepted wording for the changed green split."},
+        {"source": "alias", "answer": "the split changed", "correct": true, "reason": "Accepted wording for the changed green split."},
+        {"source": "alias", "answer": "main st now gets 55% of the green", "correct": true, "reason": "Accepted wording for the changed green split."},
+        {"source": "alias", "answer": "more green for main st", "correct": true, "reason": "Accepted wording for the changed green split."},
+        {"source": "alias", "answer": "the green split at oak st changed", "correct": true, "reason": "Accepted wording for the changed green split."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "shorter", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "alias", "answer": "shorten the cycle", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "alias", "answer": "the −10 button", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "alias", "answer": "the shorter button on the clock tower", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "alias", "answer": "tap −10", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "alias", "answer": "the clock tower −10", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "alias", "answer": "make the cycle shorter", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "调红绿灯", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "alias", "answer": "给红绿灯配时", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "alias", "answer": "信号灯配时", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "alias", "answer": "早高峰调红绿灯", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "alias", "answer": "管理小城的红绿灯", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "alias", "answer": "给玩具小城的早高峰调红绿灯", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "alias", "answer": "交通信号配时", "correct": true, "reason": "Accepted wording for traffic signal timing."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "撑到9点排队不出街区平均等待不超过55秒", "correct": true, "reason": "Accepted wording for keeping traffic moving through rush hour."},
+        {"source": "alias", "answer": "撑到9点不堵死", "correct": true, "reason": "Accepted wording for keeping traffic moving through rush hour."},
+        {"source": "alias", "answer": "撑到9点", "correct": true, "reason": "Accepted wording for keeping traffic moving through rush hour."},
+        {"source": "alias", "answer": "早高峰不堵车", "correct": true, "reason": "Accepted wording for keeping traffic moving through rush hour."},
+        {"source": "alias", "answer": "排队不出街区", "correct": true, "reason": "Accepted wording for keeping traffic moving through rush hour."},
+        {"source": "alias", "answer": "让车流一直走到9点", "correct": true, "reason": "Accepted wording for keeping traffic moving through rush hour."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "主街", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "alias", "answer": "主街按钮", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "alias", "answer": "给主街多些绿灯", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "alias", "answer": "主街的加5按钮", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "alias", "answer": "提示下面的按钮", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "alias", "answer": "点这里给主街多些绿灯", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "alias", "answer": "加5%", "correct": true, "reason": "Accepted wording for more green time for Main Street."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "主街拿到更多绿灯", "correct": true, "reason": "Accepted wording for the changed green split."},
+        {"source": "alias", "answer": "主街绿灯变多了", "correct": true, "reason": "Accepted wording for the changed green split."},
+        {"source": "alias", "answer": "绿信比变了", "correct": true, "reason": "Accepted wording for the changed green split."},
+        {"source": "alias", "answer": "主街现在拿55的绿灯", "correct": true, "reason": "Accepted wording for the changed green split."},
+        {"source": "alias", "answer": "橡树街路口绿灯分配变了", "correct": true, "reason": "Accepted wording for the changed green split."},
+        {"source": "alias", "answer": "给主街加了绿灯", "correct": true, "reason": "Accepted wording for the changed green split."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "缩短", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "alias", "answer": "缩短周期", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "alias", "answer": "减10", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "alias", "answer": "点减10", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "alias", "answer": "钟楼减10", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "alias", "answer": "钟楼的缩短按钮", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "alias", "answer": "把周期调短", "correct": true, "reason": "Accepted wording for shortening the signal cycle."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "triage": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "triage in an emergency room", "correct": true, "reason": "Accepted wording for triaging patients in the emergency department."},
+        {"source": "alias", "answer": "an er triage nurse game", "correct": true, "reason": "Accepted wording for triaging patients in the emergency department."},
+        {"source": "alias", "answer": "sorting patients at the er front desk", "correct": true, "reason": "Accepted wording for triaging patients in the emergency department."},
+        {"source": "alias", "answer": "emergency severity index", "correct": true, "reason": "Accepted wording for triaging patients in the emergency department."},
+        {"source": "alias", "answer": "deciding who goes in first", "correct": true, "reason": "Accepted wording for triaging patients in the emergency department."},
+        {"source": "alias", "answer": "a night shift in the er waiting room", "correct": true, "reason": "Accepted wording for triaging patients in the emergency department."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "Night shift in a hospital pharmacy", "correct": false, "reason": "Keeps a hospital shift but substitutes the pharmacy."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "band every walk in before anyone gets worse", "correct": true, "reason": "Accepted wording for assigning bands by urgency and avoiding deterioration."},
+        {"source": "alias", "answer": "band every patient", "correct": true, "reason": "Accepted wording for assigning bands by urgency and avoiding deterioration."},
+        {"source": "alias", "answer": "do not let anyone get worse in the waiting room", "correct": true, "reason": "Accepted wording for assigning bands by urgency and avoiding deterioration."},
+        {"source": "alias", "answer": "decide who goes in first", "correct": true, "reason": "Accepted wording for assigning bands by urgency and avoiding deterioration."},
+        {"source": "alias", "answer": "give everyone the right band", "correct": true, "reason": "Accepted wording for assigning bands by urgency and avoiding deterioration."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "Let every patient get worse before banding them", "correct": false, "reason": "Reverses the prevention goal."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "assess patient", "correct": true, "reason": "Accepted wording for assessing the patient."},
+        {"source": "alias", "answer": "assess the patient in the chair", "correct": true, "reason": "Accepted wording for assessing the patient."},
+        {"source": "alias", "answer": "tap assess patient", "correct": true, "reason": "Accepted wording for assessing the patient."},
+        {"source": "alias", "answer": "talk to the patient", "correct": true, "reason": "Accepted wording for assessing the patient."},
+        {"source": "alias", "answer": "check the patient", "correct": true, "reason": "Accepted wording for assessing the patient."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "chart open", "correct": true, "reason": "Accepted wording for opening the patient chart or seeing its contents."},
+        {"source": "alias", "answer": "the chart opened", "correct": true, "reason": "Accepted wording for opening the patient chart or seeing its contents."},
+        {"source": "alias", "answer": "chart open read the orders", "correct": true, "reason": "Accepted wording for opening the patient chart or seeing its contents."},
+        {"source": "alias", "answer": "i can see the likely orders", "correct": true, "reason": "Accepted wording for opening the patient chart or seeing its contents."},
+        {"source": "alias", "answer": "the patient said what is wrong", "correct": true, "reason": "Accepted wording for opening the patient chart or seeing its contents."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "Ms. Nguyen’s chart did not open", "correct": false, "reason": "Denies the visible chart opening."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "count the kinds of help", "correct": true, "reason": "Accepted wording for the resource count or band 4."},
+        {"source": "alias", "answer": "clip band 4", "correct": true, "reason": "Accepted wording for the resource count or band 4."},
+        {"source": "alias", "answer": "band 4", "correct": true, "reason": "Accepted wording for the resource count or band 4."},
+        {"source": "alias", "answer": "count the kinds of help on the orders", "correct": true, "reason": "Accepted wording for the resource count or band 4."},
+        {"source": "alias", "answer": "pick a band", "correct": true, "reason": "Accepted wording for the resource count or band 4."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "Click band 3, “2 kinds.”", "correct": false, "reason": "Names the wrong band and resource count."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "急诊分诊", "correct": true, "reason": "Accepted wording for triaging patients in the emergency department."},
+        {"source": "alias", "answer": "急诊分诊护士的游戏", "correct": true, "reason": "Accepted wording for triaging patients in the emergency department."},
+        {"source": "alias", "answer": "在急诊前台给病人分诊", "correct": true, "reason": "Accepted wording for triaging patients in the emergency department."},
+        {"source": "alias", "answer": "急诊严重度指数", "correct": true, "reason": "Accepted wording for triaging patients in the emergency department."},
+        {"source": "alias", "answer": "判断谁该先进去", "correct": true, "reason": "Accepted wording for triaging patients in the emergency department."},
+        {"source": "alias", "answer": "急诊夜班", "correct": true, "reason": "Accepted wording for triaging patients in the emergency department."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "医院夜班", "correct": false, "reason": "Names a shift and setting without triage."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "给每位来诊的人夹上腕带", "correct": true, "reason": "Accepted wording for assigning bands by urgency and avoiding deterioration."},
+        {"source": "alias", "answer": "别让任何人在候诊时恶化", "correct": true, "reason": "Accepted wording for assigning bands by urgency and avoiding deterioration."},
+        {"source": "alias", "answer": "给每位来诊的人夹上腕带别让任何人在候诊时恶化", "correct": true, "reason": "Accepted wording for assigning bands by urgency and avoiding deterioration."},
+        {"source": "alias", "answer": "判断谁该先进去", "correct": true, "reason": "Accepted wording for assigning bands by urgency and avoiding deterioration."},
+        {"source": "alias", "answer": "给每个人夹对腕带", "correct": true, "reason": "Accepted wording for assigning bands by urgency and avoiding deterioration."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "判断谁该最后进去", "correct": false, "reason": "Reverses the stated prioritization."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "查看患者", "correct": true, "reason": "Accepted wording for assessing the patient."},
+        {"source": "alias", "answer": "点查看患者", "correct": true, "reason": "Accepted wording for assessing the patient."},
+        {"source": "alias", "answer": "查看椅子上的患者", "correct": true, "reason": "Accepted wording for assessing the patient."},
+        {"source": "alias", "answer": "问病人哪里不舒服", "correct": true, "reason": "Accepted wording for assessing the patient."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "病历已打开", "correct": true, "reason": "Accepted wording for opening the patient chart or seeing its contents."},
+        {"source": "alias", "answer": "病历打开了", "correct": true, "reason": "Accepted wording for opening the patient chart or seeing its contents."},
+        {"source": "alias", "answer": "病历已打开看看医嘱", "correct": true, "reason": "Accepted wording for opening the patient chart or seeing its contents."},
+        {"source": "alias", "answer": "能看到预计医嘱", "correct": true, "reason": "Accepted wording for opening the patient chart or seeing its contents."},
+        {"source": "alias", "answer": "病人说了哪里不舒服", "correct": true, "reason": "Accepted wording for opening the patient chart or seeing its contents."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "阮女士的病历已关闭", "correct": false, "reason": "Says the chart closed rather than opened."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "数一数医嘱里有几类帮助", "correct": true, "reason": "Accepted wording for the resource count or band 4."},
+        {"source": "alias", "answer": "夹4号腕带", "correct": true, "reason": "Accepted wording for the resource count or band 4."},
+        {"source": "alias", "answer": "4号腕带", "correct": true, "reason": "Accepted wording for the resource count or band 4."},
+        {"source": "alias", "answer": "夹腕带", "correct": true, "reason": "Accepted wording for the resource count or band 4."},
+        {"source": "alias", "answer": "数医嘱里有几类帮助", "correct": true, "reason": "Accepted wording for the resource count or band 4."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "点击「3 两类」腕带", "correct": false, "reason": "Names band 3 instead of band 4."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  },
+  "weather": {
+    "en": {
+      "about": [
+        {"source": "alias", "answer": "weather forecasting", "correct": true, "reason": "Accepted wording for weather forecasting."},
+        {"source": "alias", "answer": "forecasting tomorrow's weather", "correct": true, "reason": "Accepted wording for weather forecasting."},
+        {"source": "alias", "answer": "a weather forecaster game", "correct": true, "reason": "Accepted wording for weather forecasting."},
+        {"source": "alias", "answer": "predicting the weather", "correct": true, "reason": "Accepted wording for weather forecasting."},
+        {"source": "adversarial", "answer": "Restocking supermarket shelves", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "A puzzle game", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "hoist tomorrow's weather flag", "correct": true, "reason": "Accepted wording for forecasting tomorrow’s weather or retaining trust."},
+        {"source": "alias", "answer": "forecast tomorrow's weather", "correct": true, "reason": "Accepted wording for forecasting tomorrow’s weather or retaining trust."},
+        {"source": "alias", "answer": "keep the town's trust", "correct": true, "reason": "Accepted wording for forecasting tomorrow’s weather or retaining trust."},
+        {"source": "alias", "answer": "predict tomorrow's weather correctly", "correct": true, "reason": "Accepted wording for forecasting tomorrow’s weather or retaining trust."},
+        {"source": "adversarial", "answer": "Collect every gold coin on the map", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "Win the game", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "warmer", "correct": true, "reason": "Accepted wording for the first temperature pennant control."},
+        {"source": "alias", "answer": "clip a pennant", "correct": true, "reason": "Accepted wording for the first temperature pennant control."},
+        {"source": "alias", "answer": "choose warmer or cooler", "correct": true, "reason": "Accepted wording for the first temperature pennant control."},
+        {"source": "alias", "answer": "the warmer pennant", "correct": true, "reason": "Accepted wording for the first temperature pennant control."},
+        {"source": "adversarial", "answer": "Click any button", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "the pennant was clipped", "correct": true, "reason": "Accepted wording for the selected temperature pennant."},
+        {"source": "alias", "answer": "the temperature pennant is on the line", "correct": true, "reason": "Accepted wording for the selected temperature pennant."},
+        {"source": "alias", "answer": "pennant clipped warmer", "correct": true, "reason": "Accepted wording for the selected temperature pennant."},
+        {"source": "adversarial", "answer": "Something changed", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "hoist a weather flag", "correct": true, "reason": "Accepted wording for the forecast flag control."},
+        {"source": "alias", "answer": "choose tomorrow's weather flag", "correct": true, "reason": "Accepted wording for the forecast flag control."},
+        {"source": "alias", "answer": "hoist one sky flag", "correct": true, "reason": "Accepted wording for the forecast flag control."},
+        {"source": "adversarial", "answer": "Keep playing", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        {"source": "alias", "answer": "天气预报", "correct": true, "reason": "Accepted wording for weather forecasting."},
+        {"source": "alias", "answer": "预报明天的天气", "correct": true, "reason": "Accepted wording for weather forecasting."},
+        {"source": "alias", "answer": "当天气预报员", "correct": true, "reason": "Accepted wording for weather forecasting."},
+        {"source": "alias", "answer": "看天预测天气", "correct": true, "reason": "Accepted wording for weather forecasting."},
+        {"source": "adversarial", "answer": "在超市给货架补货", "correct": false, "reason": "Describes stocking retail shelves, a different domain."},
+        {"source": "adversarial", "answer": "一个益智游戏", "correct": false, "reason": "Gives only a generic genre."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "goal": [
+        {"source": "alias", "answer": "升起明天的天气旗", "correct": true, "reason": "Accepted wording for forecasting tomorrow’s weather or retaining trust."},
+        {"source": "alias", "answer": "预报明天的天气", "correct": true, "reason": "Accepted wording for forecasting tomorrow’s weather or retaining trust."},
+        {"source": "alias", "answer": "守住小镇的信任", "correct": true, "reason": "Accepted wording for forecasting tomorrow’s weather or retaining trust."},
+        {"source": "alias", "answer": "准确预报明天天气", "correct": true, "reason": "Accepted wording for forecasting tomorrow’s weather or retaining trust."},
+        {"source": "adversarial", "answer": "把地图上所有金币都收集起来", "correct": false, "reason": "Substitutes a coin-collection objective."},
+        {"source": "adversarial", "answer": "赢得游戏", "correct": false, "reason": "Gives no specific outcome."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "firstAction": [
+        {"source": "alias", "answer": "升温", "correct": true, "reason": "Accepted wording for the first temperature pennant control."},
+        {"source": "alias", "answer": "挂温度小旗", "correct": true, "reason": "Accepted wording for the first temperature pennant control."},
+        {"source": "alias", "answer": "选升温或降温", "correct": true, "reason": "Accepted wording for the first temperature pennant control."},
+        {"source": "alias", "answer": "挂升温小旗", "correct": true, "reason": "Accepted wording for the first temperature pennant control."},
+        {"source": "adversarial", "answer": "点任何按钮", "correct": false, "reason": "Names no particular control."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "confirmed": [
+        {"source": "alias", "answer": "温度小旗挂好了", "correct": true, "reason": "Accepted wording for the selected temperature pennant."},
+        {"source": "alias", "answer": "升温小旗已挂", "correct": true, "reason": "Accepted wording for the selected temperature pennant."},
+        {"source": "alias", "answer": "已选升温", "correct": true, "reason": "Accepted wording for the selected temperature pennant."},
+        {"source": "adversarial", "answer": "发生了变化", "correct": false, "reason": "Gives no visible consequence."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ],
+      "nextAction": [
+        {"source": "alias", "answer": "升天气旗", "correct": true, "reason": "Accepted wording for the forecast flag control."},
+        {"source": "alias", "answer": "选明天的天气旗", "correct": true, "reason": "Accepted wording for the forecast flag control."},
+        {"source": "alias", "answer": "升起一面天气旗", "correct": true, "reason": "Accepted wording for the forecast flag control."},
+        {"source": "adversarial", "answer": "继续玩", "correct": false, "reason": "Gives no next move."},
+        {"source": "adversarial", "answer": "", "correct": false, "reason": "No answer was given."}
+      ]
+    }
+  }
+}

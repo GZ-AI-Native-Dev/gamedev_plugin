@@ -1,0 +1,229 @@
+{
+  "id": "glasshouse-relay",
+  "domain": "Glasshouse heat-pulse relay",
+  "world": "Terraced greenhouse orchards",
+  "pack": "low-poly-diorama",
+  "art": {
+    "scenery": "glasshouse",
+    "render": "faceted",
+    "wing": "straight",
+    "camera": [
+      -465,
+      250,
+      410
+    ],
+    "seed": 61
+  },
+  "locales": {
+    "en": {
+      "language": "中文",
+      "pause": "Pause",
+      "resume": "Resume",
+      "restart": "Race again",
+      "sound": "Sound off",
+      "mute": "Sound on",
+      "paused": "Race paused",
+      "score": "Score",
+      "labels": {
+        "faster": "Speed up",
+        "slower": "Slow down",
+        "steeper": "Circle",
+        "shallower": "Level out",
+        "wait": "Hold"
+      },
+      "speed": "Airspeed",
+      "height": "Clearance",
+      "margin": "Finish margin",
+      "lift": "Vertical air",
+      "distance": "To finish",
+      "clock": "Time left",
+      "bank": "Bank",
+      "rival": "Rival",
+      "rivalAhead": "{value} m ahead",
+      "rivalBehind": "{value} m behind",
+      "ahead": "Ahead",
+      "behind": "Behind",
+      "gate": "Seed Exchange",
+      "reserveLow": "Short",
+      "reserveGood": "In reach",
+      "stalled": "Stall recovery",
+      "climb": "Climbing",
+      "sink": "Sinking air",
+      "liftHere": "Lift now · Circle",
+      "liftAhead": "Lift ahead",
+      "clear": "Glide to the finish",
+      "weak": "Climb fading · Level out",
+      "home": "Course cleared",
+      "landout": "Landed short",
+      "sunset": "Clock expired",
+      "landoutCause": "You reached the ground before the finish.",
+      "sunsetCause": "Time ran out before you reached the finish.",
+      "homeAhead": "You cleared the gate ahead of your rival.",
+      "homeBehind": "You cleared the gate after your rival.",
+      "pauseLabel": "Pause",
+      "progressLabel": "Course position",
+      "controlLabel": "Flight controls",
+      "preset": "Course",
+      "reduced": "Static view",
+      "stalls": "Stalls",
+      "best": "Distance flown",
+      "units": {
+        "speed": "km/h",
+        "height": "m",
+        "lift": "m/s",
+        "angle": "°"
+      },
+      "tierNames": [
+        "Practice glide",
+        "Cup course",
+        "Long course",
+        "Headwind cup"
+      ],
+      "keyHint": "Arrow keys to fly · Space to hold",
+      "tutorial.skip": "Hide tips",
+      "tutorial.replay": "Replay tips",
+      "tutorial.faster": "Speed up to cross the sinking air.",
+      "tutorial.fasterOk": "Target speed up. Watch for lift.",
+      "tutorial.steeper": "Circle when lift reaches +1.2 m/s.",
+      "tutorial.steeperOk": "Bank set. Level out when the climb fades.",
+      "title": "Glasshouse Relay",
+      "groundNames": [
+        "Vent house",
+        "Growing terrace",
+        "Orchard slope"
+      ],
+      "goal": "Ride greenhouse lift to the Seed Exchange.",
+      "brief": "Heat pulses fade quickly. Catch one over the terraces.",
+      "finishRecorded": "Your wing made it to the Seed Exchange.",
+      "goalShort": "Reach Seed Exchange before time runs out.",
+      "cruise": "Hold your course"
+    },
+    "zh-CN": {
+      "language": "English",
+      "pause": "暂停",
+      "resume": "继续",
+      "restart": "再飞一次",
+      "sound": "声音关",
+      "mute": "声音开",
+      "paused": "比赛暂停",
+      "score": "得分",
+      "labels": {
+        "faster": "加速",
+        "slower": "减速",
+        "steeper": "盘旋",
+        "shallower": "改平",
+        "wait": "保持"
+      },
+      "speed": "空速",
+      "height": "离地高度",
+      "margin": "抵达余高",
+      "lift": "垂直气流",
+      "distance": "距终点",
+      "clock": "剩余时间",
+      "bank": "坡度",
+      "rival": "对手",
+      "rivalAhead": "领先 {value} 米",
+      "rivalBehind": "落后 {value} 米",
+      "ahead": "领先",
+      "behind": "落后",
+      "gate": "种站门",
+      "reserveLow": "高度不足",
+      "reserveGood": "可达",
+      "stalled": "失速恢复中",
+      "climb": "正在爬升",
+      "sink": "下沉气流",
+      "liftHere": "进入升力区 · 盘旋",
+      "liftAhead": "前方有升力",
+      "clear": "可滑翔到终点",
+      "weak": "升力转弱 · 改平",
+      "home": "飞过终点",
+      "landout": "途中降落",
+      "sunset": "比赛超时",
+      "landoutCause": "你在到达终点之前接触了地面。",
+      "sunsetCause": "计时结束时，你还没有到达终点。",
+      "homeAhead": "你抢在对手之前飞过了终点门。",
+      "homeBehind": "你在对手之后飞过了终点门。",
+      "pauseLabel": "暂停",
+      "progressLabel": "赛道进度",
+      "controlLabel": "飞行操纵",
+      "preset": "赛道",
+      "reduced": "静态画面",
+      "stalls": "失速次数",
+      "best": "飞行距离",
+      "units": {
+        "speed": "公里/时",
+        "height": "米",
+        "lift": "米/秒",
+        "angle": "°"
+      },
+      "tierNames": [
+        "试飞",
+        "杯赛赛道",
+        "长赛道",
+        "逆风杯赛"
+      ],
+      "keyHint": "方向键操纵 · 空格保持",
+      "tutorial.skip": "隐藏提示",
+      "tutorial.replay": "重看提示",
+      "tutorial.faster": "加速穿过下沉气流。",
+      "tutorial.fasterOk": "目标速度已提高。留意升力。",
+      "tutorial.steeper": "升力达到 +1.2 米/秒时盘旋。",
+      "tutorial.steeperOk": "已进入转弯。升力减弱时改平。",
+      "title": "暖棚接力",
+      "groundNames": [
+        "通风棚",
+        "种植梯田",
+        "果园坡"
+      ],
+      "goal": "借暖棚热流飞到种站门。",
+      "brief": "梯田上的热流散得快，趁它还在时入弯。",
+      "finishRecorded": "你的滑翔翼飞过了种站门。",
+      "goalShort": "在计时结束前飞过种站门。",
+      "cruise": "保持航向"
+    }
+  },
+  "firstlook": {
+    "en": {
+      "about": [
+        "Glasshouse Relay",
+        "Ride greenhouse lift to the Seed Exchange."
+      ],
+      "goal": [
+        "Ride greenhouse lift to the Seed Exchange.",
+        "Reach Seed Exchange before time runs out."
+      ],
+      "firstAction": [
+        "Speed up",
+        "Speed up to cross the sinking air."
+      ],
+      "confirmed": [
+        "Target speed up. Watch for lift."
+      ],
+      "nextAction": [
+        "Circle",
+        "Circle when lift reaches +1.2 m/s."
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        "暖棚接力",
+        "借暖棚热流飞到种站门。"
+      ],
+      "goal": [
+        "借暖棚热流飞到种站门。",
+        "在计时结束前飞过种站门。"
+      ],
+      "firstAction": [
+        "加速",
+        "加速穿过下沉气流。"
+      ],
+      "confirmed": [
+        "目标速度已提高。留意升力。"
+      ],
+      "nextAction": [
+        "盘旋",
+        "升力达到 +1.2 米/秒时盘旋。"
+      ]
+    }
+  }
+}

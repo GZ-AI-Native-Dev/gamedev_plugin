@@ -1,0 +1,4 @@
+{
+  "original": "G('#gate').classList.toggle('leaf-up', state.beat > 0 && (fast || now - changedAt >= 48));",
+  "replacement": "if (state.beat && state.outcome === 'playing') G('header').style.background = '#c87d36';\n    else G('header').style.removeProperty('background');"
+}

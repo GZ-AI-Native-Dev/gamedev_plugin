@@ -1,0 +1,14 @@
+{
+  "rounds": 20,
+  "finaleAt": 12,
+  "tickMs": 100,
+  "graceTicks": 3,
+  "browserTier": 1,
+  "targets": [12, 14, 17],
+  "anchors": [0, 2],
+  "tiers": [
+    { "periods": [40, 36, 28], "windows": [7, 6, 5], "gaps": [0, 0, 1, 1, 2] },
+    { "periods": [36, 28, 20], "windows": [5, 3, 2], "gaps": [4, 5, 6, 7] },
+    { "periods": [32, 24, 20], "windows": [4, 2, 1], "gaps": [5, 6, 7] }
+  ]
+}

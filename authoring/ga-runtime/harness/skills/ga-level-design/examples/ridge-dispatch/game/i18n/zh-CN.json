@@ -1,0 +1,7 @@
+{
+  "lookoutTitle": "瞭望台急送", "lookoutGoal": "沿山路把包裹送到瞭望台。",
+  "orchardTitle": "果园岔路", "orchardGoal": "从山脊小路拐进果园。",
+  "lastTitle": "最后一单", "lastGoal": "经过防火站，到果园送件。",
+  "trailhead": "登山口", "switchback": "回头弯", "lookout": "瞭望台", "orchard": "果园", "fire-post": "防火站",
+  "point": "点位 {n}", "location": "当前位置：{place}", "walk": "走向{place}", "arrived": "包裹已送达", "retry": "再走一次"
+}

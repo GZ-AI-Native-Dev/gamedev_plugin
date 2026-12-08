@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Market Row</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="market">
+    <canvas id="stage" data-ga-world></canvas>
+    <header id="clock"><h1 id="title"></h1><p id="day"></p></header>
+    <div id="fronts">
+      <div id="player-front" class="front"><strong id="player-sign"></strong><span id="player-tag"></span></div>
+      <div id="rival-front" class="front"><strong id="rival-sign"></strong><span id="rival-tag"></span></div>
+    </div>
+    <div id="actions"></div>
+    <div id="bubble" role="status" hidden></div>
+    <p id="error" role="alert" hidden></p>
+    <section id="ending" hidden>
+      <h2 id="result"></h2>
+      <div id="totals"></div>
+      <ol id="recap"></ol>
+      <button id="reopen" data-ga-restart></button>
+    </section>
+  </main>
+  <script src="ga-kernel.js"></script>
+  <script src="rules.js"></script>
+  <script type="module" src="main.mjs"></script>
+</body>
+</html>

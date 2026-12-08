@@ -1,0 +1,16 @@
+{
+  "jun": {
+    "expressions": ["grin", "sheepish"],
+    "voices": {
+      "en": { "language": "en-US", "name": "Samantha", "rate": 1.06, "pitch": 1.05 },
+      "zh-CN": { "language": "zh-CN", "name": "Tingting", "rate": 1.04, "pitch": 1.05 }
+    }
+  },
+  "mei": {
+    "expressions": ["watchful", "smile"],
+    "voices": {
+      "en": { "language": "en-GB", "name": "Daniel", "rate": 0.90, "pitch": 0.95 },
+      "zh-CN": { "language": "zh-CN", "name": "Shelley (中文（中国大陆）)", "rate": 0.93, "pitch": 0.95 }
+    }
+  }
+}

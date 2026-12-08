@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "sessionMinutes": 8,
+  "beats": [
+    {
+      "id": "blend",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "rules": [
+        "K4"
+      ],
+      "goal": "Pair opposite pure colours to get the middle colour.",
+      "newConcepts": [
+        "Pair opposite pure colours to get the middle colour."
+      ]
+    },
+    {
+      "id": "recessive",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "rules": [
+        "K1",
+        "K5"
+      ],
+      "goal": "Cross two carriers to bring out a recessive trait.",
+      "newConcepts": [
+        "Cross two carriers to bring out a recessive trait."
+      ]
+    },
+    {
+      "id": "linked",
+      "kind": "practise",
+      "intendedDifficulty": 3,
+      "rules": [
+        "K3"
+      ],
+      "goal": "Use the visible paired labels to find a parent that can pass both wanted markers together.",
+      "newConcepts": [
+        "Use the visible paired labels to find a parent that can pass both wanted markers together."
+      ]
+    },
+    {
+      "id": "line",
+      "kind": "practise",
+      "intendedDifficulty": 4,
+      "rules": [
+        "K2"
+      ],
+      "goal": "Use pedigree or a clean cross with a recessive tester to check a repeatable dominant trait.",
+      "newConcepts": [
+        "Use pedigree or a clean cross with a recessive tester to check a repeatable dominant trait."
+      ]
+    }
+  ]
+}

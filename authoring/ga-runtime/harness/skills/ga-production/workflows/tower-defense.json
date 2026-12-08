@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/defense.md": {
+      "Lane and placement": 18,
+      "Waves and telegraphs": 18,
+      "Counter matrix": 16,
+      "Economy and recovery": 16
+    }
+  },
+  "data": [
+    {
+      "path": "game/data/towers.json",
+      "minRows": 2,
+      "fields": {
+        "id": "id",
+        "cost": "positive",
+        "range": "positive",
+        "role": "text"
+      },
+      "uniqueBy": "id"
+    },
+    {
+      "path": "game/data/waves.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "beat": "id",
+        "lane": "id",
+        "units": "positiveInt",
+        "spacingMs": "positive",
+        "counter": "id"
+      },
+      "uniqueBy": "id",
+      "coverBeats": "beat",
+      "references": [
+        {
+          "field": "counter",
+          "path": "game/data/towers.json",
+          "target": "id"
+        }
+      ]
+    }
+  ],
+  "files": []
+}

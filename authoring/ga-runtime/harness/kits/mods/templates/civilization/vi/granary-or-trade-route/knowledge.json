@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "goal": "Before investing in a growing city, find whether housing or food is holding it back.",
+  "player": "Someone who has played a few Civilization games but builds by habit.",
+  "rules": [
+    {
+      "id": "K1",
+      "statement": "Growth is limited by the scarcer of two inputs: food surplus and room to live. Adding the one that is not scarce changes little.",
+      "kind": "skill",
+      "boundary": "fictionalised",
+      "boundaryNote": "Civilization VI models housing as a soft cap: growth slows as population nears housing and nearly stops beyond it.",
+      "misconception": "More food always means faster growth.",
+      "source": "Eliyahu M. Goldratt and Jeff Cox, The Goal (North River Press, 1984), Theory of Constraints; Civilization VI Civilopedia, Housing and Growth.",
+      "dependsOn": [],
+      "mechanic": "Every few turns the mod reads the capital's population, housing and food surplus and names the input that binds."
+    },
+    {
+      "id": "K2",
+      "statement": "As a city grows, the binding input changes, so the right investment changes with it.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "misconception": "The build that worked early keeps working.",
+      "source": "Eliyahu M. Goldratt and Jeff Cox, The Goal (North River Press, 1984); Theory of Constraints, focusing step 5.",
+      "dependsOn": ["K1"]
+    }
+  ]
+}

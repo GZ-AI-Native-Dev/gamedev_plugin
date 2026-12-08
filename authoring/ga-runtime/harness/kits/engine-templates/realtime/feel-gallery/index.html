@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title"></title>
+  <link rel="stylesheet" href="workshop.css">
+  <script defer src="../game/ga-kernel.js"></script>
+  <script defer src="../game/clock.js"></script>
+  <script defer src="../game/action-feel.js"></script>
+  <script defer src="../game/i18n.js" data-locale-dir="../feel-gallery/i18n/"></script>
+  <script defer src="rules.js"></script>
+  <script defer src="draw.js"></script>
+  <script defer src="workshop.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1 data-i18n="title"></h1>
+        <p id="prompt" data-i18n="prompt"></p>
+      </div>
+      <div class="round-controls">
+        <button id="play" type="button" data-ga-ui="restart" data-i18n="play"></button>
+        <button id="replay" type="button" data-i18n="replay"></button>
+      </div>
+    </header>
+    <div class="stages">
+      <section class="stage" id="enhanced" aria-labelledby="enhanced-title">
+        <h2 id="enhanced-title" data-i18n="enhanced"></h2>
+        <canvas data-ga-world data-ga-art-stage role="img" data-i18n-label="stage"></canvas>
+      </section>
+      <section class="stage" id="plain" aria-labelledby="plain-title">
+        <h2 id="plain-title" data-i18n="plain"></h2>
+        <canvas role="img" data-i18n-label="stage"></canvas>
+      </section>
+    </div>
+    <footer>
+      <div class="moves">
+        <button type="button" data-ga-action="strike" data-i18n="strike" aria-keyshortcuts="Space"></button>
+        <button type="button" data-ga-action="echo" data-i18n="echo" aria-keyshortcuts="E"></button>
+      </div>
+      <p id="round-status" role="status" aria-live="polite"></p>
+    </footer>
+  </main>
+</body>
+</html>

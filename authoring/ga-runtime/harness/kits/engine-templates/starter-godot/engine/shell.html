@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-ga-turn="turn" data-ga-turn-budget="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="title"></title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../engine.css">
+</head>
+<body>
+<main data-ga-world data-ga-art-stage>
+  <canvas id="canvas" aria-hidden="true"></canvas>
+  <button type="button" data-ga-action="left" data-ga-world-object hidden>
+    <span data-i18n="left"></span>
+    <span class="tally"><span data-ga-preview><span data-ga-delta="delivered" data-ga-value="0..1"
+      data-i18n="sortedPreview"></span></span> · <span data-ga-limit="1/1" data-i18n="dispatchLimit"></span></span>
+  </button>
+  <button type="button" data-ga-action="right" data-ga-world-object hidden>
+    <span data-i18n="right"></span>
+    <span class="tally"><span data-ga-preview><span data-ga-delta="delivered" data-ga-value="0..1"
+      data-i18n="sortedPreview"></span></span> · <span data-ga-limit="1/1" data-i18n="dispatchLimit"></span></span>
+  </button>
+  <button type="button" data-ga-action="wait" data-ga-world-object data-i18n="wait" hidden></button>
+  <div id="speech" hidden><canvas width="96" height="96" aria-hidden="true"></canvas><span data-ga-life-line></span></div>
+</main>
+<header id="hud" data-ga-hud hidden>
+  <span id="readings"></span>
+  <span id="manifest" data-ga-meter="delivered" data-ga-min="0" data-ga-max="24" data-ga-deadline="turn" data-ga-due="24">
+    <span data-ga-meter-label data-i18n="sorted"></span>
+    <span id="score"></span> · <span id="queue"></span>
+    <span data-ga-warning data-i18n="warning" hidden></span>
+  </span>
+</header>
+<p id="feedback" data-ga-feedback data-ga-hud data-ga-cause="delivered" aria-live="polite"></p>
+<button type="button" id="restart" data-ga-hud data-ga-ui="restart" data-i18n="restart" hidden></button>
+<p id="loading" data-i18n="loading" role="status"></p>
+<script src="../ga-kernel.js"></script>
+<script src="../rules.js"></script>
+<script src="../i18n.js"></script>
+<script src="../engine-bridge.js"></script>
+<script src="$GODOT_URL"></script>
+<script>
+  GAEngine.locale.then(() => new Engine($GODOT_CONFIG).startGame({
+    canvas: document.querySelector('#canvas')
+  })).catch(GAEngine.fail);
+</script>
+</body>
+</html>

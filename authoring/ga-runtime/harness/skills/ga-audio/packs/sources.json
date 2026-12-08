@@ -1,0 +1,266 @@
+{
+  "families": {
+    "casino-audio": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://kenney.nl/assets/casino-audio",
+      "licenseFile": {
+        "path": "assets/casino-audio/License.txt",
+        "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/casino-audio/License.txt",
+        "sha256": "418596902a86b3bedc8b36bc7c3fd125b2b5d5f53740e0f8185d53acedaf4c1c"
+      }
+    },
+    "digital-audio": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://kenney.nl/assets/digital-audio",
+      "licenseFile": {
+        "path": "assets/digital-audio/License.txt",
+        "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/digital-audio/License.txt",
+        "sha256": "48ac15b3c34deb0a7cddc80a43302654dc9e4cb23dad38fc620a6f70be2d55cd"
+      }
+    },
+    "impact-sounds": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds",
+      "licenseFile": {
+        "path": "assets/impact-sounds/License.txt",
+        "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/License.txt",
+        "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db"
+      }
+    },
+    "interface-sounds": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://kenney.nl/assets/interface-sounds",
+      "licenseFile": {
+        "path": "assets/interface-sounds/License.txt",
+        "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/interface-sounds/License.txt",
+        "sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9"
+      }
+    },
+    "rpg-audio": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://kenney.nl/assets/rpg-audio",
+      "licenseFile": {
+        "path": "assets/rpg-audio/License.txt",
+        "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/rpg-audio/License.txt",
+        "sha256": "842c42cc1942963f6fcdc18fe57e9e0631e8a4936f9803688e8152e830088eb9"
+      }
+    },
+    "sci-fi-sounds": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://kenney.nl/assets/sci-fi-sounds",
+      "licenseFile": {
+        "path": "assets/sci-fi-sounds/License.txt",
+        "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/sci-fi-sounds/License.txt",
+        "sha256": "a9767b25c3533f69d03af136480efad08efba19a9f0d89616992b34c79fd6186"
+      }
+    }
+  },
+  "moods": {
+    "cozy": {
+      "family": "rpg-audio",
+      "effects": {
+        "select": {
+          "path": "assets/rpg-audio/Audio/cloth1.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/rpg-audio/Audio/cloth1.ogg",
+          "sha256": "ddb93a3671233f95da0e0b10367f082f7eb42fa6caaddcf776410aa8833c747d"
+        },
+        "confirm": {
+          "path": "assets/rpg-audio/Audio/bookClose.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/rpg-audio/Audio/bookClose.ogg",
+          "sha256": "81e976532565f4372abd14e83d2684195fa548d0a28d345de221e56052454f32"
+        },
+        "blocked": {
+          "path": "assets/rpg-audio/Audio/beltHandle2.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/rpg-audio/Audio/beltHandle2.ogg",
+          "sha256": "f3b692d5c83263c25bce779805b212dbab515d18a603c695fc6a1e8650cf5366"
+        },
+        "contact": {
+          "path": "assets/rpg-audio/Audio/bookPlace1.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/rpg-audio/Audio/bookPlace1.ogg",
+          "sha256": "26f3ce60fbde85b678b0ad7f6624d80535fe540d88232ad1e38e47a96662d977"
+        }
+      }
+    },
+    "tense": {
+      "family": "sci-fi-sounds",
+      "effects": {
+        "select": {
+          "path": "assets/sci-fi-sounds/Audio/impactMetal_001.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/sci-fi-sounds/Audio/impactMetal_001.ogg",
+          "sha256": "4a2b76f20052819c6ace57cc5ba55ec58deffcf74e3ed30694d619c582cc8e8e"
+        },
+        "confirm": {
+          "path": "assets/sci-fi-sounds/Audio/doorOpen_002.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/sci-fi-sounds/Audio/doorOpen_002.ogg",
+          "sha256": "84473b70b0b2f69bd325fffee5790f030ff6597d178efddc7e4c201933a6c6c1"
+        },
+        "blocked": {
+          "path": "assets/sci-fi-sounds/Audio/laserRetro_002.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/sci-fi-sounds/Audio/laserRetro_002.ogg",
+          "sha256": "df6112dc4eba5444bc28a1c8b80f6ce942bb2696beb466ac8e736b2ebf3e15b9"
+        },
+        "contact": {
+          "path": "assets/sci-fi-sounds/Audio/doorClose_001.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/sci-fi-sounds/Audio/doorClose_001.ogg",
+          "sha256": "2153e83ff9880c78f9539aa5dcce80fc9e3b39c6fa0f8dec9325ec6d7ea2c9d5"
+        }
+      }
+    },
+    "playful": {
+      "family": "interface-sounds",
+      "effects": {
+        "select": {
+          "path": "assets/interface-sounds/Audio/click_001.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/interface-sounds/Audio/click_001.ogg",
+          "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9"
+        },
+        "confirm": {
+          "path": "assets/interface-sounds/Audio/confirmation_002.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/interface-sounds/Audio/confirmation_002.ogg",
+          "sha256": "33b17a9a9a2397c62b285c52c33a907fdffb476909c99e42dde603f6a7a8b12c"
+        },
+        "blocked": {
+          "path": "assets/interface-sounds/Audio/error_003.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/interface-sounds/Audio/error_003.ogg",
+          "sha256": "885b28175c7b511118bcffab95675b48bbac9005cf6514656ebdad979276b3ab"
+        },
+        "contact": {
+          "path": "assets/interface-sounds/Audio/drop_002.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/interface-sounds/Audio/drop_002.ogg",
+          "sha256": "4ac4d1cef7e936965cbf795852ca2020300b9e2ba7daa59f2bf4f1f7bf416218"
+        }
+      }
+    },
+    "eerie": {
+      "family": "rpg-audio",
+      "effects": {
+        "select": {
+          "path": "assets/rpg-audio/Audio/cloth4.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/rpg-audio/Audio/cloth4.ogg",
+          "sha256": "e7ab9a6c4466dea874196c61f59bf1da05cfe58748f42fadd695d441a154a99b"
+        },
+        "confirm": {
+          "path": "assets/rpg-audio/Audio/drawKnife2.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/rpg-audio/Audio/drawKnife2.ogg",
+          "sha256": "d5df6a4130cbb016f97b4883769a418917b9629cb4c21717030b186e0c73281a"
+        },
+        "blocked": {
+          "path": "assets/rpg-audio/Audio/creak2.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/rpg-audio/Audio/creak2.ogg",
+          "sha256": "8a990afdc03aebb91d528f5385e2f95582dbfa8e2c12c71098ab01be9142294a"
+        },
+        "contact": {
+          "path": "assets/rpg-audio/Audio/doorClose_3.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/rpg-audio/Audio/doorClose_3.ogg",
+          "sha256": "d0a2540e5e1639bc2fbeef34e76f28e9f9cb8a151736a0ac4c13859994328d0e"
+        }
+      }
+    },
+    "heroic": {
+      "family": "impact-sounds",
+      "effects": {
+        "select": {
+          "path": "assets/impact-sounds/Audio/impactWood_light_001.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactWood_light_001.ogg",
+          "sha256": "4b76bf3ccc8e60d19188f3165b778a7817786faa6887c55d9049bcbeef3b425f"
+        },
+        "confirm": {
+          "path": "assets/impact-sounds/Audio/impactBell_heavy_004.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactBell_heavy_004.ogg",
+          "sha256": "49fe4fafa2001bd0d312976796824571ca8429851f285997e1327d17bb34fd00"
+        },
+        "blocked": {
+          "path": "assets/impact-sounds/Audio/impactMetal_light_001.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactMetal_light_001.ogg",
+          "sha256": "fba69c467ddd85da7b1d82e259f936b876d9ba6a3d6f1b24bdd10468e46bfe08"
+        },
+        "contact": {
+          "path": "assets/impact-sounds/Audio/impactWood_heavy_000.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactWood_heavy_000.ogg",
+          "sha256": "15ff82332f342c30e469215539e1cc57e11b221aa2cf7e11e811d313a9927f3d"
+        }
+      }
+    },
+    "calm-focus": {
+      "family": "impact-sounds",
+      "effects": {
+        "select": {
+          "path": "assets/impact-sounds/Audio/footstep_wood_001.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/footstep_wood_001.ogg",
+          "sha256": "e4f68e1c9fd55b4dc8ca89ed2bbab6f200171bc54bdc18aa96b80d8e7336f462"
+        },
+        "confirm": {
+          "path": "assets/impact-sounds/Audio/impactGlass_light_002.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactGlass_light_002.ogg",
+          "sha256": "710db7451bb7857b9140dfe6afe4621ea2188ad65eda3919c569d1bb285b933d"
+        },
+        "blocked": {
+          "path": "assets/impact-sounds/Audio/impactGeneric_light_001.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactGeneric_light_001.ogg",
+          "sha256": "c3cd1c073d186ae8fa35788ba94de581f1826e7427a7bb26490b2695fac18efa"
+        },
+        "contact": {
+          "path": "assets/impact-sounds/Audio/impactWood_light_003.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactWood_light_003.ogg",
+          "sha256": "cdfbe8af2fe7ff9ee28f337a0a989deee0f327620da456c8413644880e9d0004"
+        }
+      }
+    },
+    "retro-arcade": {
+      "family": "digital-audio",
+      "effects": {
+        "select": {
+          "path": "assets/digital-audio/Audio/twoTone1.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/digital-audio/Audio/twoTone1.ogg",
+          "sha256": "8732f14d6398407a8f1df77b986c2099cfd88f6583e1272cb60497cb2fe8da1d"
+        },
+        "confirm": {
+          "path": "assets/digital-audio/Audio/highUp.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/digital-audio/Audio/highUp.ogg",
+          "sha256": "cbc1c3c7ccf5d7903818144a4c3f5b2ed2385095792f29d8d7c76360ba4fa559"
+        },
+        "blocked": {
+          "path": "assets/digital-audio/Audio/lowDown.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/digital-audio/Audio/lowDown.ogg",
+          "sha256": "e0215fcfd8b9d7877f74d5c46b239a13d7db0d25998da97b80404931ef9eef5d"
+        },
+        "contact": {
+          "path": "assets/digital-audio/Audio/phaseJump2.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/digital-audio/Audio/phaseJump2.ogg",
+          "sha256": "5d85717cfca231f7da7887cef5f44b2131bbe3308eb0c1fee0b4f9e61d59b571"
+        }
+      }
+    },
+    "noir": {
+      "family": "casino-audio",
+      "effects": {
+        "select": {
+          "path": "assets/casino-audio/Audio/chip-lay-1.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/casino-audio/Audio/chip-lay-1.ogg",
+          "sha256": "4b2111252ccb64eed67f171e061053849cfbb29873536c03948646f244a3905c"
+        },
+        "confirm": {
+          "path": "assets/casino-audio/Audio/card-fan-1.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/casino-audio/Audio/card-fan-1.ogg",
+          "sha256": "7a9758ccad8899baef1b9f60b4064e4baa724a548293832fdaea07e6e07e638d"
+        },
+        "blocked": {
+          "path": "assets/casino-audio/Audio/card-shove-2.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/casino-audio/Audio/card-shove-2.ogg",
+          "sha256": "8e95c1d3ae94b5b91bc663432ad7c3bf4e03a541c22ec10fa51c65fe0e29054b"
+        },
+        "contact": {
+          "path": "assets/casino-audio/Audio/dice-throw-2.ogg",
+          "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/casino-audio/Audio/dice-throw-2.ogg",
+          "sha256": "e0b8c370503b2c5c2a72d311cccae30fe63a6afd48f2be32e771fcf1a98585d6"
+        }
+      }
+    }
+  }
+}

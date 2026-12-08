@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "sourceId": "parliamentary-defaults",
+      "section": "FAQ 3 / RONR 40:12",
+      "boundary": "simplified",
+      "boundaryNote": "The chair knows the live headcount. Each charter fixes its own quorum; only substantive votes appear here.",
+      "statement": "Restore quorum before attempting the final vote.",
+      "misconception": "Call a substantive vote while too few members are present.",
+      "verification": "rules.test.mjs: enough votes cannot override quorum; compare vote and recall from the same saved scene.",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "kind": "fact",
+      "sourceId": "parliamentary-defaults",
+      "section": "FAQs 4, 6 / RONR 44:1",
+      "boundary": "simplified",
+      "boundaryNote": "Simple counted yes and no votes; no ballot challenges, proxy votes or override clauses.",
+      "statement": "An ordinary majority requires more than half of votes cast.",
+      "misconception": "Every present member always belongs in the denominator.",
+      "verification": "rules.test.mjs: ties, exact fractions and attendance denominators.",
+      "dependsOn": [
+        "K1"
+      ]
+    },
+    {
+      "id": "K3",
+      "kind": "fact",
+      "sourceId": "scenario-charters",
+      "section": "Common scenario attendance",
+      "boundary": "fictionalised",
+      "boundaryNote": "Scripted favors and concerns are the scenario model.",
+      "statement": "Only a kept witness commitment carries its endorsement into the final sitting.",
+      "misconception": "Both favors leave the same slate of supporters and delegates.",
+      "verification": "rules.test.mjs: same-seed witness and escort branches.",
+      "dependsOn": []
+    },
+    {
+      "id": "K4",
+      "kind": "skill",
+      "sourceId": "scenario-charters",
+      "section": "Common scenario attendance",
+      "boundary": "fictionalised",
+      "boundaryNote": "Concerns and responses follow the authored scene, with no general claim about persuasion.",
+      "statement": "Have the party member with the relevant specialty answer the concern on the floor.",
+      "misconception": "A good answer to a different objection will win the current delegate’s support.",
+      "verification": "rules.test.mjs: match the objection to earn a yes; compare a mismatched reply on the same state.",
+      "dependsOn": []
+    }
+  ]
+}

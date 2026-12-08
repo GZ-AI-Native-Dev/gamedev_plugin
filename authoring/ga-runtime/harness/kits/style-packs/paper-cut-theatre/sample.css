@@ -1,0 +1,96 @@
+#room { background: var(--ga-night); }
+
+#identity {
+  color: var(--ga-surface);
+  justify-content: center;
+  top: max(env(safe-area-inset-top), calc((100dvh - var(--stage-h)) / 2 + var(--stage-h) * .035));
+}
+
+#identity h1 {
+  margin: 0;
+  color: var(--ga-surface);
+  font-size: var(--ga-type-fluid-title);
+  font-weight: var(--ga-weight);
+  line-height: 1;
+  text-align: center;
+}
+
+#score { display: none; }
+
+#tools { inset: auto 5% max(env(safe-area-inset-bottom), var(--ga-space-sm)); }
+
+#tools #hint {
+  max-width: 100%;
+  font-size: var(--ga-type-body);
+  line-height: 1.2;
+}
+
+#tools #hint:empty { display: none; }
+
+#sound, #restart {
+  flex: none;
+  font-size: var(--ga-type-small);
+}
+
+#result {
+  inset: auto auto calc((100dvh - var(--stage-h)) / 2 + var(--stage-h) * .045) 50%;
+  width: max-content;
+  max-width: calc(100% - 2 * var(--ga-space-md));
+  font-size: var(--ga-type-label);
+  padding: var(--ga-space-xs) var(--ga-space-md);
+  color: var(--ga-surface);
+  background: var(--ga-ink);
+}
+
+#result:not([hidden]) { animation-duration: var(--ga-fast); }
+
+.target:focus-visible {
+  outline: 3px solid var(--ga-on-accent);
+  box-shadow: 0 0 0 5px var(--ga-ink);
+}
+
+@media (aspect-ratio > 6/7) and (max-height: 460px) {
+  #room {
+    --tool-band: 54px;
+    --stage-w: min(100vw, calc((100dvh - var(--tool-band)) * 1.714286));
+    --stage-top: calc((100dvh - var(--tool-band) - var(--stage-h)) / 2);
+  }
+
+  #stage, #field { top: calc(var(--stage-top) + var(--stage-h) / 2); }
+  #identity { top: calc(var(--stage-top) + var(--stage-h) * .015); }
+  #identity h1 {
+    font-size: clamp(var(--ga-type-small), calc(var(--stage-h) * .081), var(--ga-type-label));
+  }
+  #tools { bottom: var(--ga-space-xs); }
+  #tools #hint { font-size: var(--ga-type-small); }
+
+  #result {
+    inset: auto auto var(--ga-space-xs) 5%;
+    max-width: 42%;
+    translate: none;
+    text-align: start;
+    font-size: var(--ga-type-small);
+  }
+}
+
+@media (max-aspect-ratio: 6/7) {
+  #room {
+    --stage-w: min(170vw, 104dvh);
+    --stage-h: calc(var(--stage-w) * .58333333);
+  }
+
+  #identity { top: max(env(safe-area-inset-top), calc(var(--stage-margin) * .54)); }
+  #identity h1 { font-size: var(--ga-type-title); }
+
+  #tools {
+    inset: auto var(--ga-space-md) max(env(safe-area-inset-bottom), var(--ga-space-md));
+    flex-wrap: wrap;
+  }
+
+  #tools #hint {
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  #result { bottom: max(72px, calc(var(--stage-margin) * .48)); }
+}

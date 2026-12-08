@@ -1,0 +1,44 @@
+{
+  "name": "@local/bubble-arena",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "dsh": "0.2.2-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "neon-runner",
+    "city-runner",
+    "THIRD-PARTY.md",
+    "authoring"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "dependencies": {
+    "@apireno/domshell": "2.0.12",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "playwright-core": "1.65.2"
+  }
+}

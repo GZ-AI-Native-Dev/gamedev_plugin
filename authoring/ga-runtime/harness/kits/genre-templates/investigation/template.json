@@ -1,0 +1,67 @@
+{
+  "id": "investigation",
+  "family": {
+    "en": "Investigation / deduction",
+    "zh-CN": "调查推理"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Last Bell at Alder",
+        "zh-CN": "奥尔德的末班钟"
+      },
+      "stylePack": "monochrome-dither"
+    },
+    {
+      "id": "cold-shelf",
+      "title": {
+        "en": "Cold Shelf Inquiry",
+        "zh-CN": "冷库警报"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "glasshouse",
+      "title": {
+        "en": "Glasshouse Watch",
+        "zh-CN": "温室守夜"
+      },
+      "stylePack": "textured-wash"
+    }
+  ],
+  "readme": [
+    "Investigation / deduction (`investigation`)",
+    "**Last Bell at Alder**, Monochrome Dither. Reconcile the clocks, thread the evidence and file a cause.",
+    "**Glasshouse Watch**, Textured Wash. **Cold Shelf Inquiry**, Flat Vector."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      2500,
+      2400,
+      750,
+      3000
+    ],
+    "phone": [
+      2400,
+      1750,
+      1650,
+      600,
+      2200
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "investigationFiles",
+    "args": [
+      "root",
+      "config",
+      "theme",
+      "options",
+      "styleFiles",
+      "dependencies"
+    ]
+  }
+}

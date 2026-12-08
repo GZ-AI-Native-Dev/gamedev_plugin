@@ -1,0 +1,29 @@
+[
+  {
+    "id": "dock",
+    "trigger": "Berth placement commits",
+    "bus": "world",
+    "source": "Synthesised plank click",
+    "priority": 1,
+    "lengthMs": 95,
+    "visualEquivalent": "Mooring rope tightens"
+  },
+  {
+    "id": "surge",
+    "trigger": "Flood reaches the outer bank",
+    "bus": "ambience",
+    "source": "Layered low noise",
+    "priority": 2,
+    "lengthMs": 300,
+    "visualEquivalent": "Foam traces bank edge"
+  },
+  {
+    "id": "council",
+    "trigger": "Council accepts the grain delivery",
+    "bus": "world",
+    "source": "Synthesised struck bell",
+    "priority": 3,
+    "lengthMs": 450,
+    "visualEquivalent": "A patterned banner rises"
+  }
+]

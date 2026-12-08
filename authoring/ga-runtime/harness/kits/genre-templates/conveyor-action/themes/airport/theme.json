@@ -1,0 +1,193 @@
+{
+  "id": "bag-drop-rush",
+  "domain": "checked baggage weight bands",
+  "pack": "bold-comic",
+  "art": {
+    "shape": "round",
+    "render": "comic",
+    "item": "bag",
+    "bin": "cart",
+    "fruit": "#a7353a",
+    "highlight": "#ffe174",
+    "belt": "#553061",
+    "metal": "#241f3a",
+    "chute": "#c7709f",
+    "active": "#20584d",
+    "binBody": "#8a8fa3",
+    "binBack": "#241f3a",
+    "tags": [
+      "#20584d",
+      "#ffe174",
+      "#a7353a"
+    ],
+    "stripe": "#ffe174",
+    "glow": "#ffe174",
+    "leaf": "#20584d",
+    "bags": [
+      "#a7353a",
+      "#20584d",
+      "#842950",
+      "#e3a94b",
+      "#553061",
+      "#c7709f"
+    ]
+  },
+  "knowledge": {
+    "goal": "Sort checked bags by weight band and give the diverter time to settle before each bag arrives.",
+    "misconception": "Judge a bag by its size instead of its weight, or leave the gate on the previous band as the next bag crosses.",
+    "source": "https://www.lufthansa.com/at/en/uebergepaeck",
+    "verification": "Under the cited economy baggage policy, a bag over 23 kg and up to 32 kg is excess baggage and bags over 32 kg are ineligible as travel baggage. On seed 1 the 18 kg opening bag needs Cart 1 and the 27 kg bag needs Cart 2; 23 kg stays standard, 24 kg is heavy and 33 kg goes to cargo.",
+    "boundary": "Weight only, in whole kilograms read off the belt scale, under the cited economy baggage policy. Size limits, fare allowances and other carriers' rules are outside the model.",
+    "camera": "Front view of an airport baggage hall with a moving belt, a weighing dial, a mechanical gate and three baggage carts."
+  },
+  "locales": {
+    "en": {
+      "switchLanguage": "Chinese",
+      "pause": "Pause",
+      "resume": "Resume",
+      "restart": "Play again",
+      "sound": "Sound",
+      "mute": "Mute",
+      "gateLocked": "Gate locked",
+      "gateMoving": "Gate moving",
+      "lateSwitch": "Too late. The gate stayed in place.",
+      "missed": "The gate stayed shut.",
+      "title": "Bag Drop Rush",
+      "subtitle": "Pick a cart before the bag crosses the stripe.",
+      "goal": "Load {target} bags onto the right carts.",
+      "score": "{good}/{target} loaded · Bag {shown}/{total}",
+      "size": "{size} kg",
+      "cutLow": "≤ {top} kg",
+      "cutMid": "{low}–{last} kg",
+      "cutHigh": "≥ {high} kg",
+      "firstSorted": "The light bag rode onto Cart 1.",
+      "sorted": "Bag loaded.",
+      "wrongBin": "Wrong weight for that cart.",
+      "won": "Flight loaded",
+      "lost": "Bags left behind",
+      "wonReason": "Every cart holds enough bags in the right weight band.",
+      "lostReason": "Too few bags reached the right carts.",
+      "finalScore": "{good}/{target} bags loaded",
+      "prompts": [
+        "Tap Cart 1.",
+        "Tap Cart 2."
+      ],
+      "gateReady": "Pick a cart · Belt starts in {seconds}s",
+      "controls": {
+        "bin-1": "Cart 1",
+        "bin-2": "Cart 2",
+        "bin-3": "Cart 3",
+        "wait": "Let roll"
+      }
+    },
+    "zh-CN": {
+      "switchLanguage": "英语",
+      "pause": "暂停",
+      "resume": "继续",
+      "restart": "再玩一次",
+      "sound": "声音",
+      "mute": "静音",
+      "gateLocked": "闸门已锁定",
+      "gateMoving": "正在切换闸门",
+      "lateSwitch": "拨晚了，闸门没换。",
+      "missed": "闸门没打开。",
+      "title": "行李分拣站",
+      "subtitle": "行李滚过横线前，选好拖车。",
+      "goal": "把 {target} 件行李装上正确的拖车。",
+      "score": "已装 {good}/{target} · 第 {shown}/{total} 件",
+      "size": "{size} 千克",
+      "cutLow": "≤ {top} 千克",
+      "cutMid": "{low}–{last} 千克",
+      "cutHigh": "≥ {high} 千克",
+      "firstSorted": "轻行李上了 1 号拖车。",
+      "sorted": "行李装好了。",
+      "wrongBin": "这辆拖车的重量段不对。",
+      "won": "航班装好了",
+      "lost": "行李落下了",
+      "wonReason": "各拖车都装上了足量的合重量段行李。",
+      "lostReason": "上对拖车的行李太少。",
+      "finalScore": "装对了 {good}/{target} 件行李",
+      "prompts": [
+        "点 1 号拖车。",
+        "点 2 号拖车。"
+      ],
+      "gateReady": "先选拖车 · 传送带 {seconds} 秒后启动",
+      "controls": {
+        "bin-1": "1 号拖车",
+        "bin-2": "2 号拖车",
+        "bin-3": "3 号拖车",
+        "wait": "继续走"
+      }
+    }
+  },
+  "firstlook": {
+    "en": {
+      "about": [
+        "Bag Drop Rush",
+        "Baggage sorting",
+        "Sorting luggage",
+        "Sorting bags by weight",
+        "Sorting airport baggage",
+        "Sorting checked bags by weight",
+        "Loading luggage carts"
+      ],
+      "goal": [
+        "Load {target} bags onto the right carts.",
+        "Load {target} bags",
+        "Sort {target} bags by weight",
+        "Load bags onto the right carts",
+        "Get {target} bags onto the right carts",
+        "Load {target} bags onto the right carts before they cross the stripe"
+      ],
+      "firstAction": [
+        "Cart 1",
+        "highlighted Cart 1",
+        "the Cart 1 button"
+      ],
+      "nextAction": [
+        "Cart 2",
+        "highlighted Cart 2",
+        "the Cart 2 button"
+      ],
+      "confirmed": [
+        "The light bag rode onto Cart 1.",
+        "The light bag went onto Cart 1",
+        "The bag rode onto Cart 1",
+        "The first bag went onto Cart 1",
+        "The bag was loaded onto Cart 1"
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        "行李分拣站",
+        "行李分拣",
+        "分拣行李",
+        "按重量分拣行李",
+        "机场行李分拣",
+        "装行李拖车"
+      ],
+      "goal": [
+        "把 {target} 件行李装上正确的拖车。",
+        "装 {target} 件行李",
+        "按重量分拣 {target} 件行李",
+        "把行李装上正确的拖车",
+        "正确装好 {target} 件行李"
+      ],
+      "firstAction": [
+        "1 号拖车",
+        "高亮的 1 号拖车"
+      ],
+      "nextAction": [
+        "2 号拖车",
+        "高亮的 2 号拖车"
+      ],
+      "confirmed": [
+        "轻行李上了 1 号拖车。",
+        "轻行李上了 1 号拖车",
+        "行李上了 1 号拖车",
+        "第一件行李上了 1 号拖车",
+        "行李被装上 1 号拖车"
+      ]
+    }
+  }
+}

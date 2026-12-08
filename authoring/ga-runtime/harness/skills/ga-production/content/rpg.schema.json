@@ -1,0 +1,330 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Role-playing game content pack",
+  "description": "Place and quest progression, NPCs, dialogue branches and items.",
+  "type": "object",
+  "required": [
+    "version",
+    "genre",
+    "startRegions",
+    "startingItems",
+    "regions",
+    "quests",
+    "npcs",
+    "dialogue",
+    "items"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "genre": {
+      "const": "rpg"
+    },
+    "seed": {
+      "$ref": "common.schema.json#/$defs/seed"
+    },
+    "startRegions": {
+      "$ref": "common.schema.json#/$defs/nonemptyIds"
+    },
+    "startingItems": {
+      "$ref": "common.schema.json#/$defs/ids"
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/region"
+      },
+      "minItems": 1
+    },
+    "quests": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/quest"
+      },
+      "minItems": 1
+    },
+    "npcs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/npc"
+      },
+      "minItems": 1
+    },
+    "dialogue": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/dialogue"
+      },
+      "minItems": 1
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "region": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "exits",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "exits": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/exit"
+          }
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "exit": {
+      "type": "object",
+      "required": [
+        "to",
+        "requiresQuests",
+        "requiresItems"
+      ],
+      "properties": {
+        "to": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "requiresQuests": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "requiresItems": {
+          "$ref": "common.schema.json#/$defs/ids"
+        }
+      },
+      "additionalProperties": false
+    },
+    "quest": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "npc",
+        "completionDialogue",
+        "requires",
+        "requiresItems",
+        "rewardItems",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "npc": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "completionDialogue": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "requires": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "requiresItems": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "rewardItems": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "npc": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "region",
+        "dialogue",
+        "stock",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "region": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "dialogue": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "stock": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "dialogue": {
+      "type": "object",
+      "required": [
+        "id",
+        "npc",
+        "textKey",
+        "choices",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "npc": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "textKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "choices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/choice"
+          }
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "choice": {
+      "type": "object",
+      "required": [
+        "id",
+        "textKey",
+        "to"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "textKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "to": {
+          "$ref": "common.schema.json#/$defs/nullableId"
+        },
+        "check": {
+          "$ref": "#/$defs/languageCheck"
+        }
+      },
+      "additionalProperties": false
+    },
+    "languageCheck": {
+      "type": "object",
+      "required": [
+        "skill",
+        "difficulty",
+        "onFail",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "skill": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "difficulty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "onFail": {
+          "$ref": "common.schema.json#/$defs/nullableId"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "item": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "role",
+        "effect",
+        "purchaseCost",
+        "power",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "role": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "effect": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "purchaseCost": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "power": {
+          "$ref": "common.schema.json#/$defs/positive"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

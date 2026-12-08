@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN" data-pack="flat-vector" data-facade="lane">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="graybox.css" data-ga-graybox>
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="tutorial.css">
+  <link rel="stylesheet" href="scene.css">
+</head>
+<body>
+  <main data-ga-world data-ga-art-stage id="stage">
+    <canvas id="bench" aria-hidden="true"></canvas>
+    <canvas id="signals" aria-hidden="true"></canvas>
+    <header id="mast">
+      <div id="settings" data-ga-hud>
+        <button type="button" class="ga-button setting" data-ga-locale-switch id="locale"></button>
+        <button type="button" class="ga-button setting" id="sound"></button>
+        <button type="button" class="ga-button setting" id="pause"></button>
+      </div>
+      <p class="subtitle" data-ga-copy="subtitle"></p>
+      <h1 data-ga-copy="title"></h1>
+      <p class="goal" data-ga-goal></p>
+    </header>
+    <div id="stats" data-ga-hud="critical"></div>
+    <div id="objects"></div>
+    <div id="workbar">
+      <div id="operation"></div>
+      <button type="button" class="ga-button" id="hint" aria-controls="hint-note" aria-expanded="false"></button>
+    </div>
+    <p id="news" data-ga-feedback aria-live="polite" hidden></p>
+    <p id="hint-note" class="ga-toast" role="status" hidden></p>
+    <p id="board-description" hidden></p>
+    <section id="end" class="ga-menu" hidden>
+      <h2></h2>
+      <p data-ga-cause></p>
+      <div id="tally"></div>
+      <div class="result-buttons">
+        <button type="button" class="ga-button" data-primary data-ga-ui="restart" id="restart"></button>
+        <button type="button" class="ga-button" id="new-layout"></button>
+      </div>
+    </section>
+    <section id="menu" class="ga-menu" role="dialog" aria-modal="true" aria-labelledby="pause-title" hidden>
+      <h2 id="pause-title"></h2>
+      <button type="button" class="ga-button" id="resume"></button>
+      <button type="button" class="ga-button" id="reset"></button>
+    </section>
+  </main>
+  <script src="ga-kernel.js"></script>
+  <script src="rules.js"></script>
+  <script type="module" src="shell.js"></script>
+</body>
+</html>

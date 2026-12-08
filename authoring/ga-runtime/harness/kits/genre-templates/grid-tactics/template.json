@@ -1,0 +1,59 @@
+{
+  "id": "grid-tactics",
+  "family": {
+    "en": "Turn-based grid tactics",
+    "zh-CN": "回合制网格战术"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Quarry Sightlines",
+        "zh-CN": "采石场视线"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "glasshouse",
+      "title": {
+        "en": "Glasshouse Fix",
+        "zh-CN": "温室双测"
+      },
+      "stylePack": "cozy-pixel"
+    },
+    {
+      "id": "night-archive",
+      "title": {
+        "en": "Archive After Dark",
+        "zh-CN": "深夜档案室"
+      },
+      "stylePack": "monochrome-dither"
+    }
+  ],
+  "readme": [
+    "Turn-based grid tactics (`grid-tactics`)",
+    "**Quarry Sightlines**, Flat Vector. Position two survey rovers around terrain and a moving screen before taking a fix.",
+    "**Glasshouse Fix**, Cozy Pixel. **Archive After Dark**, Monochrome Dither."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      512,
+      480,
+      256,
+      512
+    ],
+    "phone": [
+      2400,
+      512,
+      480,
+      256,
+      512
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "gridTacticsFiles"
+  }
+}

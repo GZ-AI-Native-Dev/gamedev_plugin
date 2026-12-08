@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Enter a flat corner at a speed that fits the road grip and the radius of your line. Brake before the apex or take a wider arc.",
+      "misconception": "Assume the shorter inside line is always quicker, and carry more speed than the tires can support through the corner.",
+      "sourceId": "flat-cornering",
+      "section": "6.3 Centripetal Force, Example 6.4",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "At the apex the available grip is mu g and lateral demand is v squared divided by radius. Line geometry and grip are authored. Braking is applied before the corner. The game omits combined tire forces, load transfer and continuous slip and uses an authored recovery cost.",
+      "verification": "Same seed and first sector. Brake inside passes the grip check. Drive inside exceeds it and adds recovery time. At a suitable speed, the wide line holds while the inside line skids.",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "kind": "fact",
+      "statement": "Electric traction motors can recover energy during braking. A clean brake from sufficient speed adds a charge to this kart's boost reserve.",
+      "sourceId": "electric-regeneration",
+      "section": "Key Components of an All-Electric Car, Electric traction motor",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "The three-cell reserve, single-cell boost and minimum regenerative deceleration are fictional arcade specifications. They are not an efficiency or range estimate.",
+      "verification": "A clean early brake makes boost legal. Boost spends one charge. A slide or an already full reserve cannot generate a charge.",
+      "dependsOn": [],
+      "misconception": "Braking always discards all of the kart’s kinetic energy."
+    },
+    {
+      "id": "K3",
+      "kind": "fact",
+      "statement": "A valid race crosses both laps' gates in order. The official result is the sum of sector times and recovery penalties.",
+      "sourceId": "trial-regulations",
+      "section": "Timing and finish",
+      "accuracy": "exact",
+      "boundary": "exact",
+      "verification": "The verifier rejects an early finish. On the last gate it compares the final recorded time against the posted target, including any slide penalty.",
+      "dependsOn": [
+        "K1",
+        "K2"
+      ],
+      "misconception": "A fast final split can replace a missed gate."
+    }
+  ],
+  "goal": "Set entry speed to road grip and turn radius, then use recovered energy on straights.",
+  "player": "A new or returning arcade racer who has used brake and throttle controls."
+}

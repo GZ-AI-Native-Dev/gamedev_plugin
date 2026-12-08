@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "depot-dispatch",
+  "gameId": "gta-v",
+  "edition": "fivem",
+  "stage": "candidate",
+  "objectiveTags": { "en": ["dispatch", "bottleneck", "queue", "little's law"], "zh-CN": ["调度", "瓶颈", "排队", "利特尔法则"] },
+  "aliases": { "en": ["logistics", "supply chain", "fleet", "delivery", "operations"], "zh-CN": ["物流", "供应链", "车队", "配送", "运营"] },
+  "actions": { "en": ["drive deliveries and choose between more drivers and more loading bays"], "zh-CN": ["开车送货，在加司机和加装货位之间做选择"] },
+  "card": {
+    "en": { "title": "Depot Dispatch", "objective": "Use the wait log to decide between more drivers and more loading bays.",
+      "role": "Driver and dispatcher at a Los Santos depot (host installs; 1-8 players)",
+      "firstAction": "Join the server, drive to the depot marker and press E to load your first order.",
+      "success": "Orders per shift rise after one change, and the long wait in the log gets shorter.",
+      "replay": "The next shift moves the drop-offs farther or changes loading time, so the limit moves.",
+      "feedback": "Your wait at the bay, drive time per order, and the shift report", "minutes": 25 },
+    "zh-CN": { "title": "配送站调度", "objective": "看等待记录，决定加司机还是加装货位。",
+      "role": "洛圣都配送站的司机兼调度（房主安装；1-8 人）",
+      "firstAction": "加入服务器，开到配送站的标记处，按 E 装第一单。",
+      "success": "改一处之后每班单量上升，记录里最长的那段等待缩短。",
+      "replay": "下一班送货点变远或装货变慢，限制会移到别处。",
+      "feedback": "你在装货位前等了多久、每单开了多久，以及每班报告", "minutes": 25 }
+  },
+  "parameters": {
+    "rounds": {
+      "type": "array", "minItems": 1, "maxItems": 4,
+      "items": {
+        "drivers": { "type": "integer", "min": 1, "max": 8 },
+        "bays": { "type": "integer", "min": 1, "max": 4 },
+        "loadSeconds": { "type": "integer", "min": 10, "max": 90 },
+        "driveSeconds": { "type": "integer", "min": 30, "max": 240 },
+        "budget": { "type": "integer", "min": 1, "max": 3 }
+      }
+    },
+    "shiftMinutes": { "type": "integer", "min": 5, "max": 20 }
+  },
+  "defaults": {
+    "rounds": [
+      { "drivers": 6, "bays": 1, "loadSeconds": 30, "driveSeconds": 90, "budget": 2 },
+      { "drivers": 2, "bays": 3, "loadSeconds": 20, "driveSeconds": 150, "budget": 2 }
+    ],
+    "shiftMinutes": 8
+  },
+  "bindings": [
+    { "ruleId": "K1", "action": "Read the wait log after a shift", "stateChange": "Waits at the bay and on the road are recorded per order",
+      "feedback": "Shift report with average bay wait and drive time", "counterexample": "Adding drivers while vans already queue at one bay" },
+    { "ruleId": "K2", "action": "Spend the budget on drivers or bays", "stateChange": "Fleet size or loading capacity rises",
+      "feedback": "Orders delivered next shift", "counterexample": "Adding bays when every van is on the road" }
+  ]
+}

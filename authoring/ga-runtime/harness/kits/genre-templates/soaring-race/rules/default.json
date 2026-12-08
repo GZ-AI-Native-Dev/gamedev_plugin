@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "domain": "Kiln-vent heat racing",
+  "browserTier": 1,
+  "tickMs": 240,
+  "airframe": {
+    "stall": 65,
+    "min": 60,
+    "max": 180,
+    "step": 20,
+    "banks": [0, 30, 45, 60],
+    "referenceSpeed": 100,
+    "polar": {
+      "a": 0.0001583,
+      "v0": 78,
+      "s0": 0.62
+    },
+    "acceleration": 15,
+    "climbCredit": 0.9,
+    "stallLoss": [60, 120]
+  },
+  "course": {
+    "baseline": [190, 220],
+    "finishElevation": 200,
+    "releaseAt": 650,
+    "firstSource": [1280, 1480],
+    "waves": [
+      {
+        "height": [60, 95],
+        "scale": 1800
+      },
+      {
+        "height": [12, 28],
+        "scale": 820
+      },
+      {
+        "height": [55, 90],
+        "scale": 3100
+      }
+    ],
+    "ridgeFromFinish": 2700,
+    "ridgeWidth": 470,
+    "reserve": 85,
+    "glideFactor": 0.82,
+    "startApron": [300, 350],
+    "finishApron": [480, 990]
+  },
+  "lift": {
+    "life": [440, 620],
+    "period": [600, 800],
+    "peakStart": 0.22,
+    "peakEnd": 0.76,
+    "visibleAge": 0.12,
+    "edgeSink": 0.33,
+    "groundBand": 200,
+    "ceilingBand": 185,
+    "centreRate": 5,
+    "bands": [
+      {
+        "hidden": 0.08,
+        "strength": 1,
+        "gap": 1
+      },
+      {
+        "hidden": 0.05,
+        "strength": 1.04,
+        "gap": 0.86
+      },
+      {
+        "hidden": 0.8,
+        "strength": 0.88,
+        "gap": 1.2
+      },
+      {
+        "hidden": 0.3,
+        "strength": 0.8,
+        "gap": 1
+      },
+      {
+        "hidden": 0.48,
+        "strength": 0.74,
+        "gap": 1
+      }
+    ]
+  },
+  "days": [
+    {
+      "goal": 4200,
+      "release": 720,
+      "wind": 1.2,
+      "sink": [0.55, 0.85],
+      "W": [2.5, 3.5],
+      "R": [210, 290],
+      "gap": [1350, 1850],
+      "blue": 0.2,
+      "base": 1100,
+      "ticks": 115,
+      "ridge": 0,
+      "rival": 0.9,
+      "openingLift": 0
+    },
+    {
+      "goal": 9800,
+      "release": 460,
+      "wind": 1.2,
+      "sink": [0.72, 1.1],
+      "W": [3.5, 4.8],
+      "R": [220, 310],
+      "gap": [1450, 2380],
+      "blue": 0.25,
+      "base": 1200,
+      "ticks": 280,
+      "ridge": 370,
+      "rival": 0.98,
+      "openingLift": 4.5
+    },
+    {
+      "goal": 14700,
+      "release": 425,
+      "wind": -0.85,
+      "sink": [0.8, 1.25],
+      "W": [3.6, 4.9],
+      "R": [205, 305],
+      "gap": [1550, 2540],
+      "blue": 0.48,
+      "base": 1210,
+      "ticks": 405,
+      "ridge": 205,
+      "rival": 1.03,
+      "openingLift": 4.4
+    },
+    {
+      "goal": 19200,
+      "release": 405,
+      "wind": -2.2,
+      "sink": [0.92, 1.35],
+      "W": [3.6, 5.0],
+      "R": [195, 285],
+      "gap": [1700, 2700],
+      "blue": 0.59,
+      "base": 1200,
+      "ticks": 570,
+      "ridge": 330,
+      "rival": 1.12,
+      "openingLift": 4.35
+    }
+  ]
+}

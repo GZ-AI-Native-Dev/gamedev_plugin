@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "genre": "city-builder",
+  "seed": 7,
+  "startTiles": [
+    "ridge"
+  ],
+  "terrainTiles": [
+    {
+      "id": "ridge",
+      "nameKey": "tile.ridge",
+      "x": 0,
+      "y": 0,
+      "terrain": "upland",
+      "elevationM": 12,
+      "buildable": true,
+      "source": {
+        "kind": "standard",
+        "title": "Next Generation Science Standards",
+        "locator": "HS-ESS3-1 Earth and Human Activity",
+        "url": "https://www.nextgenscience.org/pe/hs-ess3-1-earth-and-human-activity",
+        "boundary": "simplified"
+      },
+      "knowledgeTag": "K1"
+    },
+    {
+      "id": "bank",
+      "nameKey": "tile.bank",
+      "x": 1,
+      "y": 0,
+      "terrain": "floodplain",
+      "elevationM": 2,
+      "buildable": true,
+      "source": {
+        "kind": "standard",
+        "title": "Next Generation Science Standards",
+        "locator": "HS-ESS3-1 Earth and Human Activity",
+        "url": "https://www.nextgenscience.org/pe/hs-ess3-1-earth-and-human-activity",
+        "boundary": "simplified"
+      },
+      "knowledgeTag": "K1"
+    },
+    {
+      "id": "channel",
+      "nameKey": "tile.channel",
+      "x": 2,
+      "y": 0,
+      "terrain": "water",
+      "elevationM": 0,
+      "buildable": false,
+      "source": {
+        "kind": "standard",
+        "title": "Next Generation Science Standards",
+        "locator": "HS-ESS3-1 Earth and Human Activity",
+        "url": "https://www.nextgenscience.org/pe/hs-ess3-1-earth-and-human-activity",
+        "boundary": "simplified"
+      },
+      "knowledgeTag": "K1"
+    }
+  ],
+  "zones": [
+    {
+      "id": "homes",
+      "nameKey": "zone.homes",
+      "terrain": [
+        "upland",
+        "floodplain"
+      ],
+      "services": [
+        "waterworks"
+      ],
+      "buildCost": 18,
+      "population": 20,
+      "source": {
+        "kind": "standard",
+        "title": "Next Generation Science Standards",
+        "locator": "HS-ESS3-1 Earth and Human Activity",
+        "url": "https://www.nextgenscience.org/pe/hs-ess3-1-earth-and-human-activity",
+        "boundary": "simplified"
+      },
+      "knowledgeTag": "K1"
+    }
+  ],
+  "services": [
+    {
+      "id": "waterworks",
+      "nameKey": "service.waterworks",
+      "kind": "water",
+      "terrain": [
+        "floodplain"
+      ],
+      "buildCost": 19,
+      "operatingCost": 2,
+      "capacityPerTick": 30,
+      "rangeTiles": 2,
+      "source": {
+        "kind": "standard",
+        "title": "Next Generation Science Standards",
+        "locator": "HS-ESS3-1 Earth and Human Activity",
+        "url": "https://www.nextgenscience.org/pe/hs-ess3-1-earth-and-human-activity",
+        "boundary": "simplified"
+      },
+      "knowledgeTag": "K1"
+    }
+  ],
+  "hazards": [
+    {
+      "id": "river-flood",
+      "nameKey": "hazard.river-flood",
+      "kind": "flood",
+      "tiles": [
+        "bank"
+      ],
+      "severity": 0.5,
+      "periodTicks": 8,
+      "source": {
+        "kind": "standard",
+        "title": "Next Generation Science Standards",
+        "locator": "3-ESS3-1 Natural Hazards",
+        "url": "https://www.nextgenscience.org/dci-arrangement/3-ess3-earth-and-human-activity",
+        "boundary": "simplified"
+      },
+      "knowledgeTag": "K2"
+    }
+  ],
+  "policies": [
+    {
+      "id": "levee",
+      "nameKey": "policy.levee",
+      "hazard": "river-flood",
+      "cost": 13,
+      "mitigation": 0.5,
+      "source": {
+        "kind": "standard",
+        "title": "Next Generation Science Standards",
+        "locator": "3-ESS3-1 Natural Hazards",
+        "url": "https://www.nextgenscience.org/dci-arrangement/3-ess3-earth-and-human-activity",
+        "boundary": "simplified"
+      },
+      "knowledgeTag": "K2"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "woodcut",
+    "file": "design/frames/woodcut.svg",
+    "status": "selected",
+    "stylisation": "Cut wood layers",
+    "palette": "silver and amber",
+    "camera": "angled fixed camera",
+    "conceit": "inked grain stamps"
+  },
+  {
+    "id": "contour",
+    "file": "design/frames/contour.svg",
+    "status": "alternative",
+    "stylisation": "Elevation contours",
+    "palette": "sage and chalk",
+    "camera": "overhead wide camera",
+    "conceit": "illustrated route chart"
+  },
+  {
+    "id": "blueprint",
+    "file": "design/frames/blueprint.svg",
+    "status": "alternative",
+    "stylisation": "Technical sketch",
+    "palette": "blue and copper",
+    "camera": "close river corridor",
+    "conceit": "council engineering sheet"
+  }
+]

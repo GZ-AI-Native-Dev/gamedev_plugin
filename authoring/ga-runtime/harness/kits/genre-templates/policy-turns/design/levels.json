@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "rules": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "goal": "Read the delayed instrument effects and steer the site inside the handover limits."
+    },
+    {
+      "id": "sunbreak",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "rules": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "goal": "Read the delayed instrument effects and steer the site inside the handover limits."
+    },
+    {
+      "id": "rush",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "rules": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "goal": "Read the delayed instrument effects and steer the site inside the handover limits."
+    },
+    {
+      "id": "handover",
+      "kind": "climax",
+      "intendedDifficulty": 3,
+      "rules": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "goal": "Read the delayed instrument effects and steer the site inside the handover limits."
+    }
+  ],
+  "sessionMinutes": 5
+}

@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "domain": "Lanternling mantle weave",
+  "offspring": 4,
+  "recombination": 0.1,
+  "proofCount": 4,
+  "growout": 12,
+  "maxStrikes": 3,
+  "choresPerWeek": 40,
+  "taskOpeningWeeks": 12,
+  "orders": [
+    {
+      "id": "blend",
+      "weeks": 12,
+      "strikes": false,
+      "line": false,
+      "shuffle": true,
+      "variants": [
+        {
+          "want": [
+            1,
+            1,
+            -1
+          ],
+          "stock": [
+            {
+              "alleles": "010111"
+            },
+            {
+              "alleles": "111111"
+            }
+          ]
+        },
+        {
+          "want": [
+            1,
+            0,
+            -1
+          ],
+          "stock": [
+            {
+              "alleles": "000011"
+            },
+            {
+              "alleles": "101011"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recessive",
+      "weeks": 9,
+      "strikes": false,
+      "line": true,
+      "shuffle": true,
+      "variants": [
+        {
+          "want": [
+            -1,
+            -1,
+            0
+          ],
+          "stock": [
+            {
+              "alleles": "110110"
+            },
+            {
+              "alleles": "101010"
+            },
+            {
+              "alleles": "111111"
+            }
+          ]
+        },
+        {
+          "want": [
+            -1,
+            -1,
+            0
+          ],
+          "stock": [
+            {
+              "alleles": "111110"
+            },
+            {
+              "alleles": "010110"
+            },
+            {
+              "alleles": "000011"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linked",
+      "weeks": 7,
+      "strikes": true,
+      "line": false,
+      "shuffle": true,
+      "variants": [
+        {
+          "want": [
+            0,
+            0,
+            -1
+          ],
+          "stock": [
+            {
+              "alleles": "110011",
+              "phase": 1,
+              "pedigree": [
+                8,
+                2
+              ]
+            },
+            {
+              "alleles": "100111",
+              "phase": 2,
+              "pedigree": [
+                10,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "want": [
+            2,
+            0,
+            -1
+          ],
+          "stock": [
+            {
+              "alleles": "110011",
+              "phase": 1,
+              "pedigree": [
+                8,
+                2
+              ]
+            },
+            {
+              "alleles": "100111",
+              "phase": 2,
+              "pedigree": [
+                10,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "line",
+      "weeks": 12,
+      "strikes": true,
+      "line": true,
+      "shuffle": true,
+      "variants": [
+        {
+          "want": [
+            0,
+            -1,
+            1
+          ],
+          "stock": [
+            {
+              "alleles": "010110",
+              "labels": [
+                4,
+                6
+              ]
+            },
+            {
+              "alleles": "010110",
+              "labels": [
+                4,
+                6
+              ]
+            },
+            {
+              "alleles": "111100"
+            }
+          ]
+        },
+        {
+          "want": [
+            2,
+            -1,
+            1
+          ],
+          "stock": [
+            {
+              "alleles": "101010",
+              "labels": [
+                1,
+                6
+              ]
+            },
+            {
+              "alleles": "101010",
+              "labels": [
+                1,
+                6
+              ]
+            },
+            {
+              "alleles": "010100"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "material-survey",
+  "gameId": "terraria",
+  "edition": "tmodloader",
+  "stage": "candidate",
+  "objectiveTags": { "en": ["materials", "hardness", "mohs scale", "minerals"], "zh-CN": ["材料", "硬度", "莫氏硬度", "矿物"] },
+  "aliases": { "en": ["geology", "chemistry", "earth science", "metals"], "zh-CN": ["地质", "化学", "地球科学", "金属"] },
+  "actions": { "en": ["scratch-test ores with an assay kit and deliver the metal a commission asks for"], "zh-CN": ["用检验工具做划痕测试，按委托交对金属"] },
+  "card": {
+    "en": { "title": "Material Survey", "objective": "Identify metals by a scratch test before using them.", "role": "Surveyor taking commissions underground (single player or multiplayer)",
+      "firstAction": "Craft the Assay Kit at a workbench, read the first commission in chat, then use the kit on ore blocks to test them.",
+      "success": "The sample bag accepts your ore and the next commission arrives.",
+      "replay": "Later commissions ask for a band where the precious ore is the wrong answer.",
+      "feedback": "Scratch results over the ore, and the sample bag's verdict on each delivery", "minutes": 25 },
+    "zh-CN": { "title": "材料考察", "objective": "用划痕测试认出金属，再拿去用。", "role": "在地下接委托的考察员（单人或多人）",
+      "firstAction": "在工作台做出「检验工具」，看聊天栏里的第一张委托，然后拿工具对着矿块测试。",
+      "success": "样本袋收下你的矿，下一张委托出现。",
+      "replay": "后面的委托会要求某个硬度区间，贵金属反而是错的答案。",
+      "feedback": "矿块上方的划痕结果，以及样本袋对每次交付的判定", "minutes": 25 }
+  },
+  "parameters": {
+    "commissions": {
+      "type": "array", "minItems": 2, "maxItems": 6,
+      "items": {
+        "harderThan": { "type": "enum", "values": ["none", "tin", "lead", "silver", "gold", "copper", "platinum", "iron"] },
+        "softerThan": { "type": "enum", "values": ["none", "copper", "platinum", "iron", "tungsten"] },
+        "count": { "type": "integer", "min": 5, "max": 30 }
+      }
+    }
+  },
+  "defaults": {
+    "commissions": [
+      { "harderThan": "iron", "softerThan": "none", "count": 10 },
+      { "harderThan": "none", "softerThan": "copper", "count": 10 },
+      { "harderThan": "copper", "softerThan": "tungsten", "count": 15 }
+    ]
+  },
+  "bindings": [
+    { "ruleId": "K1", "action": "Use the assay kit on an ore block", "stateChange": "The ore's hardness band is shown", "feedback": "Scratches glass / scratches quartz text over the block", "counterexample": "Gold ore fails to scratch glass" },
+    { "ruleId": "K2", "action": "Open the sample bag with ore in your inventory", "stateChange": "Matching ore is taken and the commission advances", "feedback": "Accepted, or the bag names the measured band it wanted", "counterexample": "Bringing platinum for 'harder than iron'" }
+  ]
+}

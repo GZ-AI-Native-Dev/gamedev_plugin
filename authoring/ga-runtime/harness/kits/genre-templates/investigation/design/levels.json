@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "sessionMinutes": 5,
+  "beats": [
+    {
+      "id": "survey",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "source origin",
+        "clock reconciliation"
+      ],
+      "rules": [
+        "K1",
+        "K2"
+      ]
+    },
+    {
+      "id": "hearing",
+      "kind": "climax",
+      "intendedDifficulty": 3,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "K2"
+      ]
+    }
+  ],
+  "turnPressure": {
+    "turnPath": [
+      "round"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 2,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 4,
+        "intendedDifficulty": 3
+      }
+    ]
+  }
+}

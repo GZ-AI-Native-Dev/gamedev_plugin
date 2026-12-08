@@ -1,0 +1,17 @@
+{
+  "room": { "title": "Lantern Hall", "goal": "Light the lantern above the stairs." },
+  "slope": { "title": "Pine Ridge", "goal": "Leap the ravine to reach the lantern." },
+  "desktop": "WASD  Move     Shift  Run     Space  Jump     Drag  Look",
+  "touch": "Left stick to move. Drag the scene to look.",
+  "look": "3D view. Drag to look around.",
+  "jump": "Jump",
+  "run": "Run",
+  "move": "Movement stick",
+  "routes": "Routes and language",
+  "controls": "Touch controls",
+  "won": "Lantern lit",
+  "lost": "Fell into the ravine",
+  "retry": "Try again",
+  "error": "This scene could not load. Check that WebGL 2 is available and reload.",
+  "locale": "简体中文"
+}

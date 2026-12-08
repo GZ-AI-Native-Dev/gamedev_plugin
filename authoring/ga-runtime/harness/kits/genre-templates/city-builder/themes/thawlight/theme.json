@@ -1,0 +1,33 @@
+{
+  "id": "thawlight-town",
+  "world": "Inland snowmelt drainage and hill streets",
+  "pack": "cozy-pixel",
+  "art": {
+    "water": "#625681",
+    "road": "#e4ae7d",
+    "roof": "#a64359",
+    "secondRoof": "#6b516d",
+    "lamp": "#ffd792",
+    "trees": "fir",
+    "terrain": "thaw"
+  },
+  "locales": {
+    "en": {
+      "title": "Thawlight Town",
+      "subtitle": "Make way for the spring thaw.",
+      "first": "Tap Low road to reach this lot.",
+      "confirm": "The low road is in.",
+      "next": "Zone homes beside the road.",
+      "weather": "Melt {rain} · Max {peak}"
+    },
+    "zh-CN": {
+      "title": "融雪小镇",
+      "subtitle": "给开春的雪水让路。",
+      "first": "点低地路，接通这块地。",
+      "confirm": "低地路接通了。",
+      "next": "沿路划出住宅区。",
+      "weather": "融雪 {rain} · 峰值 {peak}"
+    }
+  },
+  "compactPhone": true
+}

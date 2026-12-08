@@ -1,0 +1,65 @@
+{
+  "id": "tower-defense",
+  "family": {
+    "en": "Tower defense",
+    "zh-CN": "塔防"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Chaffline",
+        "zh-CN": "谷仓拦杂班"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "parcel",
+      "title": {
+        "en": "Last Belt",
+        "zh-CN": "末班传送带"
+      },
+      "stylePack": "cozy-pixel"
+    },
+    {
+      "id": "quarry",
+      "title": {
+        "en": "Grit Shift",
+        "zh-CN": "碎石分级班"
+      },
+      "stylePack": "bold-comic"
+    }
+  ],
+  "readme": [
+    "Tower defense (`tower-defense`)",
+    "**Chaffline**, Flat Vector. Place fans and screens along two belts to keep debris out of a grain silo.",
+    "**Last Belt**, Cozy Pixel. **Grit Shift**, Bold Comic."
+  ],
+  "perf": {
+    "laptop": [
+      1400,
+      700,
+      650,
+      250,
+      500
+    ],
+    "phone": [
+      2100,
+      600,
+      575,
+      250,
+      500
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "towerDefenseFiles",
+    "args": [
+      "root",
+      "config",
+      "theme",
+      "options"
+    ]
+  }
+}

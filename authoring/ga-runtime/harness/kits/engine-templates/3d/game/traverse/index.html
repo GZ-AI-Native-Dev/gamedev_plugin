@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"../assets/three/three.module.js"}}</script>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <main id="world" data-ga-world data-ga-art-stage>
+    <canvas id="view" tabindex="-1" data-label="look"></canvas>
+    <header class="plaque" data-ga-hud>
+      <h1 id="title"></h1>
+      <p id="objective"></p>
+    </header>
+    <nav class="navigation" data-label="routes">
+      <a id="route" href="?scene=slope"></a>
+      <button id="locale" type="button" data-ga-locale-switch></button>
+    </nav>
+    <div id="instructions" data-ga-hud></div>
+    <section id="touch" data-label="controls">
+      <div id="stick" data-label="move"><i id="thumb"></i></div>
+      <div class="touch-buttons">
+        <button id="run" type="button" data-text="run"></button>
+        <button id="jump" type="button" data-text="jump"></button>
+      </div>
+    </section>
+    <footer class="result" role="status" hidden>
+      <strong id="result"></strong>
+      <button id="reset" type="button" data-ga-ui="restart" data-text="retry"></button>
+    </footer>
+  </main>
+</body>
+</html>

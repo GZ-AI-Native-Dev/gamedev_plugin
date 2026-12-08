@@ -1,0 +1,5 @@
+/* Only the narrow layout regresses. The wide layouts are the control. */
+@media (max-width: 420px) {
+  #goal { font-size: 12px; color: #a99583; }
+  #crate { min-height: 26px; }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "river-crown",
+  "title": "River Crown",
+  "genre": "Historical 4X",
+  "knowledgeGoal": "River navigation and watershed institutions shape state growth.",
+  "entry": "game/index.html",
+  "version": "0.1.0",
+  "workflow": "strategy-4x"
+}

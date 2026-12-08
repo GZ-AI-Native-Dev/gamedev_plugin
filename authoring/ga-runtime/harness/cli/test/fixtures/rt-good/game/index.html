@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Switchyard</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="ga-kernel.js"></script>
+  <script defer src="rules.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Switchyard</h1>
+      <p id="score">Sparks 0 / 4</p>
+    </header>
+    <p id="goal">Collect four sparks. Striped training barriers are harmless.</p>
+    <canvas id="yard" width="720" height="320" role="img"
+      aria-label="Three lanes with sparks and striped barriers approaching a crossing."></canvas>
+    <div class="status">
+      <p id="message" role="status"></p>
+      <button id="restart" type="button">Restart</button>
+    </div>
+    <div class="controls" aria-label="Driving controls">
+      <button type="button" data-ga-action="left" aria-keyshortcuts="ArrowLeft A">← Left</button>
+      <button type="button" data-ga-action="wait" aria-keyshortcuts="Space">Wait</button>
+      <button type="button" data-ga-action="right" aria-keyshortcuts="ArrowRight D">Right →</button>
+    </div>
+    <p class="keys">Arrow keys or A / D to steer. Space to wait.</p>
+  </main>
+</body>
+</html>

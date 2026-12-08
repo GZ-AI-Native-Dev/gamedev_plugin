@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "mine-dispatch",
+  "gameId": "minecraft",
+  "edition": "java",
+  "stage": "candidate",
+  "objectiveTags": {
+    "en": [
+      "bottleneck",
+      "throughput",
+      "constraint",
+      "capacity planning"
+    ],
+    "zh-CN": [
+      "瓶颈",
+      "吞吐",
+      "约束",
+      "产能"
+    ]
+  },
+  "aliases": {
+    "en": [
+      "supply chain",
+      "logistics",
+      "operations",
+      "queue",
+      "traffic jam",
+      "production line",
+      "where to spend the budget",
+      "operations management"
+    ],
+    "zh-CN": [
+      "供应链",
+      "物流",
+      "运营",
+      "排队",
+      "堵车",
+      "产线",
+      "预算花在哪",
+      "加车",
+      "扩站",
+      "运筹"
+    ]
+  },
+  "actions": {
+    "en": [
+      "build drills and belts with Create, then spend a small budget on veins, motor speed or dock bays",
+      "watch where ore waits: on the wall, on the belt or in the dock barrel"
+    ],
+    "zh-CN": [
+      "用 Create 搭钻头和传送带，再把少量预算花在矿脉、马达转速或卸货位上",
+      "看矿停在哪里：墙上、传送带上，还是码头木桶里"
+    ]
+  },
+  "card": {
+    "en": {
+      "title": "Mine Dispatch",
+      "objective": "Find the stage that limits deliveries per shift, and spend where it raises output.",
+      "role": "Shift boss of a Create mine (single player, creative)",
+      "firstAction": "Take the Create parts from your inventory and run a drill line from the creative motor to the dock barrel, then press Run shift.",
+      "success": "Deliveries rise after you spend where the ore was waiting, and the queue there clears.",
+      "replay": "The next shift changes veins, motor speed or bays, so the fix that worked last time stops working.",
+      "feedback": "Items delivered per shift, ore left on the wall, items queued on the belt and in the dock barrel",
+      "minutes": 15
+    },
+    "zh-CN": {
+      "title": "矿场调度",
+      "objective": "找出限制每班到货量的环节，把钱花在能让产量上去的地方。",
+      "role": "Create 矿场的值班调度（单人，创造模式）",
+      "firstAction": "从背包里拿出 Create 零件，从创造马达接一条钻头加传送带的产线到码头木桶，然后按「开班」。",
+      "success": "把预算花在矿停留的那一站后，到货量上升，那里的积压消失。",
+      "replay": "下一班会改变矿脉、马达转速或卸货位，上一班奏效的办法会失效。",
+      "feedback": "每班到货数、墙上剩矿、传送带上和码头木桶里排队的矿",
+      "minutes": 15
+    }
+  },
+  "parameters": {
+    "rounds": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": {
+        "veins": {
+          "type": "integer",
+          "min": 1,
+          "max": 6
+        },
+        "rpm": {
+          "type": "enum",
+          "values": [
+            8,
+            16,
+            32,
+            64,
+            128
+          ]
+        },
+        "bays": {
+          "type": "integer",
+          "min": 1,
+          "max": 6
+        },
+        "budget": {
+          "type": "integer",
+          "min": 1,
+          "max": 3
+        }
+      }
+    },
+    "shiftSteps": {
+      "type": "integer",
+      "min": 30,
+      "max": 180
+    }
+  },
+  "defaults": {
+    "rounds": [
+      {
+        "veins": 4,
+        "rpm": 32,
+        "bays": 1,
+        "budget": 2
+      },
+      {
+        "veins": 4,
+        "rpm": 8,
+        "bays": 4,
+        "budget": 2
+      },
+      {
+        "veins": 1,
+        "rpm": 64,
+        "bays": 3,
+        "budget": 1
+      }
+    ],
+    "shiftSteps": 60
+  },
+  "bindings": [
+    {
+      "ruleId": "K1",
+      "action": "Spend the budget on a vein, motor speed or a dock bay",
+      "stateChange": "Ore growth, drill and belt speed, or dock unloading rises",
+      "feedback": "Items delivered per shift; ore waits on the wall, on the belt or in the dock barrel",
+      "counterexample": "Doubling motor speed while the dock is the limit: the belt backs up and deliveries stay flat"
+    },
+    {
+      "ruleId": "K2",
+      "action": "Run the next shift after lifting one limit",
+      "stateChange": "Another stage becomes the slowest",
+      "feedback": "The queue moves to a different place",
+      "counterexample": "Adding bays again when the wall is mined bare"
+    }
+  ]
+}

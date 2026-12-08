@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "frozen": true,
+  "userWords": "鱼，做个能反复玩的小游戏。\n---\n[clarify reply]\n只做淡水鱼和两处钓点\n12 岁以上单人\n休闲钓鱼；不要卡牌\n参考旧钓鱼纪录片的水面视角\n8 分钟一趟；小体量成品\n代码绘制剪纸水景\n简体中文和英文都能切换\n桌面浏览器用鼠标\n根据咬钩反馈推断水层和饵料",
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "只做淡水鱼和两处钓点",
+      "source": "user",
+      "quote": "只做淡水鱼和两处钓点",
+      "check": {
+        "kind": "play"
+      }
+    },
+    {
+      "id": "R2",
+      "text": "12 岁以上单人",
+      "source": "user",
+      "quote": "12 岁以上单人",
+      "check": {
+        "kind": "play"
+      }
+    },
+    {
+      "id": "R3",
+      "text": "休闲钓鱼",
+      "source": "user",
+      "quote": "休闲钓鱼",
+      "check": {
+        "kind": "play"
+      }
+    },
+    {
+      "id": "R4",
+      "text": "不要卡牌",
+      "source": "user",
+      "quote": "不要卡牌",
+      "check": {
+        "kind": "play"
+      }
+    },
+    {
+      "id": "R5",
+      "text": "参考旧钓鱼纪录片的水面视角",
+      "source": "user",
+      "quote": "参考旧钓鱼纪录片的水面视角",
+      "check": {
+        "kind": "visual"
+      }
+    },
+    {
+      "id": "R6",
+      "text": "8 分钟一趟",
+      "source": "user",
+      "quote": "8 分钟一趟",
+      "check": {
+        "kind": "play"
+      }
+    },
+    {
+      "id": "R7",
+      "text": "小体量成品",
+      "source": "user",
+      "quote": "小体量成品",
+      "check": {
+        "kind": "play"
+      }
+    },
+    {
+      "id": "R8",
+      "text": "代码绘制剪纸水景",
+      "source": "user",
+      "quote": "代码绘制剪纸水景",
+      "check": {
+        "kind": "visual"
+      }
+    },
+    {
+      "id": "R9",
+      "text": "简体中文和英文都能切换",
+      "source": "user",
+      "quote": "简体中文和英文都能切换",
+      "check": {
+        "kind": "visual"
+      }
+    },
+    {
+      "id": "R10",
+      "text": "桌面浏览器用鼠标",
+      "source": "user",
+      "quote": "桌面浏览器用鼠标",
+      "check": {
+        "kind": "play"
+      }
+    },
+    {
+      "id": "R11",
+      "text": "根据咬钩反馈推断水层和饵料",
+      "source": "user",
+      "quote": "根据咬钩反馈推断水层和饵料",
+      "check": {
+        "kind": "play"
+      }
+    }
+  ]
+}

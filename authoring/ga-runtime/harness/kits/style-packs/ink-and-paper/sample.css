@@ -1,0 +1,5 @@
+#room { background: #e6d2a9; }
+#identity h1 { font-style: italic; letter-spacing: -.028em; }
+#identity h1::first-letter { color: var(--ga-accent); }
+#tools p { border-block-end: 1px solid var(--ga-ink); }
+.target span { border-width: 0 0 2px; }

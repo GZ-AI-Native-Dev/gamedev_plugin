@@ -1,0 +1,9 @@
+{
+  "id": "ux-limit-and-cause",
+  "title": "Resource Desk",
+  "knowledgeGoal": "Balance investment and confidence.",
+  "genre": "management",
+  "entry": "game/index.html",
+  "version": "1.0.0",
+  "playtest": { "maxSteps": 18, "rollouts": 2, "rolloutDepth": 4 }
+}

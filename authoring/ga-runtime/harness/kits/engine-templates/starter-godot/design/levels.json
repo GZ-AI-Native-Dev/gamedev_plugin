@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "batch-a",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "rules": [
+        "K1"
+      ],
+      "newConcepts": [
+        "Size and limit"
+      ],
+      "goal": "Sort the first eight pieces."
+    },
+    {
+      "id": "batch-b",
+      "kind": "practise",
+      "intendedDifficulty": 3,
+      "rules": [
+        "K1"
+      ],
+      "newConcepts": [],
+      "goal": "Sort pieces while the limit varies."
+    },
+    {
+      "id": "batch-c",
+      "kind": "climax",
+      "intendedDifficulty": 5,
+      "rules": [
+        "K1"
+      ],
+      "newConcepts": [],
+      "goal": "Finish sorting and reach the target."
+    }
+  ],
+  "turnPressure": {
+    "turnPath": [
+      "turn"
+    ],
+    "pressurePath": [
+      "variation"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 8,
+        "intendedDifficulty": 3
+      },
+      {
+        "turn": 16,
+        "intendedDifficulty": 5
+      }
+    ]
+  }
+}

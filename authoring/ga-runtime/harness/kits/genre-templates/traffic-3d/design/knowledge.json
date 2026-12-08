@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "goal": "Clear a three-gate dispatch line by balancing window length, green shares and arrival offsets against limited staging space.",
+  "player": "A dispatcher who can retime shared release windows as demand changes.",
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Every cycle spends two fixed switching intervals. Raising the cycle cuts the fraction lost to switching but lengthens the red waits. Estimate a compromise with (3 × lostPerPhase + 5) / (1 − Y), where Y is the largest sum of critical phase flow ratios.",
+      "misconception": "Choose the shortest or longest cycle regardless of demand.",
+      "source": "Fictional yard timing specification v1, game/data/rules.json fields cycle and lostPerPhase, and rules implementation webster().",
+      "sourceId": "yard-spec",
+      "section": "Cycle and switching losses",
+      "boundary": "fictionalised",
+      "boundaryNote": "An edit heuristic based on the larger of observed and scheduled flow. It does not account for all storage constraints.",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "kind": "skill",
+      "statement": "The two directions in each phase share the same effective green time. The busiest direction per lane determines demand for that phase. Capacity is saturation × lanes × effective green / cycle. The unserved load carries over.",
+      "misconception": "Split green time evenly even when one phase has a higher critical flow per lane.",
+      "source": "Fictional yard timing specification v1, game/data/rules.json fields lanes, saturation and split, and rules implementation approach().",
+      "sourceId": "yard-spec",
+      "section": "Lanes, saturation and green split",
+      "boundary": "fictionalised",
+      "boundaryNote": "The simulation treats each lane equally and settles demand in aggregate at the end of the window.",
+      "dependsOn": []
+    },
+    {
+      "id": "K3",
+      "kind": "skill",
+      "statement": "A crew released upstream reaches the next gate after link distance divided by progression speed. Matching the offset to that travel time maximizes the share arriving on green.",
+      "misconception": "Open every downstream gate in sync with its upstream neighbor, regardless of travel time.",
+      "source": "Fictional yard timing specification v1, game/data/rules.json field progressionSpeed and junction link, and rules implementation arrivalsOnGreen().",
+      "sourceId": "yard-spec",
+      "section": "Link length, progression speed and offsets",
+      "boundary": "fictionalised",
+      "boundaryNote": "Only forward through traffic gets progression. Its arrival fraction follows a circular cosine interpolation.",
+      "dependsOn": ["K2"]
+    },
+    {
+      "id": "K4",
+      "kind": "skill",
+      "statement": "Staging capacity per lane is the floor of block length divided by metres per vehicle. A peak above capacity warns. Overflow in any approach in the immediately following window closes the yard. Finishing the shift also requires meeting its average delay limit.",
+      "misconception": "Keep a plan that lets the queues outgrow their staging space because they can wait for another cycle.",
+      "source": "Fictional yard timing specification v1, game/data/rules.json fields metresPerUnit, junction blocks and delayLimit, and rules implementation simulatePeriod().",
+      "sourceId": "yard-spec",
+      "section": "Storage and delay limits",
+      "boundary": "fictionalised",
+      "boundaryNote": "The average is arrival-weighted. In-cycle peaks drive a two-window deadlock rule. The model is authored for play.",
+      "dependsOn": ["K2"]
+    }
+  ]
+}

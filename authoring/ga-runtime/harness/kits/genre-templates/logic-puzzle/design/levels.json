@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "sessionMinutes": 4,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "Wire identity",
+        "Adjacent crossings"
+      ],
+      "rules": [
+        "K1"
+      ]
+    },
+    {
+      "id": "transfer",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "newConcepts": [
+        "Marks between bays"
+      ],
+      "rules": [
+        "K1"
+      ]
+    },
+    {
+      "id": "dispatch",
+      "kind": "climax",
+      "intendedDifficulty": 4,
+      "newConcepts": [],
+      "rules": [
+        "K1"
+      ]
+    }
+  ],
+  "turnPressure": {
+    "turnPath": [
+      "turn"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 5,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 13,
+        "intendedDifficulty": 4
+      }
+    ]
+  }
+}

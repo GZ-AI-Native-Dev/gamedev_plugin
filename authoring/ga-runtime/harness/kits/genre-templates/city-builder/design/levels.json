@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sessionMinutes": 3,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": ["Get a shipment to new homes through the road you build."],
+      "rules": ["K2", "K3"],
+      "goal": "Connect the marked lot, zone homes and run deliveries."
+    },
+    {
+      "id": "growth",
+      "kind": "practise",
+      "intendedDifficulty": 1,
+      "newConcepts": ["Reserve a basin site to keep the low crossing open at peak rainfall."],
+      "rules": ["K1", "K2", "K3"],
+      "goal": "Add families and hold enough water to keep the depot's routes open."
+    },
+    {
+      "id": "peak",
+      "kind": "climax",
+      "intendedDifficulty": 3,
+      "newConcepts": [],
+      "rules": ["K1", "K2", "K3"],
+      "goal": "Finish with enough supplied families and cash for upkeep."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>印版边沿</title>
+  <style>
+    :root { color-scheme: light; background: #f3ebdd; color: #30251f; font: 1.0625rem/1.45 system-ui, sans-serif; }
+    body { max-width: 34rem; margin: auto; padding: 1rem; }
+    button, select, input { font: inherit; }
+    button, label { margin: 0.3rem 0.4rem 0.3rem 0; }
+    button, select { min-height: 2.75rem; }
+    section { padding: 1rem; background: #fff8ec; border: 1px solid #b5a286; }
+    h1 { font-size: 1.6rem; }
+    .caption { min-block-size: 4.5em; padding: 0.5em 0.75em; margin-block: 1em; background: #392e27; color: #fff8ec; overflow-wrap: anywhere; }
+    .caption strong { display: block; }
+    fieldset { margin-top: 1rem; }
+    fieldset label { display: block; }
+    fieldset input { max-width: 100%; }
+  </style>
+</head>
+<body>
+  <label for="locale" id="language"></label>
+  <select id="locale" data-ga-locale-switch>
+    <option value="zh-CN" lang="zh-CN">简体中文</option>
+    <option value="en" lang="en">English</option>
+  </select>
+  <h1 id="title"></h1>
+  <section aria-labelledby="title">
+    <p id="goal"></p>
+    <p id="state" role="status"></p>
+    <div id="actions">
+      <button type="button" data-action="hold"></button>
+      <button type="button" data-action="check"></button>
+      <button type="button" data-action="blot"></button>
+      <button type="button" data-action="press"></button>
+    </div>
+  </section>
+  <div id="caption" class="caption" aria-live="polite" aria-atomic="true">
+    <strong id="speaker"></strong>
+    <span id="line"></span>
+  </div>
+  <button type="button" id="skip"></button>
+  <button type="button" id="reset"></button>
+  <fieldset>
+    <legend id="playback"></legend>
+    <button type="button" id="mute" aria-pressed="false"></button>
+    <label><span id="voiceLabel"></span> <input type="range" id="voice" min="0" max="1" value="0.8" step="0.05"></label>
+    <label><input type="checkbox" id="tones"><span id="tonesLabel"></span></label>
+    <label><input type="checkbox" id="bed"><span id="bedLabel"></span></label>
+    <p id="status"></p>
+  </fieldset>
+  <script src="../../kit/ga-audio.js"></script>
+  <script type="module" src="./sample.mjs"></script>
+</body>
+</html>

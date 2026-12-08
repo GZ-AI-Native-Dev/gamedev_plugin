@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "beats": [
+  {
+   "id": "early",
+   "kind": "teach",
+   "intendedDifficulty": 2,
+   "rules": [
+    "K1"
+   ],
+   "newConcepts": [
+    "plant",
+    "harvest"
+   ],
+   "goal": "grow grain"
+  },
+  {
+   "id": "mid",
+   "kind": "practise",
+   "intendedDifficulty": 3,
+   "rules": [
+    "K1"
+   ],
+   "newConcepts": [],
+   "goal": "survive winter"
+  },
+  {
+   "id": "late",
+   "kind": "test",
+   "intendedDifficulty": 2,
+   "rules": [
+    "K1"
+   ],
+   "newConcepts": [],
+   "goal": "build reserve"
+  },
+  {
+   "id": "final",
+   "kind": "climax",
+   "intendedDifficulty": 1,
+   "rules": [
+    "K1"
+   ],
+   "newConcepts": [],
+   "goal": "reach 24 grain"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./view.css">
+    <script src="./ga-kernel.js"></script>
+    <script src="./rules.js"></script>
+    <script type="module" src="./view.js"></script>
+  </head>
+  <body>
+    <main data-ga-world data-ga-art-stage>
+      <div id="water"><i id="float"></i></div>
+      <div id="dock">
+        <i id="jun" class="actor"></i><i id="mei" class="actor"></i>
+        <div id="choices" data-ga-world-object="jun"></div>
+      </div>
+      <aside id="speech" aria-live="polite" hidden>
+        <canvas width="36" height="36"></canvas>
+        <span data-ga-life-line></span>
+        <button data-ga-dialogue-skip type="button">×</button>
+        <button data-ga-dialogue-next type="button"></button>
+      </aside>
+      <footer>
+        <button id="wait" data-ga-action="wait" type="button"></button>
+        <label><input id="voice" type="checkbox"> <span id="voice-label"></span></label>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+{
+  "original": "G('#gate').classList.toggle('leaf-up', state.beat > 0 && (fast || now - changedAt >= 48));",
+  "replacement": "G('#gate').classList.toggle('leaf-up', false);"
+}

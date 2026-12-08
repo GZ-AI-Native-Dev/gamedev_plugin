@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "genre": "management-sim",
+  "seed": 123,
+  "currency": "credits",
+  "products": [
+    {
+      "id": "lantern-oil",
+      "nameKey": "product.lantern-oil",
+      "demandCurve": "oil-market",
+      "staffChoices": [
+        "clerk",
+        "lead"
+      ],
+      "requires": [],
+      "unitCost": 3,
+      "minPrice": 4,
+      "maxPrice": 10,
+      "unitsPerBatch": 4,
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax Principles of Economics 3e",
+        "locator": "3.1 Demand, Supply, and Equilibrium in Markets for Goods and Services",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "boundary": "simplified"
+      },
+      "knowledgeTag": "K1"
+    }
+  ],
+  "demandCurves": [
+    {
+      "id": "oil-market",
+      "nameKey": "demand.oil-market",
+      "segment": "households",
+      "periodTicks": 1,
+      "points": [
+        {
+          "price": 4,
+          "quantity": 20
+        },
+        {
+          "price": 7,
+          "quantity": 13
+        },
+        {
+          "price": 10,
+          "quantity": 4
+        }
+      ],
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax Principles of Economics 3e",
+        "locator": "3.1 Demand, Supply, and Equilibrium in Markets for Goods and Services",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "boundary": "simplified"
+      },
+      "knowledgeTag": "K1"
+    }
+  ],
+  "staff": [
+    {
+      "id": "clerk",
+      "nameKey": "staff.clerk",
+      "role": "counter",
+      "wagePerShift": 2,
+      "capacityPerShift": 8,
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax Principles of Economics 3e",
+        "locator": "4.1 Demand and Supply at Work in Labor Markets",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/4-1-demand-and-supply-at-work-in-labor-markets",
+        "boundary": "simplified"
+      },
+      "knowledgeTag": "K2"
+    },
+    {
+      "id": "lead",
+      "nameKey": "staff.lead",
+      "role": "counter",
+      "wagePerShift": 5,
+      "capacityPerShift": 13,
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax Principles of Economics 3e",
+        "locator": "4.1 Demand and Supply at Work in Labor Markets",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/4-1-demand-and-supply-at-work-in-labor-markets",
+        "boundary": "simplified"
+      },
+      "knowledgeTag": "K2"
+    }
+  ]
+}

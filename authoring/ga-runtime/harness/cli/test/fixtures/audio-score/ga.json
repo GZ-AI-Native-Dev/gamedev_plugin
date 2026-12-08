@@ -1,0 +1,10 @@
+{
+  "id": "audio-score-fixture",
+  "title": "Score Probe Fixture",
+  "knowledgeGoal": "Exercise the view-only score across a fishing sequence.",
+  "genre": "fishing",
+  "version": "0.1.0",
+  "entry": "game/index.html",
+  "art": { "line": "code" },
+  "viewport": { "width": 960, "height": 540 }
+}

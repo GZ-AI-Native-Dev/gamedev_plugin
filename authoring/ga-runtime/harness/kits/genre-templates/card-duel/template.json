@@ -1,0 +1,59 @@
+{
+  "id": "card-duel",
+  "family": {
+    "en": "Card duel",
+    "zh-CN": "卡牌对决"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Bench Current",
+        "zh-CN": "电桥对决"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "heatline",
+      "title": {
+        "en": "Heatline",
+        "zh-CN": "一线温差"
+      },
+      "stylePack": "ink-and-paper"
+    },
+    {
+      "id": "spring-fair",
+      "title": {
+        "en": "Spring Fair",
+        "zh-CN": "弹簧擂台"
+      },
+      "stylePack": "bold-comic"
+    }
+  ],
+  "readme": [
+    "Card duel (`card-duel`)",
+    "**Bench Current**, Flat Vector. Sequence two connections to hit a shared target and outscore the rival bench.",
+    "**Heatline**, Ink & Paper. **Spring Fair**, Bold Comic."
+  ],
+  "perf": {
+    "laptop": [
+      1350,
+      1900,
+      1800,
+      600,
+      2500
+    ],
+    "phone": [
+      2100,
+      1250,
+      1200,
+      450,
+      1600
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "cardDuelFiles"
+  }
+}

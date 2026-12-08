@@ -1,0 +1,5 @@
+{
+  "id": "audio-lake",
+  "entry": "game/index.html",
+  "viewport": { "width": 960, "height": 540 }
+}

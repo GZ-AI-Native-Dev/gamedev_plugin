@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "redstone-gate",
+  "gameId": "minecraft",
+  "edition": "java",
+  "stage": "candidate",
+  "objectiveTags": {
+    "en": ["logic gate", "boolean logic", "digital circuit", "truth table"],
+    "zh-CN": ["逻辑门", "布尔逻辑", "数字电路", "真值表"]
+  },
+  "aliases": {
+    "en": ["digital logic", "circuits", "electronics", "redstone", "and gate", "not gate", "computer basics"],
+    "zh-CN": ["电路", "数字逻辑", "红石", "与门", "非门", "计算机原理", "门电路"]
+  },
+  "actions": {
+    "en": ["wire switches to a door with redstone", "let the tester flip every switch combination"],
+    "zh-CN": ["用红石把开关接到门上", "让测试台拨遍每一种开关组合"]
+  },
+  "card": {
+    "en": {
+      "title": "Redstone Gate",
+      "objective": "Wire switches so the output turns on in exactly the cases the brief asks for.",
+      "role": "Redstone engineer in a test lab (single player, creative)",
+      "firstAction": "Read the brief on the wall, wire the levers to the door, then press the TEST button.",
+      "success": "The tester flips every switch combination and the door matches the brief in all of them.",
+      "replay": "The next lab adds a third switch and a different rule, so the same wiring fails.",
+      "feedback": "A truth table in chat that marks each combination where the output was wrong",
+      "minutes": 15
+    },
+    "zh-CN": {
+      "title": "红石门",
+      "objective": "接好开关，让输出只在要求的情况下通电。",
+      "role": "测试实验室里的红石工程师（单人，创造模式）",
+      "firstAction": "看墙上的要求，把拉杆接到门上，然后按「测试」按钮。",
+      "success": "测试台把所有开关组合拨一遍，每一种组合下门的状态都符合要求。",
+      "replay": "下一间实验室多一个开关、换一条规则，原来的接法会出错。",
+      "feedback": "聊天栏里的真值表，标出输出错误的每一种组合",
+      "minutes": 15
+    }
+  },
+  "parameters": {
+    "rounds": {
+      "type": "array", "minItems": 1, "maxItems": 4,
+      "items": {
+        "inputs": { "type": "integer", "min": 2, "max": 3 },
+        "truth": { "type": "string", "pattern": "^[01]{4}([01]{4})?$" },
+        "output": { "type": "enum", "values": ["door", "lamp"] },
+        "brief": { "type": "enum", "values": ["door-and", "door-or", "door-xor", "greenhouse-alarm", "majority", "custom"] }
+      }
+    }
+  },
+  "defaults": {
+    "rounds": [
+      { "inputs": 2, "truth": "0001", "output": "door", "brief": "door-and" },
+      { "inputs": 3, "truth": "01110000", "output": "lamp", "brief": "greenhouse-alarm" }
+    ]
+  },
+  "bindings": [
+    { "ruleId": "K1", "action": "Wire both levers into the door circuit", "stateChange": "Door power for each lever combination",
+      "feedback": "Tester truth table for all four combinations", "counterexample": "Wiring the levers side by side opens the door when only one lever is on" },
+    { "ruleId": "K2", "action": "Add a redstone torch to invert a signal", "stateChange": "Output turns off when the inverted input is on",
+      "feedback": "Rows with the heater on must stay dark", "counterexample": "Leaving out the inverter rings the alarm while the heater is running" }
+  ]
+}

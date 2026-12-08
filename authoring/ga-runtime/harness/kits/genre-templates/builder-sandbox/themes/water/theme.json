@@ -1,0 +1,47 @@
+{
+  "id": "park-water",
+  "world": "water",
+  "pack": "flat-vector",
+  "locales": {
+    "en": {
+      "title": "Water the Park",
+      "names": [
+        "Tank",
+        "Garden"
+      ],
+      "objects": [
+        "Pipe",
+        "Wide pipe"
+      ],
+      "goal": "Bring water to {target} gardens.",
+      "first": "Lay pipe at the middle joint.",
+      "confirm": "First pipe laid.",
+      "next": "Use wide pipe on the red joint.",
+      "tip": "Wide pipes lose less pressure on long runs."
+    },
+    "zh-CN": {
+      "title": "公园灌溉",
+      "names": [
+        "水箱",
+        "花圃"
+      ],
+      "objects": [
+        "细管",
+        "粗管"
+      ],
+      "goal": "给 {target} 处花圃送水。",
+      "first": "在中间接点铺管。",
+      "confirm": "第一段水管铺好了。",
+      "next": "红色接点要用粗管。",
+      "tip": "长距离用粗管，压降更小。"
+    }
+  },
+  "art": {
+    "symbols": [
+      "─",
+      "═"
+    ],
+    "terrain": "water",
+    "pieces": "pipe"
+  }
+}

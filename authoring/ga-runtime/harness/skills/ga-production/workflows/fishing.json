@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/fishing.md": {
+      "Water and fish behaviour": 18,
+      "Tackle and timing": 16,
+      "Catch and collection": 16
+    }
+  },
+  "data": [
+    {
+      "path": "game/data/bait.json",
+      "minRows": 2,
+      "fields": { "id": "id", "sinkRate": "nonnegative", "scent": "text" },
+      "uniqueBy": "id"
+    },
+    {
+      "path": "game/data/species.json",
+      "minRows": 2,
+      "fields": {
+        "id": "id", "habitats": "nonemptyIds", "seasons": "nonemptyIds",
+        "minDepth": "nonnegative", "maxDepth": "positive", "bait": "nonemptyIds", "fight": "id"
+      },
+      "uniqueBy": "id",
+      "ordered": [["minDepth", "maxDepth"]],
+      "references": [{ "field": "bait", "path": "game/data/bait.json", "target": "id" }]
+    },
+    {
+      "path": "game/data/waters.json",
+      "minRows": 1,
+      "fields": { "id": "id", "habitat": "id", "season": "id", "depth": "positive", "species": "nonemptyIds" },
+      "uniqueBy": "id",
+      "references": [{ "field": "species", "path": "game/data/species.json", "target": "id" }]
+    },
+    {
+      "path": "design/catch-cases.json",
+      "minRows": 3,
+      "fields": {
+        "seed": "integer", "water": "id", "bait": "id", "depth": "nonnegative",
+        "result": ["landed", "missed", "line-broken"]
+      },
+      "covers": { "result": ["landed", "missed", "line-broken"] },
+      "references": [
+        { "field": "water", "path": "game/data/waters.json", "target": "id" },
+        { "field": "bait", "path": "game/data/bait.json", "target": "id" }
+      ]
+    }
+  ],
+  "files": []
+}

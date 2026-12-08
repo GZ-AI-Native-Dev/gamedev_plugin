@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "sessionMinutes": 2,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "Check the signed record before letting the call through."
+      ],
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K8",
+        "K9"
+      ],
+      "goal": "Compare incoming statements with a signed record, intervene on the right ground in time, and let matching statements stand."
+    },
+    {
+      "id": "rush",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5",
+        "K8",
+        "K9"
+      ],
+      "goal": "Compare incoming statements with a signed record, intervene on the right ground in time, and let matching statements stand."
+    },
+    {
+      "id": "closing",
+      "kind": "practise",
+      "intendedDifficulty": 4,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5",
+        "K6",
+        "K7",
+        "K8",
+        "K9",
+        "K10"
+      ],
+      "goal": "Compare incoming statements with a signed record, intervene on the right ground in time, and let matching statements stand."
+    },
+    {
+      "id": "end",
+      "kind": "rest",
+      "intendedDifficulty": 1,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5",
+        "K6",
+        "K7",
+        "K8",
+        "K9",
+        "K10"
+      ],
+      "goal": "Compare incoming statements with a signed record, intervene on the right ground in time, and let matching statements stand."
+    }
+  ],
+  "turnPressure": {
+    "turnPath": [
+      "calls",
+      "length"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 6,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 12,
+        "intendedDifficulty": 4
+      }
+    ]
+  }
+}

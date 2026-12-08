@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "dependsOn": [],
+      "statement": "A marked output has continuity to exactly the input carried through the connected plug sequence.",
+      "misconception": "Any complete chain of plugs works, even when a crossing sends a different input to a marked socket.",
+      "sourceId": "fixture-wire-map",
+      "section": "Probe acceptance and isolated continuity",
+      "source": "Three-wire test fixture, rev. 1.0. See the crossed-wires measurements in the registered instrument source.",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "Idealized three-wire signal identity. Electrical load, isolation failure, twist and interference are outside the model.",
+      "verification": "Compare straight and crossed connectors at a required pin, and flip one marked input while replaying the same complete arrangement."
+    }
+  ]
+}

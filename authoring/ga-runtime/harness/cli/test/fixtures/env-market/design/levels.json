@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "delivery",
+      "title": "First delivery",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "delivery size",
+        "shelf price"
+      ],
+      "rules": [
+        "K1",
+        "K2"
+      ],
+      "goal": "Fill the shelf and open the till."
+    },
+    {
+      "id": "turnover",
+      "title": "Market weekdays",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "K2"
+      ],
+      "goal": "Fund the next delivery from sales."
+    },
+    {
+      "id": "weekend",
+      "title": "Second week",
+      "kind": "test",
+      "intendedDifficulty": 4,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "K2"
+      ],
+      "goal": "Close with a profit after the final rent."
+    }
+  ]
+}

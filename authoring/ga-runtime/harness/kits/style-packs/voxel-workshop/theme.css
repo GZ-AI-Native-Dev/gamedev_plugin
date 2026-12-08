@@ -1,0 +1,3 @@
+.ga-hud, .ga-panel, .ga-card, .ga-menu { border-block-end-width: calc(var(--ga-border) * 2); }
+.ga-dialogue, .ga-tooltip { border-inline-start-color: var(--ga-accent); }
+.ga-toast { box-shadow: var(--ga-shadow); }

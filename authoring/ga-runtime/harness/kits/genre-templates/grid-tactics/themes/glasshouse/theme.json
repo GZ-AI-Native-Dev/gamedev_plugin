@@ -1,0 +1,40 @@
+{
+  "id": "glasshouse-fix",
+  "world": "Greenhouse surveying",
+  "pack": "cozy-pixel",
+  "art": {
+    "site": "glasshouse"
+  },
+  "locales": {
+    "en": {
+      "title": "Glasshouse Fix",
+      "site": "Nursery survey",
+      "marker": "Row marker",
+      "record": "Map this marker",
+      "goal": "Map {target} row markers before closing.",
+      "first": "Move A onto the marked tile.",
+      "confirm": "A has reached its stand.",
+      "next": "Move B to the lower stand.",
+      "openingDone": "Tap the row marker to map it.",
+      "win": "Rows mapped",
+      "loss": "Rows left unmapped",
+      "surveyWon": "The nursery has its new layout.",
+      "surveyMiss": "The glasshouse has closed."
+    },
+    "zh-CN": {
+      "title": "温室双测",
+      "site": "苗圃测绘",
+      "marker": "苗床标记",
+      "record": "记录标记",
+      "goal": "闭馆前测定 {target} 个苗床标记。",
+      "first": "将 A 车移到标记格。",
+      "confirm": "A 车已抵达测站。",
+      "next": "将 B 车移到底部测站。",
+      "openingDone": "点击苗床标记完成测定。",
+      "win": "苗床测绘完成",
+      "loss": "苗床尚未测完",
+      "surveyWon": "苗圃的新布局图已绘成。",
+      "surveyMiss": "温室已关门。"
+    }
+  }
+}

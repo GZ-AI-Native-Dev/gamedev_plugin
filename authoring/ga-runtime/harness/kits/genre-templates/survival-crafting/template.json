@@ -1,0 +1,67 @@
+{
+  "id": "survival-crafting",
+  "family": {
+    "en": "Survival crafting",
+    "zh-CN": "生存制作"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Frost Relay",
+        "zh-CN": "松岭守夜"
+      },
+      "stylePack": "textured-wash"
+    },
+    {
+      "id": "quarry",
+      "title": {
+        "en": "Slate Night",
+        "zh-CN": "石场寒夜"
+      },
+      "stylePack": "monochrome-dither"
+    },
+    {
+      "id": "salt-flat",
+      "title": {
+        "en": "Salt Watch",
+        "zh-CN": "盐原守夜"
+      },
+      "stylePack": "flat-vector"
+    }
+  ],
+  "readme": [
+    "Survival crafting (`survival-crafting`)",
+    "**Frost Relay**, Textured Wash. Gather materials and keep a windward camp warm for six nights.",
+    "**Slate Night** (`quarry`), Monochrome Dither. **Salt Watch** (`salt-flat`), Flat Vector."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      128,
+      110,
+      192,
+      128
+    ],
+    "phone": [
+      2400,
+      128,
+      110,
+      192,
+      128
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "survivalFiles",
+    "args": [
+      "root",
+      "config",
+      "theme",
+      "options",
+      "styleFiles",
+      "dependencies"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+html { color: #241a16; background: #fcf1d9; font: 18px / 1.4 system-ui; }
+main { display: grid; justify-items: start; gap: 1rem; padding: 1rem; }
+h1, p, output { margin: 0; }
+button { min-width: 48px; min-height: 48px; color: #fff; background: #4b362d; font: inherit; }
+button:focus-visible { outline: 3px solid #4b362d; outline-offset: 3px; }
+aside { position: relative; }
+aside p { position: absolute; inset: .8rem; }

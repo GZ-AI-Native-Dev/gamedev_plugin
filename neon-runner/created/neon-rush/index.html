@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050817">
+  <meta name="description" content="Neon Rush is an original three-lane city runner.">
+  <title>Neon Rush</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141a33'/%3E%3Cpath d='M7 25V7l18 18V7' fill='none' stroke='%234cf5ff' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./assets/three.min.js" defer></script>
+  <script src="./assets/scene.js" defer></script>
+  <script src="./game.js" defer></script>
+</head>
+<body>
+<div id="gameShell" data-ga-world data-ga-art-stage class="game-shell" data-dsh-renderer-required="webgl" data-dsh-game-state="ready" data-dsh-progress="0">
+  <canvas id="game" aria-label="Neon Rush 3D runner game scene"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <div id="hud" data-ga-hud class="hud is-hidden" aria-live="polite">
+    <div class="hud-row">
+      <div class="hud-stat hud-score">
+        <span class="hud-label">Score</span>
+        <span class="score-line"><span id="multiplier" aria-label="Score multiplier">×1</span><strong id="scoreValue">0</strong></span>
+      </div>
+      <div class="hud-right">
+        <div class="hud-stat hud-coins">
+          <span class="coin-dot" aria-hidden="true"></span>
+          <strong id="coinValue">0</strong>
+        </div>
+        <button id="soundBtn" class="icon-btn" type="button" aria-label="Mute sound">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="sound-wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>
+        </button>
+        <button id="pauseBtn" data-dsh-action="pause" class="icon-btn pause-btn" type="button" aria-label="Pause game">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.4"/><rect x="14" y="5" width="4" height="14" rx="1.4"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="hud-row hud-bottom">
+      <div class="speed-wrap">
+        <span class="hud-label">Speed</span>
+        <div class="speed-track"><span id="speedFill" class="speed-fill"></span></div>
+      </div>
+      <div class="hud-bottom-right">
+        <div id="streakChip" class="streak-chip is-hidden" role="status">Near miss <b id="streakValue">×1</b></div>
+        <div id="bestChip" class="best-chip">Best <b id="hudBest">0</b></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="startScreen" class="screen start-screen">
+    <div class="screen-panel start-panel">
+      <p class="eyebrow eyebrow-left">Three lanes · one city · no brakes</p>
+      <div class="logo" aria-label="Neon Rush">
+        <span class="logo-neon">NEON</span><span class="logo-rush">RUSH</span>
+      </div>
+      <p class="tagline">Dodge the trains, grab the coins, and stay on the rails as the city speeds up.</p>
+      <div class="start-best">
+        <span>Personal best</span>
+        <strong id="menuBest">0</strong>
+      </div>
+      <button id="playBtn" data-ga-action="start" data-dsh-action="start" class="btn btn-primary btn-play" type="button">
+        <span class="play-tri" aria-hidden="true"></span>
+        <span>START RUN</span>
+      </button>
+      <p class="start-hint">Press <kbd>Enter</kbd> or <kbd>Space</kbd> to start</p>
+      <div class="how-to">
+        <div class="how-card">
+          <span class="how-icon" aria-hidden="true">⇄</span>
+          <div><b>Change lane</b><small>Swipe or ← →</small></div>
+        </div>
+        <div class="how-card">
+          <span class="how-icon" aria-hidden="true">↑</span>
+          <div><b>Jump</b><small>Swipe up or Space</small></div>
+        </div>
+        <div class="how-card">
+          <span class="how-icon" aria-hidden="true">↓</span>
+          <div><b>Slide</b><small>Swipe down or S</small></div>
+        </div>
+        <div class="how-card">
+          <span class="how-icon" aria-hidden="true">❚❚</span>
+          <div><b>Pause</b><small>P or the top button</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="pauseScreen" class="screen pause-screen is-hidden">
+    <div class="screen-panel compact-panel">
+      <h2 class="screen-title">Paused</h2>
+      <div class="run-stats">
+        <div><span>Score</span><strong id="pauseScore">0</strong></div>
+        <div><span>Coins</span><strong id="pauseCoins">0</strong></div>
+        <div><span>Best</span><strong id="pauseBest">0</strong></div>
+      </div>
+      <button id="resumeBtn" data-ga-action="resume" class="btn btn-primary" type="button">RESUME RUN</button>
+      <div class="btn-row">
+        <button id="pauseRestartBtn" data-dsh-action="restart" class="btn btn-ghost" type="button">Restart</button>
+        <button id="pauseHomeBtn" class="btn btn-ghost" type="button">Home</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="overScreen" class="screen over-screen is-hidden">
+    <div class="screen-panel compact-panel">
+      <p class="eyebrow" id="overEyebrow">Run complete</p>
+      <h2 class="screen-title" id="overTitle">City wins this round</h2>
+      <div class="over-score">
+        <span>Score</span>
+        <strong id="overScore">0</strong>
+      </div>
+      <div class="run-stats run-stats-4">
+        <div><span>Coins</span><strong id="overCoins">0</strong></div>
+        <div><span>Distance</span><strong id="overDistance">0 m</strong></div>
+        <div><span>Near misses</span><strong id="overNear">0</strong></div>
+        <div><span>Best</span><strong id="overBest">0</strong></div>
+      </div>
+      <div id="newBest" class="new-best is-hidden">★ New personal best! ★</div>
+      <button id="restartBtn" data-ga-ui="restart" data-dsh-action="restart" class="btn btn-primary" type="button">
+        <span class="restart-arrow" aria-hidden="true">↻</span> RUN AGAIN
+      </button>
+      <button id="homeBtn" class="btn btn-ghost btn-full" type="button">Back to start</button>
+    </div>
+  </div>
+
+  <div id="touchControls" class="touch-controls is-hidden" aria-label="Touch controls">
+    <button class="touch-btn touch-left" type="button" data-action="left" data-ga-action="left" data-dsh-action="primary" aria-label="Move left">◀</button>
+    <div class="touch-stack">
+      <button class="touch-btn touch-jump" type="button" data-action="jump" data-ga-action="jump" aria-label="Jump">▲<span>Jump</span></button>
+      <button class="touch-btn touch-slide" type="button" data-action="slide" data-ga-action="slide" aria-label="Slide">▼<span>Slide</span></button>
+    </div>
+    <button class="touch-btn touch-right" type="button" data-action="right" data-ga-action="right" aria-label="Move right">▶</button>
+  </div>
+
+  <div id="toast" class="toast is-hidden" role="status"></div>
+  <div id="rotateHint" class="rotate-hint is-hidden">Turn your phone upright for the full run</div>
+</div>
+</body>
+</html>

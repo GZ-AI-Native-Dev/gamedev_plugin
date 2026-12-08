@@ -1,0 +1,58 @@
+{
+  "id": "observatory-hush",
+  "world": "Mountain observatory listening dome",
+  "pack": "cozy-pixel",
+  "art": {
+    "scene": "observatory",
+    "instrument": "baffle",
+    "signal": "lamp",
+    "texture": "pixel",
+    "camera": "Pixel cutaway of a listening dome beneath a mountain sky."
+  },
+  "locales": {
+    "en": {
+      "title": "Observatory Hush",
+      "site": "High dome",
+      "goal": "Bring dome echo into its target band by handover. Keep the array working and the crew on side.",
+      "reading": "Dome echo",
+      "strain": "Array strain",
+      "instrument": "Baffle setting",
+      "first": "Raise the baffles by +0.25.",
+      "confirm": "Baffle order queued. The echo will fade in stages.",
+      "next": "Flash “Increase next” to the crew.",
+      "openingDone": "Signal seen. The crew is expecting an increase.",
+      "news": {
+        "open": "The dome is carrying a long echo.",
+        "quiet": "The listening crew reports a steady background.",
+        "ring": "A door slam is ringing through the dome.",
+        "after-ring": "The last rings are still travelling.",
+        "cross-talk": "The lower array has added a competing signal.",
+        "second-array": "A second array has come online.",
+        "catwalk-ring": "A dropped tool rang against the catwalk.",
+        "quiet-dome": "The background has suddenly gone quiet."
+      }
+    },
+    "zh-CN": {
+      "title": "观星台静音班",
+      "site": "高山听音穹顶",
+      "goal": "交班时把穹顶回声压进目标区间，同时控制阵列负荷，守住班组信任。",
+      "reading": "穹顶回声",
+      "strain": "阵列负荷",
+      "instrument": "消声板档位",
+      "first": "把消声板调高 +0.25。",
+      "confirm": "消声板指令已入队，回声会分批变弱。",
+      "next": "闪灯传达「下班调高」。",
+      "openingDone": "班组看到了灯，预计下班调高。",
+      "news": {
+        "open": "穹顶里的回声拖得很长。",
+        "quiet": "听音班组报告背景声平稳。",
+        "ring": "关门声在穹顶里来回反射。",
+        "after-ring": "最后几道回声仍在传播。",
+        "cross-talk": "低处阵列传来干扰信号。",
+        "second-array": "第二套阵列已经启动。",
+        "catwalk-ring": "掉落的工具撞响了走道。",
+        "quiet-dome": "背景突然安静下来。"
+      }
+    }
+  }
+}

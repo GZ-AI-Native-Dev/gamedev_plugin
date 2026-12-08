@@ -1,0 +1,36 @@
+{
+  "id": "clock-seats",
+  "title": "Clock and seats test",
+  "genre": "protocol test",
+  "knowledgeGoal": "Submit an input at a simulation tick.",
+  "entry": "game/index.html",
+  "version": "1",
+  "env": {
+    "version": 2,
+    "clock": { "tickHz": 8, "maxTicks": 4 },
+    "seats": { "mode": "simultaneous", "ids": ["left", "right"] },
+    "observationSpace": {
+      "type": "object",
+      "properties": { "count": { "type": "integer" }, "ticks": { "type": "integer" } }
+    },
+    "actionSpace": {
+      "send": {
+        "params": {
+          "type": "object",
+          "properties": {
+            "chips": { "type": "array", "minItems": 2, "maxItems": 3, "items": { "type": "integer", "minimum": 1, "maximum": 3 } },
+            "word": { "type": "string", "minLength": 2, "maxLength": 4 }
+          }
+        }
+      },
+      "wait": {}
+    },
+    "tasks": {
+      "difficulties": [0, 1, 2],
+      "defaultDifficulty": 0,
+      "scenarios": ["symmetric", "asymmetric"],
+      "splits": { "train": { "from": 11, "to": 20 }, "heldout": { "from": 21, "to": 30 } }
+    },
+    "capabilities": [{ "id": "tick-input", "description": "Time input." }]
+  }
+}

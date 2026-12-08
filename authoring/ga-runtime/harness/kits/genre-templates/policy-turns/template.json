@@ -1,0 +1,59 @@
+{
+  "id": "policy-turns",
+  "family": {
+    "en": "Turn-based policy management",
+    "zh-CN": "回合制政策管理"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Orchard Airworks",
+        "zh-CN": "果园风房"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "kiln",
+      "title": {
+        "en": "Kiln Relay",
+        "zh-CN": "窑火接力"
+      },
+      "stylePack": "ink-and-paper"
+    },
+    {
+      "id": "observatory",
+      "title": {
+        "en": "Observatory Hush",
+        "zh-CN": "观星台静音班"
+      },
+      "stylePack": "cozy-pixel"
+    }
+  ],
+  "readme": [
+    "Turn-based policy management (`policy-turns`)",
+    "**Orchard Airworks**, Flat Vector. Queue ventilation orders and guide the crew toward a stable handover.",
+    "**Kiln Relay**, Ink & Paper. **Observatory Hush**, Cozy Pixel."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      400,
+      370,
+      200,
+      550
+    ],
+    "phone": [
+      2400,
+      280,
+      255,
+      160,
+      350
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "policyFiles"
+  }
+}

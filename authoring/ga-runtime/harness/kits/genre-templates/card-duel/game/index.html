@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="graybox.css" data-ga-graybox>
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="tutorial.css">
+  <link rel="stylesheet" href="scene.css">
+</head>
+<body>
+  <main id="stage" data-ga-world data-ga-art-stage>
+    <canvas id="hall-canvas" aria-hidden="true"></canvas>
+    <div id="table">
+      <header id="mast">
+        <div class="nameplate">
+          <p data-ga-copy="subtitle"></p>
+          <h1 data-ga-copy="title"></h1>
+        </div>
+        <div id="settings" data-ga-hud>
+          <button type="button" class="ga-button setting" data-ga-locale-switch id="locale"></button>
+          <button type="button" class="ga-button setting" id="sound"></button>
+          <button type="button" class="ga-button setting" id="pause"></button>
+        </div>
+      </header>
+      <section id="arena">
+        <header id="referee">
+          <p id="heat" data-ga-hud="critical"></p>
+          <p class="goal" data-ga-goal></p>
+          <div id="target-ticket">
+            <span id="target-label"></span>
+            <strong id="target-value"></strong>
+          </div>
+          <p id="next-target"></p>
+        </header>
+        <div id="benches">
+          <section class="bench own" aria-labelledby="own-name">
+            <header class="bench-header">
+              <div><h2 id="own-name"></h2><p class="bench-detail" id="own-detail"></p></div>
+              <strong class="bench-score" id="own-score"></strong>
+            </header>
+            <div class="rig">
+              <canvas id="own-canvas" aria-hidden="true"></canvas>
+              <p class="reading" id="own-reading"></p>
+            </div>
+            <p class="bench-foot" id="own-preview"></p>
+          </section>
+          <section class="bench rival" aria-labelledby="rival-name">
+            <header class="bench-header">
+              <div><h2 id="rival-name"></h2><p class="bench-detail" id="rival-detail"></p></div>
+              <strong class="bench-score" id="rival-score"></strong>
+            </header>
+            <div class="rig">
+              <canvas id="rival-canvas" aria-hidden="true"></canvas>
+              <p class="reading" id="rival-reading"></p>
+            </div>
+            <p class="bench-foot" id="rival-preview"></p>
+          </section>
+        </div>
+        <div class="readback">
+          <p id="feedback" data-ga-feedback aria-live="polite"></p>
+          <p id="tolerance"></p>
+        </div>
+      </section>
+      <section id="rack" aria-labelledby="hand-title">
+        <header id="rack-header">
+          <h2 id="hand-title"></h2>
+          <p id="piles"></p>
+          <p id="work"></p>
+        </header>
+        <div id="hand"></div>
+        <div id="commit">
+          <button class="ga-button" data-ga-action="lock" data-ga-world-object="lock" type="button" id="lock"></button>
+        </div>
+      </section>
+    </div>
+    <section id="end" class="ga-menu" role="dialog" aria-modal="true" aria-labelledby="result-title" hidden>
+      <canvas id="result-art" aria-hidden="true"></canvas>
+      <h2 id="result-title"></h2>
+      <p data-ga-cause></p>
+      <div id="tally"><span></span><span></span></div>
+      <p id="tie-errors" hidden></p>
+      <button type="button" class="ga-button" data-primary data-ga-ui="restart" id="restart"></button>
+    </section>
+    <section id="menu" class="ga-menu" role="dialog" aria-modal="true" aria-labelledby="menu-title" hidden>
+      <h2 id="menu-title"></h2>
+      <button type="button" class="ga-button" data-primary id="resume"></button>
+      <button type="button" class="ga-button" id="reset"></button>
+    </section>
+  </main>
+  <script src="ga-kernel.js"></script>
+  <script src="rules.js"></script>
+  <script type="module" src="shell.js"></script>
+</body>
+</html>

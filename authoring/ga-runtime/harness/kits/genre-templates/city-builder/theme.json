@@ -1,0 +1,29 @@
+{
+  "id": "rainline-borough",
+  "world": "Inland neighbourhood planning and stormwater",
+  "pack": "flat-vector",
+  "art": {
+    "water": "#588b94",
+    "road": "#e0bd83",
+    "roof": "#9d503b",
+    "secondRoof": "#c87749",
+    "lamp": "#ffcb66",
+    "trees": "grove"
+  },
+  "locales": {
+    "en": {
+      "title": "Rainline Borough",
+      "subtitle": "A town on two roads.",
+      "first": "Tap Low road to connect this lot.",
+      "confirm": "The low road is in.",
+      "next": "Zone homes beside the road."
+    },
+    "zh-CN": {
+      "title": "雨线小镇",
+      "subtitle": "两条路，一座镇。",
+      "first": "点低地路，接通这块地。",
+      "confirm": "低地路接通了。",
+      "next": "沿路划出住宅区。"
+    }
+  }
+}

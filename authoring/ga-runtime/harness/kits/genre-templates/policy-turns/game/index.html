@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="graybox.css" data-ga-graybox>
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="tutorial.css">
+  <link rel="stylesheet" href="scene.css">
+  <title>Orchard Airworks</title>
+</head>
+<body>
+  <main id="stage" data-ga-world data-ga-art-stage>
+    <div id="station">
+      <header id="mast">
+        <div class="mast-copy">
+          <h1 data-ga-copy="title"></h1>
+          <p class="goal" data-ga-goal></p>
+        </div>
+        <div id="settings" data-ga-hud>
+          <button type="button" class="ga-button setting" data-ga-locale-switch id="locale"></button>
+          <button type="button" class="ga-button setting" id="sound"></button>
+          <button type="button" class="ga-button setting" id="pause"></button>
+        </div>
+      </header>
+
+      <div id="workspace">
+        <figure id="site">
+          <canvas id="scape" aria-hidden="true"></canvas>
+          <figcaption><strong id="site-name"></strong><span id="period"></span></figcaption>
+          <div id="bulletin" aria-live="polite"><span id="notice"></span><strong id="incident"></strong></div>
+        </figure>
+        <section id="board" data-ga-hud="critical">
+          <div id="readouts">
+            <div class="gauge" id="heat"></div>
+            <div class="gauge" id="load"></div>
+            <div class="gauge" id="trust"></div>
+          </div>
+          <div id="outlook">
+            <div id="trend-row">
+              <strong id="forecast-title"></strong><span id="forecast-values"></span>
+            </div>
+            <canvas id="trend" aria-hidden="true"></canvas>
+            <p id="forecast-hint"></p>
+          </div>
+        </section>
+      </div>
+
+      <section id="console">
+        <div id="console-head">
+          <p id="instruction"></p>
+          <div id="instrument"><span id="instrument-name"></span><strong id="instrument-value"></strong></div>
+          <p id="feedback" data-ga-feedback aria-live="polite"></p>
+        </div>
+        <div id="objects"></div>
+        <div id="queue">
+          <p id="queue-title"></p>
+          <div id="orders"></div>
+          <p id="promise"></p>
+        </div>
+      </section>
+    </div>
+
+    <section id="end" class="ga-menu" aria-labelledby="result-title" hidden>
+      <div class="seal" aria-hidden="true"></div>
+      <h2 id="result-title"></h2>
+      <p data-ga-cause></p>
+      <p class="recap"></p>
+      <div id="tally"></div>
+      <button type="button" class="ga-button" data-primary data-ga-ui="restart" id="restart"></button>
+    </section>
+    <section id="menu" class="ga-menu" aria-labelledby="pause-title" hidden>
+      <h2 id="pause-title"></h2>
+      <button type="button" class="ga-button" id="resume"></button>
+      <button type="button" class="ga-button" id="reset"></button>
+    </section>
+  </main>
+  <script src="ga-kernel.js"></script>
+  <script src="rules.js"></script>
+  <script type="module" src="shell.js"></script>
+</body>
+</html>

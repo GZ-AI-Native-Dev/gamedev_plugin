@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "goal": "Before spending capacity, find the stage that limits flow and spend there.",
+  "player": "Someone who has heard of supply chains but has not had to choose where a limited budget goes.",
+  "rules": [
+    {
+      "id": "K1",
+      "statement": "A line delivers no faster than its slowest stage. Capacity added to any other stage turns into a queue, not output.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "boundaryNote": "Steady flow, fixed per-step capacities, no breakdowns or variability.",
+      "misconception": "More vehicles always means more deliveries.",
+      "source": "Eliyahu M. Goldratt and Jeff Cox, The Goal (North River Press, 1984); Theory of Constraints, focusing steps 1-3.",
+      "dependsOn": [],
+      "mechanic": "Each second the wall regrows one ore per vein; Create drills and belts at the motor's speed carry it; the dock removes one item per bay from a one-slot barrel, so a slow dock backs up the belt."
+    },
+    {
+      "id": "K2",
+      "statement": "Once the limiting stage is lifted, another stage becomes the limit, so the next unit of budget belongs somewhere else.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "misconception": "The fix that worked once keeps working if you buy more of it.",
+      "source": "Eliyahu M. Goldratt and Jeff Cox, The Goal (North River Press, 1984); Theory of Constraints, focusing step 5.",
+      "dependsOn": [
+        "K1"
+      ]
+    }
+  ]
+}

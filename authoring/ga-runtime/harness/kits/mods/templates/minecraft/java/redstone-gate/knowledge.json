@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "goal": "Turn a plain-language condition into a circuit and check it against every input combination.",
+  "player": "Someone who can place redstone but has not designed a logic circuit.",
+  "rules": [
+    {
+      "id": "K1",
+      "statement": "An AND output is on only when every input is on; an OR output is on when any input is on. A truth table lists the output for every input combination.",
+      "kind": "skill",
+      "boundary": "exact",
+      "misconception": "Joining two switches with wire makes both of them necessary.",
+      "source": "Charles Petzold, Code: The Hidden Language of Computer Hardware and Software (2nd ed., 2022), chapters on logic gates.",
+      "dependsOn": [],
+      "mechanic": "Redstone dust joined from two powered sources acts as OR. AND needs inverted inputs and an inverted result (torches)."
+    },
+    {
+      "id": "K2",
+      "statement": "A NOT gate inverts its input, so (A OR B) AND NOT C needs an inverter on C before the AND.",
+      "kind": "skill",
+      "boundary": "exact",
+      "misconception": "A switch that should block the output can just be left unwired.",
+      "source": "Charles Petzold, Code (2nd ed., 2022); Minecraft Wiki, Redstone circuits/Logic (Java Edition 1.21).",
+      "dependsOn": ["K1"]
+    }
+  ]
+}

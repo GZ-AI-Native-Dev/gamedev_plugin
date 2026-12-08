@@ -1,0 +1,23 @@
+{
+  "id": "envw-shape",
+  "title": "Difficulty shape fixture",
+  "knowledgeGoal": "Close a test latch.",
+  "genre": "gate fixture",
+  "entry": "game/index.html",
+  "version": "1",
+  "playtest": { "maxSteps": 3 },
+  "env": {
+    "version": 1,
+    "observationSpace": {
+      "type": "object",
+      "properties": { "threshold": { "type": "number" }, "remaining": { "type": "integer" } }
+    },
+    "actionSpace": { "close": { "params": { "type": "object", "properties": { "latch": { "enum": ["flush"] } } } } },
+    "tasks": {
+      "difficulties": [2, 0, 1],
+      "defaultDifficulty": 1,
+      "splits": { "train": { "from": 100000, "to": 199999 }, "heldout": { "from": 400000, "to": 499999 } }
+    },
+    "capabilities": [{ "id": "closure", "description": "Close a latch", "eval": { "split": "heldout" } }]
+  }
+}

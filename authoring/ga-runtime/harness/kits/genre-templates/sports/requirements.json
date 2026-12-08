@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "frozen": true,
+  "ruleSources": [
+    {
+      "id": "curling-rules",
+      "publisher": "World Curling",
+      "url": "https://worldcurling.org/wp-content/uploads/2026/10/Rules-of-Curling-2026.pdf",
+      "version": "1 September 2026",
+      "scope": "public",
+      "summary": "Sheet geometry, in-play boundaries, delivery order, scoring, and extra ends."
+    },
+    {
+      "id": "curling-overview",
+      "publisher": "World Curling",
+      "url": "https://worldcurling.org/about/curling/",
+      "version": "Accessed 2026-12-03",
+      "scope": "public",
+      "summary": "Guard, draw and takeout intent, sweeping effect and hammer rotation."
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "source": "template",
+      "text": "The centre draw at the hack starts the guided delivery.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "draw-center"
+        ],
+        "expect": "st === 'playing' && s.mode === 'brush' && s.selected.id === 'draw-center'"
+      }
+    },
+    {
+      "id": "R2",
+      "source": "domain",
+      "text": "Sweeping the first draw spends two energy and brings the rock near the button.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "draw-center",
+          "sweep-hard"
+        ],
+        "expect": "s.energy < 4 && s.lastShots[0].rock.y > -20 && s.lastShots[0].rock.y < 20"
+      }
+    },
+    {
+      "id": "R3",
+      "source": "template",
+      "text": "Finish and retry a short match on desktop or phone.",
+      "check": {
+        "kind": "play"
+      }
+    },
+    {
+      "id": "R4",
+      "source": "template",
+      "text": "The prompted first action is visible in place in both declared languages.",
+      "check": {
+        "kind": "visual"
+      }
+    }
+  ]
+}

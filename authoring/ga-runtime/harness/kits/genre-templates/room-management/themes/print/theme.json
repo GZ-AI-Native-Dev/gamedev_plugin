@@ -1,0 +1,60 @@
+{
+  "id": "print-shop",
+  "world": "print",
+  "pack": "ink-and-paper",
+  "locales": {
+    "en": {
+      "title": "Print Shop",
+      "names": [
+        "Lin",
+        "Ari",
+        "Jo"
+      ],
+      "objects": [
+        "Set screen",
+        "Pull ink",
+        "Dry print"
+      ],
+      "goal": "Fill {target} print orders before closing.",
+      "first": "Set the first screen.",
+      "confirm": "The screen is set.",
+      "next": "Pull the ink now."
+    },
+    "zh-CN": {
+      "title": "丝网印刷店",
+      "names": [
+        "小林",
+        "阿梨",
+        "小周"
+      ],
+      "objects": [
+        "装版",
+        "刮墨",
+        "晾干"
+      ],
+      "goal": "关门前完成 {target} 个印单。",
+      "first": "先装第一块网版。",
+      "confirm": "网版装好了。",
+      "next": "接着刮墨。"
+    }
+  },
+  "art": {
+    "symbols": [
+      "▤",
+      "✦",
+      "▥"
+    ],
+    "clothes": [
+      "#854438",
+      "#4c6458",
+      "#a07c42"
+    ],
+    "wall": "#a8b39a",
+    "props": [
+      "screen",
+      "ink",
+      "print"
+    ],
+    "headgear": "hair"
+  }
+}

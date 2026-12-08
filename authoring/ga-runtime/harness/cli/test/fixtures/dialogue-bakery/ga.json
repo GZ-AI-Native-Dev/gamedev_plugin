@@ -1,0 +1,41 @@
+{
+  "id": "dialogue-bakery",
+  "title": "Closing Batch",
+  "domain": "Bakery service",
+  "knowledgeGoal": "Prepare a loaf in order and honor an order ticket before closing.",
+  "genre": "room management",
+  "entry": "game/index.html",
+  "version": "0.1.0",
+  "viewport": { "width": 1280, "height": 800 },
+  "i18n": {
+    "locales": ["zh-CN", "en"], "default": "en",
+    "viewports": { "phone": { "width": 390, "height": 844, "dpr": 3 } }
+  },
+  "env": {
+    "version": 1,
+    "capabilities": [{
+      "id": "remember-handoff",
+      "description": "Sequence work under a deadline and track who holds the order ticket across rooms.",
+      "eval": { "split": "heldout", "metrics": ["success"] }
+    }],
+    "observationSpace": {
+      "type": "object",
+      "properties": {
+        "scene": { "enum": ["bench", "hatch"] },
+        "ticks": { "type": "integer", "minimum": 0 },
+        "mixed": { "type": "boolean" },
+        "ticket": { "enum": ["nell", "mia", "ben"] },
+        "loaf": { "enum": ["none", "nell", "mia"] },
+        "heard": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "actionSpace": {
+      "mix": {}, "try-oven": {}, "bake": {}, "check-nell": {}, "check-mia": {}, "check-ben": {}, "wait": {}
+    },
+    "tasks": {
+      "splits": { "train": { "from": 1001, "to": 1100 }, "heldout": { "from": 2001, "to": 2100 } },
+      "difficulties": [0, 1, 2],
+      "defaultDifficulty": 1
+    }
+  }
+}

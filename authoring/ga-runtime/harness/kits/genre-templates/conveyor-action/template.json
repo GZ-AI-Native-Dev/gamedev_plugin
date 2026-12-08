@@ -1,0 +1,61 @@
+{
+  "id": "conveyor-action",
+  "family": {
+    "en": "Conveyor sorting, realtime threshold sort",
+    "zh-CN": "传送带分拣"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Orchard Apple Sort",
+        "zh-CN": "果园苹果分拣"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "airport",
+      "title": {
+        "en": "Bag Drop Rush",
+        "zh-CN": "行李分拣站"
+      },
+      "stylePack": "bold-comic"
+    },
+    {
+      "id": "cider",
+      "title": {
+        "en": "Cider Apple Sort",
+        "zh-CN": "果酒苹果分拣"
+      },
+      "stylePack": "cozy-pixel"
+    },
+    {
+      "id": "mail",
+      "title": {
+        "en": "Night Mail",
+        "zh-CN": "夜班邮车"
+      },
+      "stylePack": "monochrome-dither"
+    }
+  ],
+  "readme": [
+    "Conveyor sorting, realtime threshold sort (`conveyor-action`)",
+    "Sample theme **Orchard Apple Sort**, Flat Vector. Set the gate by apple diameter before the stripe.",
+    "**Cider Apple Sort**, Cozy Pixel. **Night Mail**, Monochrome Dither (letters by weight band). **Bag Drop Rush**, Bold Comic (bags by weight limit)."
+  ],
+  "perf": null,
+  "materializer": {
+    "module": "../balance-3d/materialize.mjs",
+    "export": "actionFiles",
+    "args": [
+      "family",
+      "root",
+      "config",
+      "theme",
+      "options",
+      "styleFiles",
+      "dependencies"
+    ]
+  }
+}

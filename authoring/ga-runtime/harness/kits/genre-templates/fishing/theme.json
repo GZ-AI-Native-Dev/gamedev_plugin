@@ -1,0 +1,38 @@
+{
+  "id": "redwillow-water",
+  "world": "Redwillow reservoir",
+  "pack": "textured-wash",
+  "art": {
+    "site": "willow",
+    "sky": "#e6a788",
+    "horizon": "#f8ddaf",
+    "far": "#a5a4a3",
+    "near": "#778a75",
+    "water": "#487e78",
+    "deep": "#254e52",
+    "glint": "#ead7a1",
+    "shore": "#485944",
+    "lightLeaf": "#a4a66b",
+    "wood": "#b0794c",
+    "trim": "#734838",
+    "sun": "#fff0bd",
+    "float": "#e76c45",
+    "lamp": "#c7644b"
+  },
+  "locales": {
+    "en": {
+      "title": "Redwillow Water",
+      "site0": "Reed bank",
+      "site1": "Old channel",
+      "cue0": "Insect rings",
+      "cue1": "Deep timber"
+    },
+    "zh-CN": {
+      "title": "红柳水记",
+      "site0": "芦苇浅滩",
+      "site1": "旧河槽",
+      "cue0": "虫落起纹",
+      "cue1": "深槽沉木"
+    }
+  }
+}

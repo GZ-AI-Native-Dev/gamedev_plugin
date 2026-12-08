@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "turnPressure": {
+    "turnPath": ["season"],
+    "pressurePath": ["ledger", "upkeepShare"],
+    "checkpoints": [
+      { "turn": 0, "intendedDifficulty": 1 },
+      { "turn": 2, "intendedDifficulty": 3 },
+      { "turn": 4, "intendedDifficulty": 5 }
+    ]
+  },
+  "beats": [
+    { "id": "found", "kind": "teach", "intendedDifficulty": 1, "rules": [], "newConcepts": ["patrol"], "goal": "Supply the depot." },
+    { "id": "extend", "kind": "practise", "intendedDifficulty": 2, "rules": [], "newConcepts": [], "goal": "Supply the suburbs." },
+    { "id": "defend", "kind": "climax", "intendedDifficulty": 5, "rules": [], "newConcepts": [], "goal": "Keep the city supplied." }
+  ]
+}

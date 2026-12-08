@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "textLicence": "MIT",
+  "locales": [
+    "zh-CN",
+    "en"
+  ],
+  "actors": {
+    "liang": {
+      "names": {
+        "zh-CN": "梁禾",
+        "en": "Liang"
+      },
+      "direction": "掌印。声线平稳，常先报手上动作。 / Press lead. Steady voice, names the action first."
+    },
+    "qing": {
+      "names": {
+        "zh-CN": "许青",
+        "en": "Qing"
+      },
+      "direction": "扶纸。眼睛一直盯着边线，发现变化就脱口报出。 / Sheet tender. Watches the edge and calls changes as they happen."
+    }
+  },
+  "lines": {
+    "liang.ready": {
+      "actor": "liang",
+      "beat": "normal",
+      "sceneCue": "paper-aligned",
+      "direction": "贴着说，尾音放平。",
+      "locales": {
+        "zh-CN": {
+          "spoken": "纸角贴着定位线。",
+          "caption": "纸角贴着定位线。",
+          "captionMs": 1600,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1300,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        },
+        "en": {
+          "spoken": "The corner's on the guide mark.",
+          "caption": "The corner's on the guide mark.",
+          "captionMs": 2000,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1700,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        }
+      }
+    },
+    "liang.hold": {
+      "actor": "liang",
+      "beat": "tension",
+      "sceneCue": "ink-crossed-guide",
+      "direction": "第一拍截住同伴，后半句直给原因。",
+      "locales": {
+        "zh-CN": {
+          "spoken": "先别压，墨过线了！",
+          "caption": "先别压，墨过线了！",
+          "captionMs": 1800,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1400,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        },
+        "en": {
+          "spoken": "Hold! Ink's past the guide mark!",
+          "caption": "Hold! Ink's past the guide mark!",
+          "captionMs": 2100,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1800,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        }
+      }
+    },
+    "liang.blotted": {
+      "actor": "liang",
+      "beat": "reaction",
+      "sceneCue": "margin-blotted",
+      "direction": "看清后才松口气。",
+      "locales": {
+        "zh-CN": {
+          "spoken": "好了，边上干净了。",
+          "caption": "好了，边上干净了。",
+          "captionMs": 1700,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1300,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        },
+        "en": {
+          "spoken": "Good. The edge is clean.",
+          "caption": "Good. The edge is clean.",
+          "captionMs": 1800,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1500,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        }
+      }
+    },
+    "liang.finished": {
+      "actor": "liang",
+      "beat": "ending",
+      "sceneCue": "clean-print-revealed",
+      "direction": "先看纸，再向等着的同伴说下一步。",
+      "locales": {
+        "zh-CN": {
+          "spoken": "成了。夹起来晾。",
+          "caption": "成了。夹起来晾。",
+          "captionMs": 1800,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1400,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        },
+        "en": {
+          "spoken": "Clean print. Clip it up to dry.",
+          "caption": "Clean print. Clip it up to dry.",
+          "captionMs": 2100,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1800,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        }
+      }
+    },
+    "qing.ready": {
+      "actor": "qing",
+      "beat": "normal",
+      "sceneCue": "paper-held",
+      "direction": "轻快地接话，手仍按着纸。",
+      "locales": {
+        "zh-CN": {
+          "spoken": "我把纸摁住。",
+          "caption": "我把纸摁住。",
+          "captionMs": 1600,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1000,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        },
+        "en": {
+          "spoken": "I'll hold the sheet.",
+          "caption": "I'll hold the sheet.",
+          "captionMs": 1600,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1300,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        }
+      }
+    },
+    "qing.ink": {
+      "actor": "qing",
+      "beat": "tension",
+      "sceneCue": "ink-approaches-edge",
+      "direction": "口快但字清，把重音落在纸边。",
+      "locales": {
+        "zh-CN": {
+          "spoken": "墨快碰到纸边了！",
+          "caption": "墨快碰到纸边了！",
+          "captionMs": 1700,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1300,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        },
+        "en": {
+          "spoken": "The ink's almost at the edge!",
+          "caption": "The ink's almost at the edge!",
+          "captionMs": 1950,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1650,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        }
+      }
+    },
+    "qing.guide": {
+      "actor": "qing",
+      "beat": "reaction",
+      "sceneCue": "guide-visible-again",
+      "direction": "松一口气，目光跟着露出来的定位线。",
+      "locales": {
+        "zh-CN": {
+          "spoken": "定位线又露出来了。",
+          "caption": "定位线又露出来了。",
+          "captionMs": 1700,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1400,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        },
+        "en": {
+          "spoken": "I can see the guide mark again.",
+          "caption": "I can see the guide mark again.",
+          "captionMs": 2050,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1750,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        }
+      }
+    },
+    "qing.smudged": {
+      "actor": "qing",
+      "beat": "ending",
+      "sceneCue": "smudged-print-revealed",
+      "direction": "平静接手补救，给同伴余地。",
+      "locales": {
+        "zh-CN": {
+          "spoken": "边蹭脏了。我去拿新纸。",
+          "caption": "边蹭脏了。我去拿新纸。",
+          "captionMs": 2000,
+          "recording": {
+            "revision": 1,
+            "targetMs": 1700,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        },
+        "en": {
+          "spoken": "The edge smeared. I'll get fresh paper.",
+          "caption": "The edge smeared. I'll get more paper.",
+          "captionMs": 2300,
+          "recording": {
+            "revision": 1,
+            "targetMs": 2000,
+            "file": null,
+            "performer": null,
+            "consent": {
+              "status": "pending",
+              "recordId": null
+            },
+            "licence": {
+              "id": null,
+              "redistributable": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

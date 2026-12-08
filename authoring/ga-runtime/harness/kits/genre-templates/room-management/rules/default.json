@@ -1,0 +1,35 @@
+{
+  "rounds": 20,
+  "browserTier": 2,
+  "limits": [
+    15,
+    12,
+    11
+  ],
+  "targets": [
+    15,
+    30,
+    47
+  ],
+  "stationCost": [
+    1,
+    2,
+    1
+  ],
+  "rushCost": 1,
+  "rework": 2,
+  "recipes": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ]
+  ]
+}

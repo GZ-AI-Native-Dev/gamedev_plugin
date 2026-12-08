@@ -1,0 +1,108 @@
+#room {
+  --stage-center: 49%;
+  --stage-w: min(100vw, 111dvh);
+  --stage-h: calc(var(--stage-w) * 0.58333333);
+  background: var(--ga-sky);
+}
+
+#stage, #field { top: var(--stage-center); }
+#room .spill { display: none; }
+
+#identity {
+  inset: max(var(--ga-space-md), 4dvh) 5% auto;
+  align-items: end;
+}
+
+#identity h1 {
+  font-size: clamp(var(--ga-type-label), 4vw, var(--ga-type-display));
+  line-height: 1;
+}
+
+#score {
+  font-size: var(--ga-type-small);
+  padding: var(--ga-space-xs) var(--ga-space-sm);
+}
+
+#tools {
+  inset: auto 5% max(var(--ga-space-sm), 4dvh);
+  flex-wrap: wrap;
+}
+
+#tools p {
+  background: var(--ga-night);
+  border-inline-start: 2px solid var(--ga-accent);
+  font-size: var(--ga-type-body);
+  line-height: 1.25;
+}
+
+#tools button { font-size: var(--ga-type-small); }
+#sound { margin-inline-start: 0; }
+#tools p[hidden] + #sound { margin-inline-start: auto; }
+
+#result {
+  inset: calc(var(--stage-center) + var(--stage-h) * .48) auto auto 50%;
+  padding: var(--ga-space-xs) var(--ga-space-sm);
+  font-size: var(--ga-type-body);
+  line-height: 1.25;
+}
+
+#result:not([hidden]) { animation-name: relay-result; }
+@keyframes relay-result { from { opacity: .75; } to { opacity: 1; } }
+
+.target {
+  border-radius: var(--ga-radius-action);
+}
+
+.target span {
+  bottom: calc(-1.25em - var(--ga-space-xs));
+  border: 1px solid var(--ga-mid);
+  border-radius: var(--ga-radius-edge);
+  color: var(--ga-ink);
+  background: var(--ga-night);
+  font-size: var(--ga-type-small);
+  padding: var(--ga-space-xs) var(--ga-space-sm);
+}
+
+.target[aria-current="step"] span {
+  background: var(--ga-ink);
+  border-color: var(--ga-ink);
+  color: var(--ga-night);
+}
+
+.target[aria-disabled="true"] { cursor: default; }
+
+.target:focus-visible {
+  outline: 2px dashed var(--ga-ink);
+  outline-offset: 2px;
+}
+
+@media (max-aspect-ratio: 6/7) {
+  #room {
+    --stage-center: 47%;
+    --stage-w: min(134vw, 111dvh);
+  }
+
+  #identity { align-items: start; }
+  #identity h1 { font-size: clamp(var(--ga-type-label), 7vw, var(--ga-type-title)); }
+
+  #tools p {
+    flex: 1 0 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-height: 520px) {
+  #room {
+    --stage-center: 46%;
+    --stage-w: min(100vw, 102dvh);
+  }
+
+  #identity { inset-block-start: var(--ga-space-sm); }
+  #tools { inset-block-end: var(--ga-space-sm); }
+  #tools p, #result { font-size: var(--ga-type-small); }
+}
+
+@media (max-height: 300px) {
+  #room { --stage-w: min(100vw, 93dvh); }
+  #result { inset-block-start: calc(var(--stage-center) + var(--stage-h) * .44); }
+}

@@ -1,0 +1,18 @@
+.ga-panel, .ga-card, .ga-menu {
+  border-color: var(--ga-ground);
+  border-block-start: 2px solid var(--ga-mid);
+}
+
+.ga-hud, .ga-tooltip, .ga-dialogue {
+  border-color: var(--ga-mid);
+  border-inline-start: 3px solid var(--ga-accent);
+}
+
+.ga-button {
+  border-color: var(--ga-mid);
+}
+
+.ga-toast {
+  border-color: var(--ga-mid);
+  border-inline-start-width: 4px;
+}

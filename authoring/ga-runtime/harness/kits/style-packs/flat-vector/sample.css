@@ -1,0 +1,7 @@
+#room { background: #eef0d1; }
+#identity h1 { border-block-end: 2px solid var(--ga-ink); padding-block-end: .1em; }
+#tools p { border-radius: 0 20px 20px 0; border-inline-start: 4px solid var(--ga-mid); }
+.target span { border: 0; padding: .23em .55em; border-radius: 50em; box-shadow: 0 1px 0 var(--ga-ink); }
+@media (max-aspect-ratio: 6/7) {
+  #room { --stage-w: 145vw; --stage-h: calc(var(--stage-w) * .72); }
+}

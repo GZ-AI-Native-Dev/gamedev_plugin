@@ -1,0 +1,3 @@
+- insert:
+    - id: bubble-arena
+      name: '@local/bubble-arena'

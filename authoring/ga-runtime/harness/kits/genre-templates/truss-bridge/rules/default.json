@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "family": "truss-bridge",
+  "domain": "Firing-trench trusses with ceramic rods, kiln rails and woven ties",
+  "bayLength": 3.5,
+  "deckLoad": 3,
+  "testStep": 0.5,
+  "sizingReserve": 1.15,
+  "loadJitter": 0.08,
+  "budgetJitter": 0.04,
+  "pressureScale": 1200,
+  "daylight": {
+    "perSlot": 2,
+    "extra": 10
+  },
+  "browserTier": 2,
+  "tutorialSlots": [
+    2,
+    3
+  ],
+  "materials": {
+    "timber": {
+      "cost": 3,
+      "tension": 62,
+      "crush": 76,
+      "ei": 94,
+      "ea": 118000,
+      "tensionOnly": false
+    },
+    "steel": {
+      "cost": 8,
+      "tension": 155,
+      "crush": 165,
+      "ei": 610,
+      "ea": 390000,
+      "tensionOnly": false
+    },
+    "cable": {
+      "cost": 2,
+      "tension": 110,
+      "crush": 0,
+      "ei": 0,
+      "ea": 110000,
+      "tensionOnly": true
+    }
+  },
+  "trucks": {
+    "clay": {
+      "axles": [
+        0.4,
+        0.6
+      ],
+      "spacing": 1.5,
+      "weight": 29
+    },
+    "glaze": {
+      "axles": [
+        0.35,
+        0.65
+      ],
+      "spacing": 2.5,
+      "weight": 47
+    },
+    "tiles": {
+      "axles": [
+        0.42,
+        0.58
+      ],
+      "spacing": 3.5,
+      "weight": 65
+    }
+  },
+  "sites": [
+    {
+      "id": "drying-yard",
+      "bays": 2,
+      "h": 2.5,
+      "truck": "clay",
+      "tools": [
+        "timber"
+      ],
+      "margin": 1.35,
+      "pier": 0,
+      "practiceAttempts": 3,
+      "lockedKinds": [
+        "bottom"
+      ]
+    },
+    {
+      "id": "glaze-duct",
+      "bays": 3,
+      "h": 3,
+      "truck": "clay",
+      "tools": [
+        "timber",
+        "cable"
+      ],
+      "margin": 1.3,
+      "pier": 0,
+      "practiceAttempts": 0,
+      "lockedKinds": []
+    },
+    {
+      "id": "firing-hall",
+      "bays": 4,
+      "h": 3.5,
+      "truck": "glaze",
+      "tools": [
+        "timber",
+        "steel",
+        "cable"
+      ],
+      "margin": 1.2,
+      "pier": 0,
+      "practiceAttempts": 0,
+      "lockedKinds": []
+    },
+    {
+      "id": "double-kiln",
+      "bays": 6,
+      "h": 3.5,
+      "truck": "tiles",
+      "tools": [
+        "timber",
+        "steel",
+        "cable"
+      ],
+      "margin": 1.25,
+      "pier": 3,
+      "practiceAttempts": 0,
+      "lockedKinds": []
+    }
+  ],
+  "difficulties": [
+    {
+      "sites": [
+        0,
+        1
+      ],
+      "prebuilt": 0.85,
+      "budget": 1.8,
+      "load": 0.85,
+      "trucks": 4
+    },
+    {
+      "sites": [
+        0,
+        1,
+        2
+      ],
+      "prebuilt": 0.35,
+      "budget": 1.2,
+      "load": 1,
+      "trucks": 3
+    },
+    {
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "prebuilt": 0,
+      "budget": 1,
+      "load": 1,
+      "trucks": 3
+    },
+    {
+      "sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "prebuilt": 0,
+      "budget": 0.92,
+      "load": 1.1,
+      "trucks": 2
+    }
+  ],
+  "pressureTurns": [
+    0,
+    12,
+    28,
+    42
+  ]
+}

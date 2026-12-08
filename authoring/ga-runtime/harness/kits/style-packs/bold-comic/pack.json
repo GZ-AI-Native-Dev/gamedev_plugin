@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "id": "bold-comic",
+  "name": {
+    "en": "Bold Comic",
+    "zh-CN": "粗线漫画"
+  },
+  "description": {
+    "en": "Spot inks, halftone and punchy framing.",
+    "zh-CN": "专色网点与漫画构图。"
+  },
+  "sampleTitle": {
+    "en": "Cargo Rescue",
+    "zh-CN": "太空救援"
+  },
+  "dimension": "2d",
+  "style": "pop-comic",
+  "engines": [
+    "plain",
+    "realtime",
+    "scene"
+  ],
+  "references": [
+    {
+      "title": "Heavy comic outlines and bold colour blocks",
+      "page": "https://store.steampowered.com/app/857980/Void_Bastards/",
+      "screenshot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/857980/ss_0b7e57e1a6c195d0c921a88d73e312222eeca24d.1920x1080.jpg",
+      "observation": "Graphic black contours and exclamatory event lettering carve readable points out of a dense scene."
+    }
+  ],
+  "tokens": {
+    "palette": {
+      "sky": "#e3a94b",
+      "surface": "#ffe174",
+      "ink": "#241f3a",
+      "accent": "#842950",
+      "on-accent": "#ffffff",
+      "danger": "#a7353a",
+      "success": "#20584d",
+      "mid": "#553061",
+      "night": "#241f3a",
+      "ground": "#c7709f"
+    },
+    "type": {
+      "family": "Anton",
+      "weight": 400,
+      "serif": false,
+      "scale": [
+        12,
+        16,
+        22,
+        34,
+        54
+      ]
+    },
+    "spacing": [
+      4,
+      8,
+      14,
+      20,
+      30
+    ],
+    "radii": [
+      0,
+      0
+    ],
+    "border": 3,
+    "shadow": "5px 5px 0 #241f3a"
+  },
+  "render": {
+    "camera": "Use broad spot inks, economical halftone and thick contours at graphic cuts.",
+    "recipe": "Keep each contact effect in its own print plate. Halftone belongs in a shadow band, never in small type."
+  },
+  "motion": {
+    "fastMs": 125,
+    "actionMs": 440,
+    "idleMs": 2800,
+    "ease": "cubic-bezier(.22,.75,.27,1)",
+    "direction": "Insert a one-beat freeze and a brief print registration slip on impact."
+  },
+  "audio": {
+    "mood": "Short drum stabs and mechanical shutter sound.",
+    "cue": "contact.ogg",
+    "moodId": "tense",
+    "alternateMoodIds": ["heroic", "noir"]
+  },
+  "rules": {
+    "do": [
+      "Use black keylines, halftone on secondary surfaces and one large silhouette per target."
+    ],
+    "avoid": [
+      "Avoid decorating every prop with speech, dots or onomatopoeia."
+    ]
+  },
+  "assets": [
+    {
+      "path": "display.woff2",
+      "kind": "font",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/anton@5.3.0/files/anton-latin-400-normal.woff2",
+      "sha256": "d0fa07ff63dd60cbc0e2f58e29c802dca2a5ae0276c999f59c6111ab7bbaec3b",
+      "license": "OFL-1.1",
+      "author": "Anton Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/anton/about",
+      "licensePath": "OFL.txt"
+    },
+    {
+      "path": "OFL.txt",
+      "kind": "reference",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/anton@5.3.0/LICENSE",
+      "sha256": "9267baca92b7a7ce9db6dd9e6cc32c9fe3ddf1ac96e421d5f87c5746b9089d6a",
+      "license": "OFL-1.1",
+      "author": "Anton Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/anton/about"
+    },
+    {
+      "path": "contact.ogg",
+      "kind": "audio",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactTin_medium_002.ogg",
+      "sha256": "c1d2c4f9910d4529581ae56a9a9a01454c4619fbb7d6da7616221d8ec58cc0c4",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds",
+      "licensePath": "CC0.txt"
+    },
+    {
+      "path": "CC0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/License.txt",
+      "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds"
+    },
+    {
+      "path": "pilot.png",
+      "kind": "sprite",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Space%20Shooter%20Remastered/playerShip1_orange.png",
+      "sha256": "5ce342fc8072668782bb354d8cf275f9f8546604654c8065eee7b5db09eb96dc",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/space-shooter-remastered",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "red.png",
+      "kind": "sprite",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Space%20Shooter%20Remastered/Enemies/enemyRed3.png",
+      "sha256": "6842cd48371c66fea0672f5d7f6c28b9a24ffdf890dd1b4668e84a405c8cf9c6",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/space-shooter-remastered",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "green.png",
+      "kind": "sprite",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Space%20Shooter%20Remastered/Enemies/enemyGreen4.png",
+      "sha256": "7bf0d883d77ee77fc887a90c8047d9989ebbaf9ffbcf2a0020858e45804b0b03",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/space-shooter-remastered",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "blue.png",
+      "kind": "sprite",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Space%20Shooter%20Remastered/Enemies/enemyBlue2.png",
+      "sha256": "9a8f340cfa93a183025c5a1f6464f80bb09dea2505d30873b04143fab919dbc9",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/space-shooter-remastered",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "art-cc0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/space-shooter-remastered"
+    }
+  ],
+  "family": {
+    "id": "space-shooter-remastered",
+    "author": "Kenney Vleugels",
+    "sourceUrl": "https://kenney.nl/assets/space-shooter-remastered"
+  }
+}

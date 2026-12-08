@@ -1,0 +1,47 @@
+{
+  "id": "ridge-bridges",
+  "world": "bridge",
+  "pack": "bold-comic",
+  "locales": {
+    "en": {
+      "title": "Ridge Bridges",
+      "names": [
+        "Trail",
+        "Lookout"
+      ],
+      "objects": [
+        "Plank",
+        "Beam"
+      ],
+      "goal": "Open {target} paths to the lookouts.",
+      "first": "Lay a plank on the middle span.",
+      "confirm": "First plank laid.",
+      "next": "Use a beam on the wide gap.",
+      "tip": "Wide gaps need stronger beams."
+    },
+    "zh-CN": {
+      "title": "山径搭桥",
+      "names": [
+        "山径",
+        "观景台"
+      ],
+      "objects": [
+        "木板",
+        "横梁"
+      ],
+      "goal": "开通 {target} 条去观景台的路。",
+      "first": "先在中间桥跨铺一块木板。",
+      "confirm": "第一块木板铺好了。",
+      "next": "宽一些的桥跨要用横梁。",
+      "tip": "跨度大，需要更结实的横梁。"
+    }
+  },
+  "art": {
+    "symbols": [
+      "▰",
+      "▣"
+    ],
+    "terrain": "ridge",
+    "pieces": "beam"
+  }
+}

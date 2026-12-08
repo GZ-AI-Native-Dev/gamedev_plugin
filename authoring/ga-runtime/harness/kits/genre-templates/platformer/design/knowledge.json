@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Use your approach speed and the next deck’s height and width to choose a takeoff that reaches the deck.",
+      "misconception": "Take off as if vertical impulse alone determined where your feet will land, even when the current horizontal speed lands short or long.",
+      "sourceId": "ballistic-motion",
+      "section": "4.3, Equations 4.19–4.22",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "Air motion uses constant downward acceleration and fixed horizontal velocity. Feet are a point; solid tops are horizontal. Scaled units, footwear grip and a two-tick jump buffer and edge grace are game rules. Ignore drag, wind, human biomechanics and safety guidance.",
+      "verification": "At seed 1, take off from rest and coast: the feet return to the launch deck without collecting the pickup. Run first and apply the same jump and coast commands: the feet hit the far deck. Hold the approach and inputs fixed and increase gravity to shorten this flight.",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "kind": "fact",
+      "statement": "On ground contact, a deck’s material changes how quickly unpowered motion slows.",
+      "sourceId": "contact-friction",
+      "section": "6.2, Kinetic friction, Equation 6.2",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "The brake value is a tuned constant per deck; forward thrust and speed cap are explicit handling choices. No static friction, deformation, grade or certified coefficient is modeled.",
+      "verification": "After one run action on the same flat deck, apply Coast with stronger and weaker contact deceleration. Stronger deceleration produces a smaller distance and speed over the same four ticks.",
+      "dependsOn": ["K1"]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Use draw weight to put a rock in or touching the house, or hit a rock that can be displaced. A rock through the back line cannot take points.",
+      "misconception": "Throw takeout weight down an empty lane and expect the rock to score after it crosses the back line.",
+      "sourceId": "curling-rules",
+      "section": "R2(f–h), R12(b,d,f)",
+      "source": "https://worldcurling.org/wp-content/uploads/2026/10/Rules-of-Curling-2026.pdf",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "The model uses centimetre coordinates, equal rock radii and approximate collisions with up to one secondary contact. Delivery choices are sampled lanes and weights on a cropped sheet. Boundary calls and house counting use the real conditions.",
+      "verification": "A touching rock counts and a rock 1 cm outside does not. A nearer opponent caps the count. A rock exactly on the back boundary stays, one fully across leaves. A takeout on the same line changes the opposition count.",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "kind": "fact",
+      "statement": "Sweeping extends travel and can straighten the curl. A slow draw may need sweeping, while added reach can spoil an adequate draw.",
+      "sourceId": "curling-overview",
+      "section": "Sweeping",
+      "source": "https://worldcurling.org/about/curling/",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "A club sweep-energy budget is a gameplay abstraction. Sweeping is two spend levels on the delivering team's own rock before it crosses the tee line.",
+      "verification": "On the opening ice the coasted centre draw finishes short of the button, and hard sweeping brings the same delivery close to it.",
+      "dependsOn": []
+    },
+    {
+      "id": "K3",
+      "kind": "fact",
+      "statement": "Teams alternate delivery. Only one team scores in an end. A scoring team gives up last stone in the next end and a blank retains last stone.",
+      "sourceId": "curling-rules",
+      "section": "R5(a), R12(a–b,f)",
+      "source": "https://worldcurling.org/wp-content/uploads/2026/10/Rules-of-Curling-2026.pdf",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "Three short match ends begin after the first four deliveries per team. A maximum of two extra ends can be played before the club declares a draw. The competition rules would continue until a side scores.",
+      "verification": "Both teams deliver four stones in each staged end. Score a point and inspect the next end's hammer. A blank preserves it. Two blank extra ends return a drawn game.",
+      "dependsOn": []
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "browserTier": 1,
+  "rounds": 26,
+  "shifts": [
+    9,
+    8,
+    9
+  ],
+  "targets": [
+    36,
+    52,
+    164
+  ],
+  "rawCapacity": 6,
+  "stockCapacity": 5,
+  "feedRate": 3,
+  "boost": 2,
+  "cost": {
+    "raw": 1,
+    "process": 1,
+    "boost": 5,
+    "switch": 1,
+    "miss": [
+      0,
+      2,
+      2
+    ]
+  },
+  "orders": [
+    {
+      "demand": [
+        9,
+        0
+      ],
+      "rate": [
+        1,
+        2
+      ],
+      "truck": [
+        3,
+        0
+      ],
+      "price": [
+        7,
+        8
+      ],
+      "swing": 0
+    },
+    {
+      "demand": [
+        11,
+        4
+      ],
+      "rate": [
+        3,
+        1
+      ],
+      "truck": [
+        1,
+        3
+      ],
+      "price": [
+        8,
+        7
+      ],
+      "swing": 1
+    },
+    {
+      "demand": [
+        11,
+        7
+      ],
+      "rate": [
+        2,
+        3
+      ],
+      "truck": [
+        2,
+        1
+      ],
+      "price": [
+        8,
+        9
+      ],
+      "swing": 2
+    }
+  ]
+}

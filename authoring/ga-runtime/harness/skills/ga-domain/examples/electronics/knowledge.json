@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "goal": "Choose a wiring layout that fits the current range on a bench job ticket.",
+  "player": "A workshop puzzle player with no circuit experience.",
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "For ideal positive resistors across the same two nodes, equivalent resistance is the reciprocal of the sum of reciprocal branch resistances.",
+      "boundary": "exact",
+      "boundaryNote": "Two ideal positive resistors, ideal wires and fixed DC terminal voltage. Job limits are fictional.",
+      "misconception": "Assume two layouts with the same parts draw the same current, then choose a layout that puts the job outside its target range.",
+      "misconceptionSource": "hypothesised",
+      "source": "OpenStax, §10.2, Resistors in Series and Parallel, Resistors in Parallel and Equation 10.3. https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel",
+      "dependsOn": [],
+      "mechanic": "Connect both components on the bench. The calculated current moves the meter and determines whether the job passes its current range.",
+      "verification": "checks.mjs, checkParallelRule"
+    }
+  ]
+}

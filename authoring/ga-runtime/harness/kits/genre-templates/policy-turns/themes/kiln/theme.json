@@ -1,0 +1,58 @@
+{
+  "id": "kiln-relay",
+  "world": "Ceramics firing hall",
+  "pack": "ink-and-paper",
+  "art": {
+    "scene": "kiln",
+    "instrument": "wheel",
+    "signal": "bell",
+    "texture": "hatch",
+    "camera": "Cross section through an earthen kiln and its cooling jacket."
+  },
+  "locales": {
+    "en": {
+      "title": "Kiln Relay",
+      "site": "North firing hall",
+      "goal": "Bring firing heat into its target band by handover. Keep the shelves working and the crew on side.",
+      "reading": "Firing heat",
+      "strain": "Shelf strain",
+      "instrument": "Jacket setting",
+      "first": "Open the jacket by +0.25.",
+      "confirm": "Jacket order queued. The lining will cool in stages.",
+      "next": "Ring “Increase next” for the crew.",
+      "openingDone": "Bell heard. The crew is expecting an increase.",
+      "news": {
+        "open": "The firing shelves are running hot.",
+        "quiet": "The stoke crew reports a steady draw.",
+        "flash": "A flare has reached the upper shelf.",
+        "hot-shelf": "The upper shelf still carries flare heat.",
+        "stack": "Fresh stacked ware is pushing the heat up.",
+        "second-stack": "A second stack has reached the hot bay.",
+        "firebox-flare": "The firebox has sent a short flare through the hall.",
+        "fuel-gap": "A break in fuel has slowed the firing."
+      }
+    },
+    "zh-CN": {
+      "title": "窑火接力",
+      "site": "北侧烧窑房",
+      "goal": "交班时把炉温稳在目标区间内，同时控制窑架负荷，守住班组信任。",
+      "reading": "炉温",
+      "strain": "窑架负荷",
+      "instrument": "冷却套档位",
+      "first": "把冷却套打开 +0.25。",
+      "confirm": "冷却指令已入队，内壁会分批降温。",
+      "next": "摇铃传达「下班调高」。",
+      "openingDone": "班组听到铃声，预计下班调高。",
+      "news": {
+        "open": "窑架温度偏高。",
+        "quiet": "添柴班组报告火势平稳。",
+        "flash": "上层窑架出现一阵窜火。",
+        "hot-shelf": "上层窑架还在释放余热。",
+        "stack": "新装窑坯正在推高窑温。",
+        "second-stack": "第二批窑坯已进入热区。",
+        "firebox-flare": "火箱窜出一阵短暂的热浪。",
+        "fuel-gap": "添柴一度中断，窑温开始回落。"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "frozen": true,
+  "ruleSources": [
+    {
+      "id": "world-rules",
+      "publisher": "Game-Anything template authors",
+      "file": "design/domain.md",
+      "version": "1",
+      "summary": "Fictional lagged instrument, crew guidance and closure rules.",
+      "scope": "public"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1", "source": "template",
+      "text": "A live order moves to guidance and adds a queued order before any shift settles.",
+      "check": {
+        "kind": "state", "seed": 1, "script": ["hike-25"],
+        "expect": "st === 'playing' && s.stage === 'press' && s.orders[0].move === 0.25 && s.history.length === 1 && s.reward === 0"
+      }
+    },
+    {
+      "id": "R2", "source": "template",
+      "text": "A newcomer can read the site and issue the first order on both platforms in both languages.",
+      "check": { "kind": "visual" }
+    },
+    {
+      "id": "R3", "source": "genre",
+      "text": "Reach a handover through live controls and replay from the terminal screen.",
+      "check": { "kind": "play" }
+    }
+  ]
+}

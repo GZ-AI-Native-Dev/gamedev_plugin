@@ -1,0 +1,125 @@
+:root {
+  --tutorial-top: clamp(76px, 12vh, 122px);
+  --cue-wave: triangle;
+}
+[data-pack="monochrome-dither"] { --cue-wave: square; }
+body { color: var(--ga-ink); }
+#mast h1 {
+  padding-bottom: var(--ga-space-xs);
+  font-size: var(--ga-type-fluid-display);
+}
+.site {
+  width: fit-content;
+  line-height: 1.05;
+  margin-bottom: var(--ga-space-xs);
+  font-weight: var(--ga-weight);
+}
+.goal { font-size: var(--ga-type-readable); }
+.setting, .ga-tutorial__toggle { min-height: 44px; }
+#stats { gap: var(--ga-space-xs); }
+.measure {
+  white-space: nowrap;
+  border: 1px solid var(--ga-ink);
+  border-radius: var(--ga-radius-edge);
+  font-size: var(--ga-type-readable);
+}
+.measure.time {
+  color: var(--ga-on-accent);
+  background: var(--ga-accent);
+}
+.measure.charge { border-bottom: 3px solid var(--ga-accent); }
+.annotation { font-size: var(--ga-type-readable); }
+.road-chip, .grip-readout {
+  width: max-content;
+  max-width: calc(100vw - 24px);
+  border: var(--ga-border) solid var(--ga-ink);
+  border-radius: var(--ga-radius-edge);
+  font-variant-numeric: tabular-nums;
+  box-shadow: 2px 2px 0 var(--ga-ink);
+}
+.road-chip.wet { border-bottom: 4px double var(--ga-ink); }
+.grip-readout { font-weight: var(--ga-weight); }
+.lane-label {
+  width: max-content;
+  padding: var(--ga-space-xs);
+  color: var(--ga-on-accent);
+  background: var(--ga-accent);
+  box-shadow: 1px 2px 0 var(--ga-ink);
+  border-bottom: 2px solid var(--ga-on-accent);
+}
+.lane-label.wide { border-bottom-style: dashed; }
+.target {
+  min-height: 45px;
+  padding: var(--ga-space-xs);
+  font-size: var(--ga-type-readable);
+  white-space: nowrap;
+}
+.target:is(.brake,.drive,.boost) { border-bottom-width: calc(var(--ga-border) + var(--ga-space-xs)); }
+.target.brake { border-bottom-color: var(--ga-danger); }
+.target.drive { border-bottom-color: var(--ga-success); }
+.target.boost { border-bottom-color: var(--ga-mid); }
+.target .symbol { margin-inline-end: .23em; }
+.target[data-primary] { border-color: var(--ga-on-accent); }
+.ga-tutorial { display: contents; }
+.ga-tutorial__spot, .ga-tutorial__controls { z-index: 9; pointer-events: none; }
+.ga-tutorial__prompt, .ga-tutorial__confirmed {
+  z-index: 10;
+  pointer-events: none;
+  font-size: var(--ga-type-readable);
+  font-weight: var(--ga-weight);
+  white-space: nowrap;
+}
+#news {
+  font-size: var(--ga-type-readable);
+  max-width: min(calc(100% - 24px), 540px);
+  bottom: max(13px, env(safe-area-inset-bottom));
+}
+#news[data-tone="danger"] { border-inline-start: 6px solid var(--ga-danger); }
+#menu button + button { margin-inline-start: var(--ga-space-xs); }
+#end {
+  width: min(390px, calc(100% - 34px));
+  background: color-mix(in srgb, var(--ga-surface) 97%, transparent);
+}
+#end [data-ga-cause] { font-size: var(--ga-type-label); }
+#end .recap { font-size: var(--ga-type-title); font-weight: var(--ga-weight); font-variant-numeric: tabular-nums; }
+#end #restart { width: 100%; }
+[data-pack="monochrome-dither"] #mast :is(h1,.site,.goal) {
+  color: var(--ga-surface);
+  background: var(--ga-ink);
+}
+[data-pack="bold-comic"] #mast :is(h1,.site,.goal) { background: var(--ga-sky); }
+[data-pack="bold-comic"] #mast h1 { text-transform: uppercase; }
+
+@media (max-width: 679px) {
+  :root { --tutorial-top: 8px; --safe: 11px; }
+  #mast { top: 58px; }
+  #settings {
+    inset: -51px 0 auto 0;
+    justify-content: flex-start;
+    gap: var(--ga-space-xs);
+  }
+  .setting, .ga-tutorial__toggle {
+    padding: var(--ga-space-xs) var(--ga-space-sm);
+    font-size: var(--ga-type-body);
+  }
+  #mast h1 { font-size: var(--ga-type-title); }
+  .site { font-size: var(--ga-type-body); }
+  .goal { line-height: 1.15; }
+  #stats { margin-top: var(--ga-space-xs); }
+  .measure {
+    padding-inline: var(--ga-space-xs);
+    font-size: var(--ga-type-body);
+  }
+  .annotation, .lane-label { font-size: var(--ga-type-body); }
+  .target { font-size: var(--ga-type-body); }
+  .target .symbol { margin-inline-end: .13em; }
+  .ga-tutorial__prompt, .ga-tutorial__confirmed {
+    max-width: min(330px, calc(100vw - 16px));
+    font-size: var(--ga-type-body);
+  }
+  #news { left: 11px; font-size: var(--ga-type-body); padding: var(--ga-space-xs) var(--ga-space-sm); }
+}
+
+@media (max-width: 340px) {
+  #mast h1 { font-size: var(--ga-type-label); }
+}

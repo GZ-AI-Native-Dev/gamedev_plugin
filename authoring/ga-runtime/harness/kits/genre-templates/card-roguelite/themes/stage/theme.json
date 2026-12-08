@@ -1,0 +1,56 @@
+{
+  "id": "stage-crew",
+  "world": "stage",
+  "pack": "monochrome-dither",
+  "locales": {
+    "en": {
+      "title": "Stage Crew",
+      "names": [
+        "Buzzing mic",
+        "Dark spot",
+        "Loose flat",
+        "Cable jam"
+      ],
+      "objects": [
+        "Swap cable",
+        "Follow spot",
+        "Clamp set",
+        "Free cable"
+      ],
+      "goal": "Fix {target} show stops before curtain call.",
+      "first": "Swap the noisy mic cable.",
+      "confirm": "The mic is clear.",
+      "next": "Check the next fault."
+    },
+    "zh-CN": {
+      "title": "后台应急队",
+      "names": [
+        "话筒杂音",
+        "灯下死角",
+        "布景松动",
+        "线缆打结"
+      ],
+      "objects": [
+        "换话筒线",
+        "打追光",
+        "夹紧布景",
+        "理开线缆"
+      ],
+      "goal": "谢幕前处理 {target} 次演出故障。",
+      "first": "先换掉有杂音的话筒线。",
+      "confirm": "话筒清楚了。",
+      "next": "看看下一处故障。"
+    }
+  },
+  "art": {
+    "symbols": [
+      "∿",
+      "◉",
+      "⊐",
+      "∞"
+    ],
+    "scenery": "curtains",
+    "actor": "worker",
+    "obstacle": "stage-rack"
+  }
+}

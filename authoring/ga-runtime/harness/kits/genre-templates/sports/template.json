@@ -1,0 +1,59 @@
+{
+  "id": "sports",
+  "family": {
+    "en": "Sports",
+    "zh-CN": "体育"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Last Rock Social",
+        "zh-CN": "末壶俱乐部"
+      },
+      "stylePack": "bold-comic"
+    },
+    {
+      "id": "cedar",
+      "title": {
+        "en": "Cedar Rink",
+        "zh-CN": "雪松冰场"
+      },
+      "stylePack": "cozy-pixel"
+    },
+    {
+      "id": "glasshouse",
+      "title": {
+        "en": "Glasshouse Curling",
+        "zh-CN": "玻璃馆冰壶"
+      },
+      "stylePack": "flat-vector"
+    }
+  ],
+  "readme": [
+    "Sports (`sports`)",
+    "**Last Rock Social**, Bold Comic. Curl through three short ends, choose a line and save sweeping energy.",
+    "**Glasshouse Curling**, Flat Vector. **Cedar Rink**, Cozy Pixel."
+  ],
+  "perf": {
+    "laptop": [
+      1450,
+      1250,
+      1150,
+      450,
+      1800
+    ],
+    "phone": [
+      2250,
+      950,
+      850,
+      360,
+      1400
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "sportsFiles"
+  }
+}

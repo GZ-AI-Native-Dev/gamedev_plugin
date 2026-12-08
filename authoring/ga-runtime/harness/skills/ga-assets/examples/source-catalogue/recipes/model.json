@@ -1,0 +1,13 @@
+{
+  "codec": "meshopt",
+  "maxTexture": 512,
+  "budgets": {
+    "phone": {
+      "bytes": 800000,
+      "triangles": 8000,
+      "drawCalls": 1,
+      "textureEdge": 512,
+      "decodedTextureBytes": 3145728
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "relay-09",
+  "title": "Relay 09",
+  "knowledgeGoal": "Time a discharge against the open phase of an oscillating shield.",
+  "genre": "third-person arena action",
+  "entry": "game/index.html",
+  "version": "0.1.0",
+  "minutes": 1,
+  "i18n": { "locales": ["zh-CN", "en"], "default": "en", "dir": "game/i18n" },
+  "inputWitness": {
+    "version": 2,
+    "cases": [
+      {
+        "id": "mouse-capture",
+        "events": [{ "kind": "click", "target": "#lock" }],
+        "expect": { "source": "pointerLock", "target": "#arena", "equals": true }
+      },
+      {
+        "id": "mouse-steer",
+        "events": [
+          { "kind": "click", "target": "#lock" },
+          { "kind": "key", "key": "KeyX", "when": { "source": "pointerLock", "target": "#arena", "equals": true } },
+          { "kind": "pointer", "x": 900, "y": 420, "when": { "source": "state", "path": ["turn"], "atLeast": 16 } }
+        ],
+        "expect": { "source": "state", "path": ["yaw"], "changes": true }
+      }
+    ]
+  },
+  "baselines": { "informed": "agents/informed.mjs" },
+  "env": {
+    "version": 1,
+    "observationSpace": {
+      "type": "object",
+      "required": ["x", "y", "z", "yaw", "turn", "armor", "maxArmor", "ticksLeft", "charge", "keeper", "shieldOpen", "scoutActive", "relayActive", "hold"],
+      "properties": {
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "doorOpen": { "type": "boolean" },
+        "z": { "type": "number" },
+        "yaw": { "type": "integer", "minimum": 0, "maximum": 23 },
+        "turn": { "type": "integer", "minimum": 0 },
+        "armor": { "type": "integer", "minimum": 0 },
+        "maxArmor": { "type": "integer", "minimum": 1 },
+        "ticksLeft": { "type": "integer", "minimum": 0 },
+        "charge": { "type": "boolean" },
+        "keeper": { "type": "boolean" },
+        "shieldOpen": { "type": "boolean" },
+        "scoutActive": { "type": "boolean" },
+        "relayActive": { "type": "boolean" },
+        "hold": { "type": "integer", "minimum": 0, "maximum": 7 },
+        "scout": { "type": "object", "properties": { "x": { "type": "number" }, "z": { "type": "number" } } }
+      }
+    },
+    "actionSpace": {
+      "forward": {}, "back": {}, "fire": {}, "wait": {}, "strafe-left": {},
+      "strafe-right": {}, "turn-left": {}, "turn-right": {}, "pulse": {}, "hatch": {}
+    },
+    "tasks": {
+      "splits": { "train": { "from": 100000, "to": 199999 }, "heldout": { "from": 400000, "to": 499999 } },
+      "difficulties": [1, 2, 3],
+      "defaultDifficulty": 2
+    },
+    "capabilities": [{
+      "id": "timed-spatial-capture",
+      "description": "Navigate a 3D arena, line up with a moving scout, time a single pulse against the shield, and hold the relay on a clock.",
+      "eval": { "split": "heldout", "difficulties": [1, 2, 3], "metrics": ["success", "score", "armor", "ticks"] },
+      "leakCheck": "Vary the scout's unrevealed patrol phase at spawn, reset seed and kernel RNG."
+    }]
+  },
+  "look": {
+    "stylisation": "procedural machined-copper relay workshop and articulated maintenance crew",
+    "palette": "warm copper, patinated teal and signal mint",
+    "camera": "shoulder follow, orthographic cutaway and isometric",
+    "conceit": "a working relay room with a timed-core instrument and a maintenance route"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "spring-fair",
+  "world": "Compliance of linear spring rigs",
+  "pack": "bold-comic",
+  "art": {
+    "instrument": "spring",
+    "camera": "Two spring rigs side by side beneath a comic-book calibration dial"
+  },
+  "source": {
+    "id": "spring-networks",
+    "publisher": "Bassam Bamieh, UC Santa Barbara",
+    "version": "Vibrations, Section 1.5",
+    "url": "https://sites.engineering.ucsb.edu/~bamieh/pubs_new/vibrations.pdf#page=32",
+    "section": "1.5, Equations 1.34 and 1.37–1.38",
+    "summary": "Parallel spring stiffnesses add while series spring compliances add. Compliance is the reciprocal of stiffness.",
+    "boundary": "Spring compliance is displacement per force for ideal static linear springs. The rig omits damping, nonlinear response, preload and failure strength."
+  },
+  "locales": {
+    "en": {
+      "title": "Spring Fair",
+      "setting": "Spring rig trials",
+      "component": "Spring",
+      "measurement": "Compliance",
+      "unit": "mm/N",
+      "series": "Extend",
+      "parallel": "Brace",
+      "rival": "Rook",
+      "first": "Play the Extend card.",
+      "confirm": "The extension raises the reading to {raised}.",
+      "next": "Play Brace to hit {target}.",
+      "openingDone": "On target. Lock the reading."
+    },
+    "zh-CN": {
+      "title": "弹簧擂台",
+      "setting": "弹簧装置赛",
+      "component": "弹簧",
+      "measurement": "柔度",
+      "unit": "mm/N",
+      "series": "接长",
+      "parallel": "并撑",
+      "rival": "洛克",
+      "first": "打出接长牌。",
+      "confirm": "接长把读数提高到 {raised}。",
+      "next": "打出并撑牌，命中 {target}。",
+      "openingDone": "命中目标。锁定读数。"
+    }
+  }
+}

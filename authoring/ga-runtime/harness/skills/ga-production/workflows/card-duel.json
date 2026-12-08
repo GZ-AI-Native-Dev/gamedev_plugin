@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/duel.md": {
+      "Zones and order": 16,
+      "Power budget": 16,
+      "Draw and counterplay": 14
+    }
+  },
+  "data": [
+    {
+      "path": "design/deck-list.json",
+      "minRows": 4,
+      "fields": {
+        "id": "id",
+        "worldVerb": "text",
+        "cost": "nonnegative",
+        "copies": "positiveInt",
+        "effect": "text",
+        "counter": "text"
+      },
+      "uniqueBy": "id"
+    }
+  ],
+  "files": []
+}

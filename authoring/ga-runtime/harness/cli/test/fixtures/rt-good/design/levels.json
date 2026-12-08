@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "training",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "rules": ["K1"],
+      "newConcepts": ["Steering across lanes", "Reading the crossing"],
+      "goal": "Collect four sparks. Striped training barriers are harmless."
+    },
+    {
+      "id": "traffic",
+      "kind": "practise",
+      "intendedDifficulty": 3,
+      "rules": ["K1"],
+      "newConcepts": ["A collision ends the run"],
+      "goal": "Dodge the live barriers and collect sparks."
+    },
+    {
+      "id": "narrow",
+      "kind": "test",
+      "intendedDifficulty": 5,
+      "rules": ["K1"],
+      "newConcepts": [],
+      "goal": "Find the one open lane at each crossing."
+    }
+  ]
+}

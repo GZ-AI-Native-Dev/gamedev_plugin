@@ -1,0 +1,41 @@
+{
+  "id": "new-game",
+  "title": "New game",
+  "tagline": "",
+  "knowledgeGoal": "Allocate water to maturing crops before frost.",
+  "genre": "turn-based farming",
+  "minutes": 15,
+  "entry": "game/index.html",
+  "viewport": { "width": 1280, "height": 720 },
+  "playtest": { "episodes": 12, "randomEpisodes": 40, "idleEpisodes": 6, "maxSteps": 600, "minWinSteps": 20, "rollouts": 4, "rolloutDepth": 24 },
+  "version": "0.1.0",
+  "i18n": { "locales": ["zh-CN", "en"], "default": "en", "dir": "game/i18n" },
+  "baselines": { "informed": "agents/informed.mjs" },
+  "env": {
+    "version": 1,
+    "observationSpace": {
+      "type": "object",
+      "required": ["day", "days", "target", "harvests", "growth"],
+      "properties": {
+        "day": { "type": "integer", "minimum": 1 },
+        "days": { "type": "integer", "minimum": 1 },
+        "target": { "type": "integer", "minimum": 1 },
+        "harvests": { "type": "integer", "minimum": 0 },
+        "waterLeft": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "growth": { "type": "array", "maxItems": 3, "items": { "type": "integer", "minimum": 0, "maximum": 2 } }
+      }
+    },
+    "actionSpace": { "tend-plot-0": {}, "tend-plot-1": {}, "tend-plot-2": {}, "wait": {} },
+    "tasks": {
+      "splits": { "train": { "from": 100000, "to": 199999 }, "heldout": { "from": 400000, "to": 499999 }, "showcase": { "from": 600000, "to": 699999 } },
+      "difficulties": [1, 2, 3],
+      "defaultDifficulty": 1
+    },
+    "capabilities": [{
+      "id": "harvest-budgeting",
+      "description": "Allocate today's limited water to ripen crops before frost with an uncertain supply on future days.",
+      "eval": { "split": "heldout", "difficulties": [1, 2, 3], "metrics": ["success", "score"] },
+      "leakCheck": "Vary future water deliveries, reset seed and kernel RNG while keeping the current supply fixed."
+    }]
+  }
+}

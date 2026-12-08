@@ -1,0 +1,78 @@
+{
+  "browserTier": 2,
+  "rounds": 5,
+  "start": 43,
+  "stride": 4,
+  "buffer": 2,
+  "coyote": 2,
+  "dock": 16,
+  "openingBudget": 95,
+  "physics": {
+    "run": 1.7,
+    "speed": 9.65,
+    "jump": 5.55,
+    "gravity": 0.78
+  },
+  "tiers": [
+    {
+      "width": 28,
+      "budget": 90,
+      "runway": 23,
+      "lowering": 4
+    },
+    {
+      "width": 12,
+      "budget": 54,
+      "runway": 12,
+      "lowering": 2
+    },
+    {
+      "width": 0,
+      "budget": 33,
+      "runway": 0,
+      "lowering": 0
+    }
+  ],
+  "rooms": [
+    [
+      112,
+      130,
+      248,
+      2,
+      0.85,
+      0
+    ],
+    [
+      104,
+      162,
+      242,
+      5,
+      1.55,
+      5
+    ],
+    [
+      112,
+      177,
+      238,
+      10,
+      0.85,
+      5
+    ],
+    [
+      92,
+      134,
+      173,
+      9,
+      1.15,
+      5
+    ],
+    [
+      110,
+      181,
+      232,
+      7,
+      0.7,
+      6
+    ]
+  ]
+}

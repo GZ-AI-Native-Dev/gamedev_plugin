@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>游戏验收</title>
+<style>
+  :root { color-scheme:dark; font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif; background:#101923; color:#ecf4ff }
+  * { box-sizing:border-box }
+  body { margin:0 }
+  main { max-width:960px; margin:auto; padding:clamp(18px,4vw,44px) }
+  h1 { margin:0; font-size:clamp(25px,4vw,34px) }
+  p { margin:6px 0 20px; color:#a7bbcf }
+  section { padding:clamp(14px,3vw,22px); border:1px solid #304359; border-radius:14px; background:#182635 }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; align-items:center }
+  select,button { min-height:40px; max-width:100%; font:inherit; padding:7px 12px; border-radius:8px; border:1px solid #40566b }
+  select { background:#111e2b; color:#ecf4ff; min-width:140px }
+  button { background:#a1eee3; color:#10262d; font-weight:650; cursor:pointer }
+  button:disabled { opacity:.55; cursor:wait }
+  :focus-visible { outline:2px solid #a1eee3; outline-offset:2px }
+  output { display:block; margin-top:13px; font-weight:600; overflow-wrap:anywhere }
+  ul { margin:10px 0 0; padding:0; list-style:none }
+  li { display:grid; grid-template-columns:minmax(82px,124px) 6.5em minmax(0,1fr); align-items:start; gap:9px; padding:9px 0; border-top:1px solid #304359; overflow-wrap:anywhere }
+  .pass { color:#a1eee3 }
+  .fail { color:#ffc2bb }
+  .pending { color:#edcc96 }
+  details { margin-top:16px }
+  pre { max-height:400px; overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; font-size:12px }
+  @media(max-width:500px) { li {grid-template-columns:1fr auto} li span:last-child {grid-column:1/-1} }
+</style>
+<script src="/verification-ui.js" defer></script>
+</head>
+<body><main>
+  <h1>游戏验收</h1>
+  <p>运行 Game-Anything 完整验收。测试会启动本地浏览器，可能持续几分钟。</p>
+  <section>
+    <div class="controls">
+      <label for="game">已上架游戏</label>
+      <select id="game" disabled></select>
+      <button id="start" type="button" disabled>运行完整验收</button>
+    </div>
+    <output id="status" role="status"></output>
+    <ul id="suites"></ul>
+    <details id="report" hidden><summary>查看完整报告</summary><pre></pre></details>
+  </section>
+</main></body>
+</html>

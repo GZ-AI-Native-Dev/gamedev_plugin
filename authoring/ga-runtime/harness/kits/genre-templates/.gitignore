@@ -1,0 +1,20 @@
+# Keep replay media local. Verification JSON and Markdown may be reviewed.
+*/qa/**/*.png
+*/qa/**/*.jpg
+*/qa/**/*.jpeg
+*/qa/**/*.webp
+*/qa/**/*.webm
+*/qa/**/*.mp4
+*/qa/**/*.wav
+*/qa/**/*.ogg
+*/qa/**/*.mp3
+*/qa/sessions/
+*/production/evidence/**/*.png
+*/production/evidence/**/*.jpg
+*/production/evidence/**/*.jpeg
+*/production/evidence/**/*.webp
+*/production/evidence/**/*.webm
+*/production/evidence/**/*.mp4
+*/production/evidence/**/*.wav
+*/production/evidence/**/*.ogg
+*/production/evidence/**/*.mp3

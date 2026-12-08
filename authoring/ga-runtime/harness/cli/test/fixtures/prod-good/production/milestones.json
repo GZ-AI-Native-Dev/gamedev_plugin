@@ -1,0 +1,75 @@
+[
+  {
+    "id": "first-crossing",
+    "kind": "graybox",
+    "scope": "One ford resolves the delivery and restarts",
+    "deliverables": [
+      "Playable route for first-crossing"
+    ],
+    "gates": [
+      "launch",
+      "render",
+      "input",
+      "determinism",
+      "restart",
+      "coreLoop"
+    ]
+  },
+  {
+    "id": "spring-council",
+    "kind": "vertical-slice",
+    "scope": "One watershed from ford to council with two countries",
+    "deliverables": [
+      "Playable route for spring-council"
+    ],
+    "gates": [
+      "validate",
+      "playtest",
+      "production",
+      "notext",
+      "ux",
+      "feel",
+      "art",
+      "blind"
+    ]
+  },
+  {
+    "id": "western-flats",
+    "kind": "content",
+    "scope": "Add the western flats route through existing data",
+    "deliverables": [
+      "Playable route for western-flats"
+    ],
+    "gates": [
+      "validate",
+      "playtest",
+      "production"
+    ]
+  },
+  {
+    "id": "the-delta",
+    "kind": "content-complete",
+    "scope": "Add the coastal delta and reconcile both era inventories",
+    "deliverables": [
+      "Playable route for the-delta"
+    ],
+    "gates": [
+      "validate",
+      "playtest",
+      "production",
+      "assets",
+      "spec"
+    ]
+  },
+  {
+    "id": "open-the-lock",
+    "kind": "polish",
+    "scope": "Tune the readable crossing and verify the release package",
+    "deliverables": [
+      "Playable route for open-the-lock"
+    ],
+    "gates": [
+      "verify"
+    ]
+  }
+]

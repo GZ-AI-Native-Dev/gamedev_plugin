@@ -1,0 +1,18 @@
+/* Local fallback when opening the source template directly. ga init replaces this sheet. */
+:root {
+  --ga-surface: #fbf1d5; --ga-sky: #d6d5ba; --ga-ink: #242a23; --ga-accent: #416651;
+  --ga-ground: #9b9879; --ga-on-accent: #fff8d9; --ga-night: #515244; --ga-success: #416651;
+  --ga-type-label: 18px; --ga-type-title: 30px; --ga-type-display: 56px;
+  --ga-space-xs: 4px; --ga-space-sm: 8px; --ga-space-md: 12px; --ga-space-lg: 20px; --ga-space-xl: 28px;
+  --ga-radius-icon: 50%;
+  --ga-type-fluid-title: clamp(var(--ga-type-label), 4vw, var(--ga-type-title));
+  --ga-type-fluid-display: clamp(var(--ga-type-title), 6vw, var(--ga-type-display));
+  --ga-type-ceremony: clamp(var(--ga-type-title), 10vw, var(--ga-type-display));
+  --ga-border: 2px; --ga-radius-action: 5px; --ga-fast: 140ms; --ga-action: 900ms; --ga-ease: ease-out;
+  color: var(--ga-ink); background: var(--ga-sky); font: 17px/1.3 system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+.ga-button, .ga-hud, .ga-dialogue, .ga-tooltip, .ga-toast { color: var(--ga-ink); background: var(--ga-surface); border: var(--ga-border) solid var(--ga-ink); padding: 4px 8px; }
+.ga-button { font: inherit; min-width: 44px; min-height: 44px; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { :root { --ga-fast: 0ms; --ga-action: 0ms; } }

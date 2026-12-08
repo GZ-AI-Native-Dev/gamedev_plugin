@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "Series raises the reading. Parallel lowers it. The order determines the final reading."
+      ],
+      "rules": [
+        "K1",
+        "S1"
+      ],
+      "goal": "Bring the overshoot back to the target."
+    },
+    {
+      "id": "heats",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "S1"
+      ],
+      "goal": "Carry spare parts into tighter heats."
+    },
+    {
+      "id": "final",
+      "kind": "climax",
+      "intendedDifficulty": 3,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "S1"
+      ],
+      "goal": "Qualify and finish ahead with the tightest tolerance."
+    }
+  ],
+  "sessionMinutes": 3,
+  "turnPressure": {
+    "turnPath": [
+      "round"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 1,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 7,
+        "intendedDifficulty": 3
+      }
+    ]
+  }
+}

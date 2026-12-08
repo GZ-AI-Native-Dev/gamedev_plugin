@@ -1,0 +1,3 @@
+.ga-button { border-block-end-width: 4px; }
+.ga-hud { background: var(--ga-surface); color: var(--ga-ink); }
+.ga-toast { border-color: var(--ga-ink); border-block-end-width: 4px; }

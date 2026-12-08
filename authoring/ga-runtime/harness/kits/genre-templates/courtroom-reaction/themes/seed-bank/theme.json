@@ -1,0 +1,128 @@
+{
+  "id": "cold-intake",
+  "pack": "monochrome-dither",
+  "world": "Dry Valley Seed Bank",
+  "domain": "Intake checks for a fictional heritage seed bank",
+  "art": {
+    "machine": "vault",
+    "symbols": [
+      "#",
+      "↥",
+      "⇥",
+      "±",
+      "⚑",
+      "✎",
+      "▤"
+    ]
+  },
+  "locales": {
+    "en": {
+      "title": "Cold Intake",
+      "room": "Dry Valley Seed Bank",
+      "speaker": "Intake attendant",
+      "sheet": "Signed intake ledger",
+      "wire": "Vault intercom",
+      "subject": "Intake slip",
+      "hold": "HOLD THE TRAY",
+      "sent": "THE TRAYS ARE STORED",
+      "stalled": "WAITING AT INTAKE",
+      "lost": "INTAKE REJECTED",
+      "stopped": "INTAKE DESK CLOSED",
+      "goal": "Store the collection with {target} trust. Stop any tray that disagrees with the ledger.",
+      "scenarios": {
+        "upland-lots": "Upland lots",
+        "valley-lots": "Valley lots"
+      },
+      "acts": {
+        "opening": "First intake",
+        "rush": "Tray transfer",
+        "closing": "Vault close"
+      },
+      "fields": {
+        "leading": "LOT CODE",
+        "hearsay": "COLLECTION",
+        "relevance": "VAULT ROW",
+        "speculation": "PACKETS",
+        "character": "SEAL STATE",
+        "expert": "SIGN-OFF",
+        "authentication": "LEDGER REF"
+      },
+      "grounds": {
+        "leading": "Lot code",
+        "hearsay": "Collection",
+        "relevance": "Vault row",
+        "speculation": "Packets",
+        "character": "Seal state",
+        "expert": "Sign-off",
+        "authentication": "Ledger ref"
+      },
+      "values": {
+        "Fen": "Fen",
+        "Mesa": "Mesa",
+        "Aspen": "Aspen",
+        "Row A": "Row A",
+        "Row B": "Row B",
+        "Row C": "Row C",
+        "Sealed": "Sealed",
+        "Open": "Open",
+        "Gao": "Gao",
+        "Wei": "Wei",
+        "Shen": "Shen"
+      }
+    },
+    "zh-CN": {
+      "title": "冷库验收",
+      "room": "旱谷种子库",
+      "speaker": "收储员",
+      "sheet": "签字收储单",
+      "wire": "库房对讲机",
+      "subject": "收储单",
+      "hold": "暂扣托盘",
+      "sent": "托盘已入库",
+      "stalled": "托盘仍待验收",
+      "lost": "本批拒收",
+      "stopped": "验收台已关闭",
+      "goal": "让信任值达到 {target} 并完成入库。口头交接与收储单不符时，及时叫停。",
+      "scenarios": {
+        "upland-lots": "高地种批",
+        "valley-lots": "谷地种批"
+      },
+      "acts": {
+        "opening": "首批验收",
+        "rush": "托盘移交",
+        "closing": "冷库关门"
+      },
+      "fields": {
+        "leading": "种批号",
+        "hearsay": "来源地",
+        "relevance": "库架",
+        "speculation": "袋数",
+        "character": "封签状态",
+        "expert": "签字人",
+        "authentication": "底册编号"
+      },
+      "grounds": {
+        "leading": "种批号",
+        "hearsay": "来源地",
+        "relevance": "库架",
+        "speculation": "袋数",
+        "character": "封签状态",
+        "expert": "签字人",
+        "authentication": "底册编号"
+      },
+      "values": {
+        "Fen": "低湿地",
+        "Mesa": "方台地",
+        "Aspen": "白杨坡",
+        "Row A": "甲架",
+        "Row B": "乙架",
+        "Row C": "丙架",
+        "Sealed": "完好",
+        "Open": "已拆",
+        "Gao": "高",
+        "Wei": "魏",
+        "Shen": "沈"
+      }
+    }
+  }
+}

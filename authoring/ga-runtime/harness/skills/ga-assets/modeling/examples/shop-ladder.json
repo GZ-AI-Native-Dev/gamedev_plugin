@@ -1,0 +1,8 @@
+{
+  "id": "shop-ladder",
+  "family": "ladder-stand",
+  "pack": "workshop-model",
+  "meters": [0.83, 0.72, 1.29],
+  "max_triangles": 120,
+  "palette": { "frame": "#253d3f", "accent": "#579b8f", "base": "#fff1cb" }
+}

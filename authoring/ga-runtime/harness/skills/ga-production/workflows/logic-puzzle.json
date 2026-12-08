@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/puzzle.md": {
+      "Rule resolver": 16,
+      "Solution contract": 16,
+      "Difficulty and undo": 14
+    }
+  },
+  "data": [
+    {
+      "path": "design/puzzle-checks.json",
+      "minRows": 3,
+      "fields": {
+        "beat": "id",
+        "solutionMode": [
+          "unique",
+          "multiple"
+        ],
+        "solutions": "positiveInt",
+        "minMoves": "nonnegativeInt",
+        "statesExplored": "positiveInt"
+      },
+      "uniqueBy": "beat",
+      "coverBeats": "beat",
+      "uniqueSolutions": true
+    }
+  ],
+  "files": [
+    {
+      "path": "design/solver.mjs",
+      "kind": "source"
+    }
+  ]
+}

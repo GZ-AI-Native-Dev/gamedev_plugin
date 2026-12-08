@@ -1,0 +1,8 @@
+.ga-button, .ga-panel, .ga-dialogue, .ga-tooltip, .ga-hud, .ga-menu, .ga-card, .ga-toast {
+  border-radius: var(--ga-radius-edge);
+  box-shadow: var(--ga-shadow);
+}
+
+.ga-button { border-radius: var(--ga-radius-action); }
+.ga-button:active:not(:disabled) { transform: none; }
+.ga-hud { font-variant-numeric: tabular-nums; }

@@ -1,0 +1,25 @@
+{
+  "id": "floodlight-trial",
+  "world": "After-dark electric kart time trials at a school test track",
+  "pack": "monochrome-dither",
+  "art": {
+    "setting": "night",
+    "course": 2,
+    "car": "#f1f4e5",
+    "mark": "#f1f4e5"
+  },
+  "locales": {
+    "en": {
+      "title": "Floodlight Trial",
+      "surfaceDry": "Dry asphalt",
+      "surfaceWet": "Dew on asphalt",
+      "subtitle": "Technical College Test Loop"
+    },
+    "zh-CN": {
+      "title": "夜灯计时赛",
+      "surfaceDry": "干燥沥青",
+      "surfaceWet": "沥青结露",
+      "subtitle": "技术学院试车环道"
+    }
+  }
+}

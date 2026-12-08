@@ -1,0 +1,170 @@
+{
+  "id": "env-market",
+  "title": "Corner Market",
+  "knowledgeGoal": "Allocate perishable stock and price it against uncertain foot traffic.",
+  "genre": "management sim",
+  "entry": "game/index.html",
+  "version": "0.1.0",
+  "minutes": 5,
+  "playtest": {
+    "maxSteps": 100
+  },
+  "look": {
+    "stylisation": "painted miniature grocery cutaway",
+    "palette": "ink teal butcher paper persimmon",
+    "camera": "open-front angled shop diagonal",
+    "conceit": "corner-shop enamel signs and waxed produce crates"
+  },
+  "baselines": {
+    "informed": "agents/informed.mjs"
+  },
+  "env": {
+    "version": 1,
+    "observationSpace": {
+      "type": "object",
+      "properties": {
+        "day": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 14
+        },
+        "days": {
+          "enum": [
+            14
+          ]
+        },
+        "weekday": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "weather": {
+          "enum": [
+            "fair",
+            "rain"
+          ]
+        },
+        "forecast": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cash": {
+          "type": "integer"
+        },
+        "fresh": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "aged": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sales": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "waste": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "rent": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "target": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "price": {
+          "enum": [
+            8,
+            11,
+            14
+          ]
+        },
+        "rival": {
+          "type": "boolean"
+        }
+      }
+    },
+    "actionSpace": {
+      "crate-half": {},
+      "crate-full": {},
+      "discount": {},
+      "premium": {},
+      "open": {}
+    },
+    "seats": {
+      "mode": "turn",
+      "ids": [
+        "player",
+        "rival"
+      ]
+    },
+    "tasks": {
+      "splits": {
+        "train": {
+          "from": 100000,
+          "to": 199999
+        },
+        "heldout": {
+          "from": 400000,
+          "to": 499999
+        },
+        "showcase": {
+          "from": 700000,
+          "to": 709999
+        }
+      },
+      "difficulties": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "defaultDifficulty": 3,
+      "scenarios": [
+        "solo",
+        "rival"
+      ]
+    },
+    "capabilities": [
+      {
+        "id": "perishable-stock-allocation",
+        "description": "Allocate working capital to perishable inventory against partial information over 14 trading days.",
+        "eval": {
+          "split": "heldout",
+          "scenario": "solo",
+          "difficulties": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "metrics": [
+            "verified success",
+            "net cash after rent",
+            "expired inventory"
+          ]
+        },
+        "leakCheck": "Perturb seeded demand shocks, future weather, RNG and private rival quantities while preserving each seat projection."
+      }
+    ],
+    "ladder": [
+      {
+        "name": "random",
+        "rating": 800
+      },
+      {
+        "name": "informed",
+        "rating": 1200
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>构建后端设置</title>
+<style>
+  :root {
+    color-scheme: dark;
+    font: 14px/1.55 system-ui, "Microsoft YaHei", sans-serif;
+    color: #ecf4ff;
+    background: #101923;
+    --muted: #9db0c3;
+    --line: #304359;
+    --well: #111e2b;
+    --accent: #a1eee3;
+  }
+  * { box-sizing: border-box }
+  body { margin: 0; min-width: 0 }
+  main { max-width: 1080px; margin: auto; padding: clamp(18px, 4vw, 46px) }
+  .heading { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 26px }
+  .heading-mark {
+    flex: 0 0 7px; align-self: stretch; border-radius: 8px;
+    background: linear-gradient(#9ce9dd, #4595b5);
+  }
+  h1, h2, p { margin: 0 }
+  h1 { font-size: clamp(24px, 3.4vw, 33px); line-height: 1.2; letter-spacing: -.025em }
+  h2 { font-size: 16px; line-height: 1.4 }
+  .heading p, .section-copy { margin-top: 6px; color: var(--muted) }
+  form { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(235px, 1fr); gap: 16px; align-items: start }
+  .panel { min-width: 0; padding: clamp(16px, 3vw, 24px); border: 1px solid var(--line); border-radius: 15px; background: #182635 }
+  .fields { display: grid; gap: 16px; margin-top: 20px }
+  label { display: grid; min-width: 0; gap: 5px; font-weight: 600 }
+  small { color: var(--muted); line-height: 1.5; font-weight: 400 }
+  input, button {
+    min-height: 40px; border: 1px solid var(--line); border-radius: 8px;
+    color: inherit; font: inherit;
+  }
+  input { width: 100%; min-width: 0; background: var(--well); padding: 8px 11px }
+  input::placeholder { color: #8296a9 }
+  input:hover, button:hover { border-color: #7194a6 }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+  button { padding: 8px 14px; background: #22364a; cursor: pointer; font-weight: 650 }
+  button:disabled { opacity: .55; cursor: wait }
+  button[type=submit] { background: #a1eee3; border-color: #a1eee3; color: #10262d }
+  button[type=submit]:enabled:hover { background: #c0faf1 }
+  .save-row { display: flex; align-items: flex-start; gap: 12px; margin-top: 20px }
+  output { display: block; color: var(--muted); overflow-wrap: anywhere; font-size: 13px }
+  output:empty { display: none }
+  output[data-tone=success] { color: var(--accent) }
+  output[data-tone=error] { color: #ffc2bb }
+  .save-row output { align-self: center }
+  .diagnostics { display: grid; gap: 16px }
+  .status { display: flex; align-items: center; gap: 8px; color: var(--muted); margin-top: 8px; overflow-wrap: anywhere }
+  .status::before { content: ""; flex: 0 0 7px; height: 7px; border-radius: 50%; background: currentColor }
+  .status[data-configured=true] { color: var(--accent) }
+  .tests { display: grid; gap: 14px; margin-top: 16px }
+  .test { display: grid; justify-items: start; gap: 6px }
+  .test + .test { border-top: 1px solid var(--line); padding-top: 14px }
+  .test output { width: 100%; padding: 8px 10px; background: var(--well); border-radius: 6px }
+  @media (max-width: 665px) { form { grid-template-columns: minmax(0, 1fr) } }
+</style>
+<script src="/settings-ui.js" defer></script>
+</head>
+<body>
+<main>
+  <header class="heading">
+    <span class="heading-mark" aria-hidden="true"></span>
+    <div>
+      <h1>构建后端</h1>
+      <p>配置 Craft Anything 的独立构建测试后端。/make-game 默认使用当前会话模型。</p>
+    </div>
+  </header>
+  <form id="settings">
+    <section class="panel" aria-labelledby="config-title">
+      <h2 id="config-title">模型配置</h2>
+      <p class="section-copy">支持百炼、自建中转站和本地 OpenAI 兼容接口。</p>
+      <div class="fields">
+        <label>接口地址
+          <input name="baseUrl" type="url" autocomplete="off" required placeholder="https://api.example.com/v1" aria-describedby="url-hint">
+          <small id="url-hint">填写 Base URL，末尾无需加 /chat/completions。</small>
+        </label>
+        <label>模型名称
+          <input name="model" autocomplete="off" required maxlength="150" placeholder="填入服务商提供的模型 ID">
+        </label>
+        <label>API Key
+          <input name="key" type="password" autocomplete="off" maxlength="4096" aria-describedby="key-hint">
+          <small id="key-hint">本机无鉴权接口可留空。</small>
+        </label>
+      </div>
+      <div class="save-row">
+        <button type="submit">保存配置</button>
+        <output id="message" role="status"></output>
+      </div>
+    </section>
+    <aside class="diagnostics" aria-label="后端状态和测试">
+      <section class="panel">
+        <h2>当前后端</h2>
+        <p id="backend-status" class="status" role="status">正在读取…</p>
+      </section>
+      <section class="panel">
+        <h2>检查配置</h2>
+        <div class="tests">
+          <div class="test">
+            <button id="connection" type="button">测试连接</button>
+            <small>发送一次模型请求，检查接口能否响应。</small>
+            <output id="connection-result" role="status"></output>
+          </div>
+          <div class="test">
+            <button id="build" type="button">测试构建</button>
+            <small>在本机生成并验证一个小游戏，会使用 CPU、内存和磁盘。远程模型可能产生费用。</small>
+            <output id="progress" role="status"></output>
+          </div>
+        </div>
+      </section>
+    </aside>
+  </form>
+</main>
+</body>
+</html>

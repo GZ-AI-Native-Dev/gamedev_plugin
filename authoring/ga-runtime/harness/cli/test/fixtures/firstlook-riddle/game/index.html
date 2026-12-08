@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>Canal fixture</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #98a078; color: #242e26; font: 20px system-ui, sans-serif; }
+  h1, p { margin: 0; }
+  header { position: absolute; z-index: 1; top: 5%; left: 5%; background: #f2e6c4; padding: 16px 24px; }
+  header p { margin-top: 6px; }
+  [data-ga-goal] { color: #192b28; font-weight: 750; }
+  svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .target { position: absolute; text-align: center; transform: translateX(-50%); }
+  .gate { left: 55%; top: 52%; }
+  .boat { left: 33%; top: 72%; }
+  .target p, #message { background: #f2e6c4; padding: 6px 12px; margin-bottom: 6px; }
+  button { cursor: pointer; border: 2px solid #f4df9d; background: #3b4636; color: #fff6db;
+    padding: 8px 16px; font: inherit; font-weight: 700; }
+  #message { position: absolute; top: 42%; left: 55%; transform: translateX(-50%); }
+  [hidden] { display: none !important; }
+</style>
+<header>
+  <h1 data-ga-copy="title"></h1>
+  <p data-ga-copy="subtitle"></p>
+  <p data-ga-goal></p>
+</header>
+<main data-ga-world>
+  <svg viewBox="0 0 1280 720" preserveAspectRatio="none" role="presentation">
+    <defs>
+      <pattern id="ripple" width="120" height="55" patternUnits="userSpaceOnUse">
+        <path d="M8 26h40m10 0h10m18 19h20" stroke="#c4dde0" stroke-width="3" stroke-linecap="round" opacity=".4"/>
+      </pattern>
+    </defs>
+    <path fill="#b4a27b" d="M0 294 1280 215v440L0 713Z"/>
+    <path fill="#448c94" d="M0 316 1280 241v385L0 682Z"/>
+    <path fill="url(#ripple)" d="M0 316 1280 241v385L0 682Z"/>
+    <g fill="#616e47">
+      <path d="M87 290q20-110 42 0zm64-7q-4-125 31-4zm950-50q34-115 45-4zm49-4q5-151 29-12z"/>
+      <path d="M67 702q26-88 35-5zm999-39q5-92 28-1zm57 1q15-100 30-4z"/>
+    </g>
+    <path fill="#5b5145" d="M651 282h26v373h-26zm81-7h26v377h-26z"/>
+    <path id="gate" fill="#a14f35" stroke="#5b5145" stroke-width="6" d="M655 355h98v289h-98z"/>
+    <g id="boat">
+      <path fill="#774634" stroke="#e6c698" stroke-width="5" d="M311 450h170l43 55-43 56H311l-22-56z"/>
+      <path fill="#d8a66a" d="M331 471h57v69h-57zm67 0h57v69h-57z"/>
+      <path d="M331 507h124" stroke="#6d4d37" stroke-width="5"/>
+    </g>
+  </svg>
+  <div class="target gate" id="first">
+    <p data-ga-prompt="raise-gate"></p>
+    <button data-ga-action="raise-gate"></button>
+  </div>
+  <div class="target boat" id="second" hidden>
+    <p data-ga-prompt="move-boat"></p>
+    <button data-ga-action="move-boat"></button>
+  </div>
+  <p id="message" hidden></p>
+</main>
+<script type="module">
+  const query = (selector) => document.querySelector(selector);
+  const lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'zh-CN';
+  const words = await (await fetch(`i18n/${lang}.json`)).json();
+  document.documentElement.lang = lang;
+  document.title = words.title;
+  for (const [key, selector] of [
+    ['title', '[data-ga-copy="title"]'], ['subtitle', '[data-ga-copy="subtitle"]'], ['goal', '[data-ga-goal]'],
+    ['raise', '[data-ga-action="raise-gate"]'], ['raisePrompt', '[data-ga-prompt="raise-gate"]'],
+    ['move', '[data-ga-action="move-boat"]'], ['movePrompt', '[data-ga-prompt="move-boat"]'],
+  ]) query(selector).textContent = words[key];
+  let beat = 0;
+  const render = () => {
+    query('#first').hidden = beat !== 0;
+    query('#second').hidden = beat !== 1;
+    query('#gate').style.transform = beat ? 'translateY(-140px)' : '';
+    query('#boat').style.transform = beat === 2 ? 'translateX(580px)' : '';
+    const message = query('#message');
+    message.hidden = beat === 0;
+    message.textContent = beat === 2 ? words.won : words.raised;
+    if (beat === 1) message.dataset.gaConfirmed = 'raise-gate';
+    else delete message.dataset.gaConfirmed;
+  };
+  const legal = () => beat < 2 ? [{ id: beat ? 'move-boat' : 'raise-gate' }] : [];
+  const step = (action) => {
+    if (legal().some(({ id }) => id === (action.id ?? action))) { beat++; render(); }
+  };
+  document.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-ga-action]');
+    if (button) step(button.dataset.gaAction);
+  });
+  window.__GA__ = {
+    version: 1, legalActions: legal, step, state: () => ({ beat }),
+    status: () => beat === 2 ? 'won' : 'playing',
+    reset: () => { beat = 0; render(); },
+    snapshot: () => ({ beat }),
+    restore: (snapshot) => { beat = snapshot.beat; render(); },
+  };
+  render();
+</script>
+</html>

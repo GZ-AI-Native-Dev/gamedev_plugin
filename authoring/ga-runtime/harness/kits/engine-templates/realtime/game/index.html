@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title"></title>
+  <link rel="stylesheet" href="graybox.css" data-ga-graybox>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="ga-kernel.js"></script>
+  <script defer src="rules.js"></script>
+  <script defer src="clock.js"></script>
+  <script defer src="action-feel.js"></script>
+  <script defer src="i18n.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <main>
+    <header data-ga-hud>
+      <h1 data-i18n="title"></h1>
+      <p id="score"></p>
+    </header>
+    <p id="goal" data-ga-hud></p>
+    <canvas id="yard" data-ga-world data-ga-art-stage width="720" height="320" role="img"
+      data-i18n-label="a11y.yard"></canvas>
+    <div class="status" data-ga-hud>
+      <p id="message" role="status"></p>
+      <button class="ga-button" id="restart" type="button" data-ga-ui="restart" data-i18n="control.restart"></button>
+    </div>
+    <div class="controls" data-ga-hud role="group" data-i18n-label="a11y.controls">
+      <button class="ga-button" type="button" data-ga-action="left" data-ga-feedback aria-keyshortcuts="ArrowLeft A" data-i18n="control.left"></button>
+      <button class="ga-button" type="button" data-ga-action="wait" data-ga-feedback aria-keyshortcuts="Space" data-i18n="control.wait"></button>
+      <button class="ga-button" type="button" data-ga-action="right" data-ga-feedback aria-keyshortcuts="ArrowRight D" data-i18n="control.right"></button>
+    </div>
+    <p class="keys" data-ga-hud data-i18n="control.keys"></p>
+  </main>
+</body>
+</html>

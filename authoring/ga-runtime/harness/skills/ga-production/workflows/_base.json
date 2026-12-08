@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "documents": {
+    "design/concept.md": {
+      "Pitch": 10,
+      "Core fantasy": 10,
+      "The screen": 16,
+      "Genre and mechanism comparison": 12,
+      "KEEP IF": 8,
+      "KILL IF": 8
+    },
+    "design/prd.md": {
+      "Audience and outcome": 14,
+      "Scope and platform": 14,
+      "Requirements and acceptance": 16,
+      "Risks and constraints": 10,
+      "Full game and slice": 20
+    },
+    "design/design.md": {
+      "Knowledge → mechanic table": 16,
+      "Core loop": 12,
+      "First minute": 14,
+      "Beats": 12,
+      "Win, lose, and recovery": 14,
+      "Progress heuristic": 10,
+      "Knowledge tags": 12,
+      "Scope": 8,
+      "Pillars and camera": 16,
+      "Content and progression": 16,
+      "Agent environment": 20
+    },
+    "design/narrative.md": {
+      "Premise, role, stakes": 14,
+      "World laws": 14,
+      "Cast": 28,
+      "Environment": 12
+    },
+    "design/systems.md": {
+      "Rules and transitions": 18,
+      "Balance and economy": 16,
+      "Edge cases": 12,
+      "Tuning and proof": 14
+    },
+    "design/art.md": {
+      "Identity": 16,
+      "Camera and silhouettes": 14,
+      "Lighting and palette": 14,
+      "Style choice": 16,
+      "Asset pipeline": 14
+    },
+    "design/audio.md": {
+      "Direction": 10,
+      "Event table": 18,
+      "Mix": 10,
+      "Controls and accessibility": 10
+    },
+    "design/flow.md": {
+      "Screens and states": 14,
+      "First minute script": 16,
+      "HUD spec": 12,
+      "Action catalogue": 14,
+      "Feel spec": 12,
+      "Accessibility": 10,
+      "DOM contract": 10
+    },
+    "design/production.md": {
+      "Graybox": 12,
+      "Vertical slice": 22,
+      "Content complete": 12,
+      "Polish": 12,
+      "Content pipeline": 20
+    },
+    "design/playtest.md": {
+      "Test focus": 12,
+      "Sessions and tasks": 16,
+      "Measures and evidence": 14,
+      "Severity and retest": 12
+    },
+    "production/STATE.md": {
+      "Current milestone": 8,
+      "Last verified build": 12,
+      "Open work": 12,
+      "Resume": 12
+    }
+  },
+  "levelDocument": {
+    "path": "design/levels/{beat}.md",
+    "headings": {
+      "Goal": 8,
+      "Layout": 14,
+      "New idea": 8,
+      "Difficulty": 10,
+      "Ceremony": 10,
+      "Misconception": 12
+    }
+  },
+  "data": [
+    {
+      "path": "design/levels.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "kind": [
+          "teach",
+          "practise",
+          "test",
+          "twist",
+          "rest",
+          "climax"
+        ],
+        "intendedDifficulty": "difficulty",
+        "rules": "texts",
+        "newConcepts": "texts",
+        "goal": "text"
+      },
+      "array": "beats",
+      "uniqueBy": "id",
+      "version": 1,
+      "optionalRootFields": {
+        "sessionMinutes": "number"
+      },
+      "optionalFields": {
+        "minutes": "number"
+      },
+      "maxLists": {
+        "newConcepts": 2
+      }
+    },
+    {
+      "path": "design/balance.json",
+      "minRows": 2,
+      "fields": {
+        "id": "id",
+        "unit": "text",
+        "min": "number",
+        "start": "number",
+        "max": "number",
+        "target": "text"
+      },
+      "uniqueBy": "id",
+      "ordered": [
+        [
+          "min",
+          "start",
+          "max"
+        ]
+      ]
+    },
+    {
+      "path": "design/style-frames.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "file": "file",
+        "stylisation": "text",
+        "palette": "text",
+        "camera": "text",
+        "conceit": "text",
+        "status": [
+          "selected",
+          "alternative"
+        ]
+      },
+      "uniqueBy": "id",
+      "exactCounts": {
+        "status": {
+          "selected": 1
+        }
+      },
+      "distinct": [
+        "file"
+      ]
+    },
+    {
+      "path": "design/assets.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "purpose": "text",
+        "size": "text",
+        "states": "nonemptyTexts",
+        "animations": "texts",
+        "source": [
+          "code",
+          "reuse",
+          "made",
+          "pack",
+          "generated"
+        ],
+        "recipe": "text",
+        "costMinutes": "nonnegative",
+        "placement": "text",
+        "costMinorUnits": "nonnegativeInt",
+        "currency": "text"
+      },
+      "uniqueBy": "id"
+    },
+    {
+      "path": "design/audio-events.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "trigger": "text",
+        "bus": [
+          "world",
+          "ui",
+          "music",
+          "ambience"
+        ],
+        "source": "text",
+        "priority": "positiveInt",
+        "lengthMs": "positive",
+        "visualEquivalent": "text"
+      },
+      "uniqueBy": "id"
+    },
+    {
+      "path": "production/milestones.json",
+      "minRows": 5,
+      "fields": {
+        "id": "id",
+        "kind": [
+          "graybox",
+          "vertical-slice",
+          "content",
+          "content-complete",
+          "polish"
+        ],
+        "scope": "text",
+        "deliverables": "nonemptyTexts",
+        "gates": "nonemptyTexts"
+      },
+      "uniqueBy": "id"
+    }
+  ],
+  "files": [
+    {
+      "path": "design/references.md",
+      "minWords": 16
+    }
+  ],
+  "milestoneDocument": {
+    "path": "production/{milestone}.md",
+    "headings": {
+      "Playable scope": 14,
+      "Deliverables and owners": 14,
+      "Exit checks": 14,
+      "Dependencies and risk": 12,
+      "Handoff": 12
+    },
+    "gates": {
+      "graybox": [
+        "launch",
+        "render",
+        "input",
+        "determinism",
+        "restart",
+        "coreLoop"
+      ],
+      "vertical-slice": [
+        "validate",
+        "playtest",
+        "production",
+        "notext",
+        "ux",
+        "feel",
+        "art",
+        "blind"
+      ],
+      "content": [
+        "validate",
+        "playtest",
+        "production"
+      ],
+      "content-complete": [
+        "validate",
+        "playtest",
+        "production",
+        "assets",
+        "spec"
+      ],
+      "polish": [
+        "verify"
+      ]
+    }
+  }
+}

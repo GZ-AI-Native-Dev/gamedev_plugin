@@ -1,0 +1,11 @@
+{
+  "restriction": "SA",
+  "browserTier": 2,
+  "returnTrust": 6,
+  "rushMax": 1,
+  "tiers": [
+    { "minutes": 23, "target": 3, "standby": true },
+    { "minutes": 17, "target": 8, "standby": false },
+    { "minutes": 14, "target": 16, "standby": false }
+  ]
+}

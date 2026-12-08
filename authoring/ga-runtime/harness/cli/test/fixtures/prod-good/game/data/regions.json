@@ -1,0 +1,27 @@
+[
+  {
+    "id": "rise",
+    "terrain": "sheltered bank",
+    "yields": "four sacks",
+    "neighbors": [
+      "fork"
+    ]
+  },
+  {
+    "id": "fork",
+    "terrain": "exposed branch",
+    "yields": "two sacks",
+    "neighbors": [
+      "rise",
+      "delta"
+    ]
+  },
+  {
+    "id": "delta",
+    "terrain": "flooded marsh",
+    "yields": "two sacks until high water",
+    "neighbors": [
+      "fork"
+    ]
+  }
+]

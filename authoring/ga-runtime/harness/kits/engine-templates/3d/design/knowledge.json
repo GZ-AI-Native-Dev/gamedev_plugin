@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "goal": "Read the phase of an oscillating barrier and time a discharge to pass through its opening.",
+  "learner": "An arena-action player approaching the relay.",
+  "rules": [
+    {
+      "id": "K1",
+      "statement": "A pulse can reach the keeper's core while its shield petals are open. Closed petals divert the pulse to ground.",
+      "kind": "skill",
+      "boundary": "fictionalised",
+      "boundaryNote": "The fixed repeating shield cycle and automatic grounding are fictional. The model represents phase-dependent transmission, not real electrical specifications.",
+      "misconception": "A strong pulse always reaches the keeper as long as it is fired within range, regardless of the shield phase.",
+      "misconceptionSource": "Design hypothesis for this arena.",
+      "source": "Shield state machine and pulse resolution in game/rules.js.",
+      "dependsOn": [],
+      "mechanic": "The same pulse choice, at the same distance, either disables the keeper during five open ticks or spends the only charge with the keeper intact during seven closed ticks."
+    }
+  ]
+}

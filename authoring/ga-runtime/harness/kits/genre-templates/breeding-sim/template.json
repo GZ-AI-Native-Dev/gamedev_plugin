@@ -1,0 +1,59 @@
+{
+  "id": "breeding-sim",
+  "family": {
+    "en": "Breeding sim with order management",
+    "zh-CN": "育种经营模拟"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Lamplight Hatchery",
+        "zh-CN": "灯灵孵坊"
+      },
+      "stylePack": "ink-and-paper"
+    },
+    {
+      "id": "clockwork",
+      "title": {
+        "en": "Tin Chorus",
+        "zh-CN": "铁皮合唱团"
+      },
+      "stylePack": "cozy-pixel"
+    },
+    {
+      "id": "kites",
+      "title": {
+        "en": "Ridge Kite Post",
+        "zh-CN": "山脊风筝铺"
+      },
+      "stylePack": "bold-comic"
+    }
+  ],
+  "readme": [
+    "Breeding sim with order management (`breeding-sim`)",
+    "**Lamplight Hatchery**, Ink & Paper. Pair lanternlings, read their inherited traits, and fill four orders.",
+    "**Tin Chorus**, Cozy Pixel. **Ridge Kite Post**, Bold Comic."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      96,
+      88,
+      112,
+      48
+    ],
+    "phone": [
+      2400,
+      84,
+      76,
+      96,
+      40
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "breedingFiles"
+  }
+}

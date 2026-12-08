@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "granary-or-trade-route",
+  "gameId": "civilization",
+  "edition": "vi",
+  "stage": "candidate",
+  "objectiveTags": { "en": ["bottleneck", "constraint", "investment", "growth"], "zh-CN": ["瓶颈", "约束", "投资", "增长"] },
+  "aliases": { "en": ["supply chain", "logistics", "economics", "urban growth", "trade"], "zh-CN": ["供应链", "物流", "经济", "城市增长", "贸易"] },
+  "actions": { "en": ["choose between a granary (housing) and a trade route (food) for the capital"], "zh-CN": ["为首都在粮仓（住房）和商路（粮食）之间做选择"] },
+  "card": {
+    "en": { "title": "Granary or Trade Route", "objective": "Spend build turns on whatever is actually holding the capital back.",
+      "role": "Ruler racing to grow the capital (single player)",
+      "firstAction": "Start a new game with the mod on. At turn 5 the advisor posts the capital's targets; read which input binds before you queue a build.",
+      "success": "The capital reaches each checkpoint's population on time.",
+      "replay": "Later checkpoints come after the city has grown, when the other input binds.",
+      "feedback": "A checkpoint report over the capital: population, housing, food surplus and the binding input", "minutes": 45 },
+    "zh-CN": { "title": "粮仓还是商路", "objective": "把建设回合花在真正卡住首都的地方。",
+      "role": "要让首都按时长大的统治者（单人）",
+      "firstAction": "开启 Mod 后开新局。第 5 回合首都上方会出现目标；先看清卡在哪一项，再排建造。",
+      "success": "首都在每个检查点按时达到人口目标。",
+      "replay": "后面的检查点出现在城市长大以后，那时卡住的是另一项。",
+      "feedback": "首都上方的检查点报告：人口、住房、余粮，以及卡住的那一项", "minutes": 45 }
+  },
+  "parameters": {
+    "checkpoints": {
+      "type": "array", "minItems": 2, "maxItems": 6,
+      "items": {
+        "turn": { "type": "integer", "min": 5, "max": 200 },
+        "population": { "type": "integer", "min": 2, "max": 30 }
+      }
+    },
+    "reportEvery": { "type": "integer", "min": 1, "max": 10 }
+  },
+  "defaults": {
+    "checkpoints": [ { "turn": 30, "population": 5 }, { "turn": 60, "population": 8 }, { "turn": 90, "population": 11 } ],
+    "reportEvery": 5
+  },
+  "bindings": [
+    { "ruleId": "K1", "action": "Build a granary or send a domestic trade route to the capital", "stateChange": "Housing or food surplus of the capital rises",
+      "feedback": "Checkpoint report names the binding input and the growth that follows", "counterexample": "A trade route to a capital already at its housing cap: food piles up, population stalls" },
+    { "ruleId": "K2", "action": "Re-check before the next checkpoint", "stateChange": "Housing and food change as the city grows",
+      "feedback": "The binding input in the report changes", "counterexample": "Building a second food source when housing is now the cap" }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "switchyard-signal",
+  "world": "Bell Junction inland tram depot",
+  "pack": "flat-vector",
+  "art": {
+    "scene": "tram-yard",
+    "symbols": [
+      "▶",
+      "◆",
+      "⋮",
+      "✕",
+      "○"
+    ]
+  },
+  "locales": {
+    "en": {
+      "title": "Switchyard Signal",
+      "subtitle": "Bell Junction dispatch log",
+      "place": "Bell Junction",
+      "outcomes": [
+        "Through run",
+        "Slow run",
+        "Platform queue",
+        "Track jam",
+        "Empty route"
+      ],
+      "clues": [
+        [
+          "Amber ticks",
+          "Red stack",
+          "White tick",
+          "Green run",
+          "Three ticks"
+        ],
+        [
+          "Two bays full",
+          "No wagons",
+          "Bays blocked",
+          "One bay busy",
+          "Bays moving"
+        ],
+        [
+          "Held switch",
+          "Moving cars",
+          "Slow cars",
+          "Empty track",
+          "Cars at berth"
+        ]
+      ],
+      "channels": [
+        "Panel signal",
+        "Yard gate",
+        "Upstream post"
+      ],
+      "measure": "Car count",
+      "rivalName": "Tess",
+      "events": [
+        "Commuter shift",
+        "Depot transfer",
+        "School run",
+        "Fair special"
+      ],
+      "bark": "“I’m filing for the same route as today.”"
+    },
+    "zh-CN": {
+      "title": "岔道风向",
+      "subtitle": "铃桥车场调度日志",
+      "place": "铃桥车场",
+      "outcomes": [
+        "顺畅通行",
+        "慢行",
+        "站台积压",
+        "线路堵塞",
+        "空线"
+      ],
+      "clues": [
+        [
+          "黄灯闪动",
+          "红灯叠亮",
+          "白灯一闪",
+          "绿灯常亮",
+          "三次闪灯"
+        ],
+        [
+          "两股道已满",
+          "无车",
+          "股道堵住",
+          "一股道繁忙",
+          "车辆顺行"
+        ],
+        [
+          "道岔被占",
+          "车流顺行",
+          "来车缓慢",
+          "来线空闲",
+          "来车压站"
+        ]
+      ],
+      "channels": [
+        "调度灯盘",
+        "车场入口",
+        "上一站"
+      ],
+      "measure": "车数",
+      "rivalName": "阿岑",
+      "events": [
+        "通勤班次",
+        "车场调拨",
+        "放学班次",
+        "集市加车"
+      ],
+      "bark": "「我照今天这趟报。」"
+    }
+  }
+}

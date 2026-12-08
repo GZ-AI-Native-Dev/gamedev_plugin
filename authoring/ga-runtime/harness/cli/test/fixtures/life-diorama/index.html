@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Pump room</title>
+<style>
+  body { margin: 0; background: #242e34; color: #fff9e3; font: 20px system-ui; }
+  main { position: fixed; inset: 0; }
+  #stage { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #speech { position: absolute; transform: translate(-50%, -100%); background: #18262a;
+    border: 2px solid #aa8f65; padding: 4px 8px; align-items: center; gap: 8px; }
+  #speech:not([hidden]) { display: flex; }
+  button { position: absolute; left: 55%; top: 58%; font: inherit; }
+</style>
+</head>
+<body>
+<main data-ga-world>
+  <canvas id="stage"></canvas>
+  <div id="speech" hidden><canvas id="portrait" width="36" height="32"></canvas><span data-ga-life-line></span></div>
+  <button type="button" data-ga-action="crank">Crank</button>
+</main>
+<script type="module" src="game.js"></script>
+</body>
+</html>

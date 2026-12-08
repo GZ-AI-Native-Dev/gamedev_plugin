@@ -1,0 +1,17 @@
+{
+ "title": "Toy granary",
+ "knowledgeGoal": "Keep a reserve before a known shock",
+ "genre": "management",
+ "entry": "game/index.html",
+ "version": "0.0.1",
+ "playtest": {
+  "episodes": 10,
+  "randomEpisodes": 30,
+  "idleEpisodes": 4,
+  "maxSteps": 60,
+  "minWinSteps": 15,
+  "rollouts": 16,
+  "rolloutDepth": 25
+ },
+ "id": "mut-timer"
+}

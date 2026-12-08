@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "id": "toon-3d",
+  "name": {
+    "en": "Toon 3D",
+    "zh-CN": "卡通三维"
+  },
+  "description": {
+    "en": "Hard cel shadows and big action poses.",
+    "zh-CN": "硬边明暗与夸张动作。"
+  },
+  "sampleTitle": {
+    "en": "Skate the Line",
+    "zh-CN": "踩线起跳"
+  },
+  "dimension": "3d",
+  "style": "cel-shaded",
+  "engines": [
+    "3d"
+  ],
+  "references": [
+    {
+      "title": "Chunky stylized proportions",
+      "page": "https://store.steampowered.com/app/1353230/Bomb_Rush_Cyberfunk/",
+      "screenshot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1353230/ss_df565f3d006ab2b42435b70cc4c4feea0fe00bc4.1920x1080.jpg",
+      "observation": "Flat colored planes and sharply timed stroke effects keep high-speed movement readable."
+    }
+  ],
+  "tokens": {
+    "palette": {
+      "sky": "#b5b3ef",
+      "surface": "#fbeeb9",
+      "ink": "#302350",
+      "accent": "#855239",
+      "on-accent": "#ffffff",
+      "danger": "#ab3563",
+      "success": "#2e695e",
+      "mid": "#6354b1",
+      "night": "#3e2f58",
+      "ground": "#b89dce"
+    },
+    "type": {
+      "family": "Barlow Condensed",
+      "weight": 700,
+      "serif": false,
+      "scale": [
+        12,
+        16,
+        22,
+        34,
+        54
+      ]
+    },
+    "spacing": [
+      4,
+      8,
+      12,
+      20,
+      30
+    ],
+    "radii": [
+      1,
+      16
+    ],
+    "border": 2,
+    "shadow": "4px 4px 0 #392c50"
+  },
+  "render": {
+    "camera": "A two-step key/fill split, crisp silhouettes, bright sky and a ground shape that reads at a sprint.",
+    "recipe": "Use nearest filtering on a short toon ramp and silhouette-only outlines selectively."
+  },
+  "motion": {
+    "fastMs": 125,
+    "actionMs": 440,
+    "idleMs": 2800,
+    "ease": "cubic-bezier(.22,.75,.27,1)",
+    "direction": "Keep wind-up readable, give contact a sharp accent, then let the actor recover."
+  },
+  "audio": {
+    "mood": "Syncopated drums, hollow court hits and bright accents.",
+    "cue": "contact.ogg",
+    "moodId": "heroic",
+    "alternateMoodIds": ["playful"]
+  },
+  "rules": {
+    "do": [
+      "Protect moving objects with quiet local backdrops and an immediate contact frame."
+    ],
+    "avoid": [
+      "Avoid glossy material noise, whole-frame outlines and bloom on UI."
+    ]
+  },
+  "assets": [
+    {
+      "path": "display.woff2",
+      "kind": "font",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5.3.0/files/barlow-condensed-latin-700-normal.woff2",
+      "sha256": "3787a5a419171630e6890cfa47c4da067474d005cd0ff8dc11ec090fdc3ee2b8",
+      "license": "OFL-1.1",
+      "author": "Barlow Condensed Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/barlow-condensed/about",
+      "licensePath": "OFL.txt"
+    },
+    {
+      "path": "OFL.txt",
+      "kind": "reference",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5.3.0/LICENSE",
+      "sha256": "046ee27d8bddc6b6ee08eee53c96dbf3ec1f6df561644e018507dd8ffcb11d31",
+      "license": "OFL-1.1",
+      "author": "Barlow Condensed Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/barlow-condensed/about"
+    },
+    {
+      "path": "contact.ogg",
+      "kind": "audio",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactSoft_heavy_001.ogg",
+      "sha256": "4d0096364ba9e46119d2ff6df493fdc101bd2e1efae061da5e5f77a53b3fdcb6",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds",
+      "licensePath": "CC0.txt"
+    },
+    {
+      "path": "CC0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/License.txt",
+      "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds"
+    },
+    {
+      "path": "rider.glb",
+      "kind": "model",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/mini-skate/character-skate-girl.glb",
+      "sha256": "e611f7d99adb6aa7340c5dfadd82696bb590918b4451698184b9bfeccec71d76",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney-assets.itch.io/mini-skate",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "board.glb",
+      "kind": "model",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/mini-skate/skateboard.glb",
+      "sha256": "97b142329a99d637af238bdd9edec50b6465e19e3402b847a6486952791f28a4",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney-assets.itch.io/mini-skate",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "ramp.glb",
+      "kind": "model",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/mini-skate/half-pipe.glb",
+      "sha256": "5390fcbf9519d74ca16110af655ed4beeb7570f456e18483f927d5c0c4077e5a",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney-assets.itch.io/mini-skate",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "rail.glb",
+      "kind": "model",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/mini-skate/rail-low.glb",
+      "sha256": "49c35dc5d4c3979462d06b96de02ff123d6aedde93e6ef9fa8625628c213b757",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney-assets.itch.io/mini-skate",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "art-cc0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney-assets.itch.io/mini-skate"
+    },
+    {
+      "path": "Textures/colormap.png",
+      "kind": "texture",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/mini-skate/Textures/colormap.png",
+      "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney-assets.itch.io/mini-skate",
+      "licensePath": "art-cc0.txt"
+    }
+  ],
+  "family": {
+    "id": "mini-skate-kit",
+    "author": "Kenney Vleugels",
+    "sourceUrl": "https://kenney-assets.itch.io/mini-skate"
+  }
+}

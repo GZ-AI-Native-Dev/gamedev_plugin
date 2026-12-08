@@ -1,0 +1,46 @@
+{
+  "id": "last-dispatch",
+  "world": "inland parcel depot",
+  "pack": "ink-and-paper",
+  "art": {
+    "scene": "depot"
+  },
+  "locales": {
+    "en": {
+      "title": "Last Dispatch",
+      "posts": [
+        "Feed",
+        "Stamp",
+        "Load"
+      ],
+      "crew": [
+        "Hopper",
+        "Stamper",
+        "Loader",
+        "Relief"
+      ],
+      "first": "Hire the Stamper.",
+      "confirm": "Stamper is on your crew.",
+      "nextPrompt": "Put the Stamper at Stamp.",
+      "goal": "Win {target} of {rounds} heats before closing."
+    },
+    "zh-CN": {
+      "title": "末班发车",
+      "posts": [
+        "进件",
+        "盖戳",
+        "装车"
+      ],
+      "crew": [
+        "进件手",
+        "盖戳手",
+        "装车手",
+        "替补"
+      ],
+      "first": "先招盖戳手。",
+      "confirm": "盖戳手已入队。",
+      "nextPrompt": "派盖戳手去盖戳位。",
+      "goal": "打烊前，从 {rounds} 场里赢下 {target} 场。"
+    }
+  }
+}

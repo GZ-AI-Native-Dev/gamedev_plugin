@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Management simulation content pack",
+  "description": "Products, segment demand, and staff capacity and wages.",
+  "type": "object",
+  "required": [
+    "version",
+    "genre",
+    "currency",
+    "products",
+    "demandCurves",
+    "staff"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "genre": {
+      "const": "management-sim"
+    },
+    "seed": {
+      "$ref": "common.schema.json#/$defs/seed"
+    },
+    "currency": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/product"
+      },
+      "minItems": 1
+    },
+    "demandCurves": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/curve"
+      },
+      "minItems": 1
+    },
+    "staff": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/staff"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "product": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "demandCurve",
+        "staffChoices",
+        "requires",
+        "unitCost",
+        "minPrice",
+        "maxPrice",
+        "unitsPerBatch",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "demandCurve": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "staffChoices": {
+          "$ref": "common.schema.json#/$defs/nonemptyIds"
+        },
+        "requires": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "unitCost": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "minPrice": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "maxPrice": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "unitsPerBatch": {
+          "$ref": "common.schema.json#/$defs/positiveInt"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "curve": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "segment",
+        "periodTicks",
+        "points",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "segment": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "periodTicks": {
+          "$ref": "common.schema.json#/$defs/positiveInt"
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/point"
+          },
+          "minItems": 2
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "point": {
+      "type": "object",
+      "required": [
+        "price",
+        "quantity"
+      ],
+      "properties": {
+        "price": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "quantity": {
+          "$ref": "common.schema.json#/$defs/count"
+        }
+      },
+      "additionalProperties": false
+    },
+    "staff": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "role",
+        "wagePerShift",
+        "capacityPerShift",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "role": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "wagePerShift": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "capacityPerShift": {
+          "$ref": "common.schema.json#/$defs/positive"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

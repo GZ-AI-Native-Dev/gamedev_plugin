@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "Time a rightward push near the center of the swing on its rightward pass to transfer the most energy."
+      ],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Time a rightward push near the center of the swing on its rightward pass to transfer the most energy."
+    },
+    {
+      "id": "rhythm",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "newConcepts": [],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Time a rightward push near the center of the swing on its rightward pass to transfer the most energy."
+    },
+    {
+      "id": "finale",
+      "kind": "climax",
+      "intendedDifficulty": 4,
+      "newConcepts": [],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Time a rightward push near the center of the swing on its rightward pass to transfer the most energy."
+    }
+  ],
+  "sessionMinutes": 1,
+  "turnPressure": {
+    "turnPath": [
+      "round"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 3,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 11,
+        "intendedDifficulty": 4
+      }
+    ]
+  }
+}

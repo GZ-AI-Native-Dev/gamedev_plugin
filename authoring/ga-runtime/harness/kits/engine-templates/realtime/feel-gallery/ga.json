@@ -1,0 +1,83 @@
+{
+  "id": "bell-relay",
+  "title": "Bell Relay",
+  "domain": "Bell-foundry rhythm arcade",
+  "knowledgeGoal": "Time the lead strike and link a follow-up while material arrives.",
+  "genre": "rhythm",
+  "entry": "game/index.html",
+  "version": "0.1.0",
+  "i18n": { "locales": ["zh-CN", "en"], "default": "en", "dir": "game/i18n" },
+  "look": {
+    "dimension": "2d",
+    "style": "paper-cut",
+    "stylisation": "Ocher and copper cut shapes over dark silhouettes.",
+    "palette": ["#eccd93", "#a44a33", "#42716a", "#2d251f"],
+    "camera": "A cutaway of the press and the loader's track.",
+    "conceit": "A bell strike lights the press while the loader keeps working."
+  },
+  "anim": {
+    "cases": [
+      {
+        "id": "press-bell", "seed": 1, "action": "strike",
+        "prefix": [
+          "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait",
+          "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait",
+          "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait",
+          "wait", "wait"
+        ]
+      },
+      {
+        "id": "link-echo", "seed": 1, "action": "echo",
+        "prefix": [
+          "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait",
+          "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait",
+          "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait",
+          "wait", "wait",
+          "strike", "wait", "wait", "wait", "wait", "wait", "wait", "wait"
+        ]
+      }
+    ]
+  },
+  "inputWitness": {
+    "version": 2,
+    "cases": [{
+      "id": "first-bell",
+      "seed": 1,
+      "events": [
+        { "kind": "click", "target": "#play" },
+        { "kind": "click", "target": "[data-ga-action=\"strike\"]",
+          "when": { "source": "state", "path": ["turn"], "atLeast": 31 } }
+      ],
+      "expect": { "source": "state", "path": ["points"], "atLeast": 1 }
+    }]
+  },
+  "baselines": { "informed": "agents/informed.mjs" },
+  "env": {
+    "version": 1,
+    "observationSpace": {
+      "type": "object",
+      "properties": {
+        "points": { "type": "integer", "minimum": 0, "maximum": 6 },
+        "blanks": { "type": "integer", "minimum": 0 },
+        "target": { "enum": [2, 4, 5, 6] },
+        "cue": { "enum": ["passed", "lit", "approaching", "dark"] },
+        "move": { "enum": [null, "strike", "echo"] },
+        "moveAge": { "type": "integer", "minimum": 0 },
+        "held": { "type": "boolean" },
+        "buffered": { "enum": [null, "strike", "echo"] }
+      }
+    },
+    "actionSpace": { "strike": {}, "echo": {}, "wait": {} },
+    "tasks": {
+      "splits": { "train": { "from": 120000, "to": 129999 }, "heldout": { "from": 420000, "to": 429999 } },
+      "difficulties": [1, 2, 3],
+      "defaultDifficulty": 2
+    },
+    "capabilities": [{
+      "id": "timed-action-chaining",
+      "description": "Buffer a follow-up while the current action recovers and preserve the timing of the next cue.",
+      "eval": { "split": "heldout", "difficulties": [1, 2, 3], "metrics": ["success", "score"] },
+      "leakCheck": "Vary unannounced beat times and the internal random stream."
+    }]
+  }
+}

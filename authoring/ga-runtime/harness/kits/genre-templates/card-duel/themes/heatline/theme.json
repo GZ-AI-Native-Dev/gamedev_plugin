@@ -1,0 +1,48 @@
+{
+  "id": "heatline",
+  "world": "Steady-state thermal resistance of a wall sample",
+  "pack": "ink-and-paper",
+  "art": {
+    "instrument": "wall",
+    "camera": "A pair of wall specimens dissected in ink beneath a specimen-room reading gauge"
+  },
+  "source": {
+    "id": "thermal-networks",
+    "publisher": "MIT Unified Engineering",
+    "version": "Thermodynamics and Propulsion course notes",
+    "url": "https://web.mit.edu/16.unified/www/SPRING/thermodynamics/notes/node118.html",
+    "section": "16.4, Equations 16.22 and 16.23",
+    "summary": "Steady one-dimensional resistances add through layered slabs, while conductances add between equal-temperature faces.",
+    "boundary": "Idealized cutaway uses steady one-dimensional conduction and isothermal faces. It omits lateral flow, temperature-dependent conductivities and real building-code requirements."
+  },
+  "locales": {
+    "en": {
+      "title": "Heatline",
+      "setting": "Wall specimen trials",
+      "component": "Specimen",
+      "measurement": "Thermal resistance",
+      "unit": "K/W",
+      "series": "Layer",
+      "parallel": "Bridge",
+      "rival": "Venn",
+      "first": "Play the Layer card.",
+      "confirm": "The layer raises the reading to {raised}.",
+      "next": "Play Bridge to hit {target}.",
+      "openingDone": "On target. Lock the reading."
+    },
+    "zh-CN": {
+      "title": "一线温差",
+      "setting": "墙体试样赛",
+      "component": "试样",
+      "measurement": "热阻",
+      "unit": "K/W",
+      "series": "叠层",
+      "parallel": "热桥",
+      "rival": "温恩",
+      "first": "打出叠层牌。",
+      "confirm": "叠层把读数提高到 {raised}。",
+      "next": "打出热桥牌，命中 {target}。",
+      "openingDone": "命中目标。锁定读数。"
+    }
+  }
+}

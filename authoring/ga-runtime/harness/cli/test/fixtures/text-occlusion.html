@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Text occlusion fixture</title>
+<style>
+  body { color: #181616; background: #fff; font: 20px monospace; }
+  .stage { position: relative; width: 360px; height: 160px; }
+  .stage * { box-sizing: border-box; }
+  .title, .speech { position: absolute; margin: 0; }
+  .title { left: 20px; top: 18px; font: inherit; }
+  .speech { left: 24px; top: 90px; background: #f3dfbb; }
+  .plate, .end, .hitbox { position: absolute; z-index: 1; }
+  .plate { background: #efad52; }
+  .end { background: #dfcea9; pointer-events: none; }
+  .paper { position: absolute; inset: 0; background: #f3dfbb; }
+</style>
+<div class="stage"></div>
+</html>

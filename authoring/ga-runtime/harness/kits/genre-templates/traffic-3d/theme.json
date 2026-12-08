@@ -1,0 +1,84 @@
+{
+  "id": "kiln-shift",
+  "world": "A terracotta works built around a shared firing line at the end of the shift.",
+  "domain": "Kiln transfer yard windows and bounded staging tracks (fictional works rules, v1)",
+  "pack": null,
+  "setting": "terracotta-works",
+  "era": "industrial-present",
+  "art": {
+    "landmark": "kilns",
+    "vehicle": "sled",
+    "finish": "enamel",
+    "ground": "#c68e66",
+    "edge": "#7b4c39",
+    "road": "#533e3c",
+    "building": "#b75b40",
+    "trim": "#fac981",
+    "main": "#84d1b3",
+    "cross": "#efb963",
+    "sky": "#ead4b9",
+    "deep": "#9b6a5a",
+    "lamp": "#eb5f49",
+    "sun": "#ffe1ab",
+    "fill": "#a8c4da",
+    "deck": "#ecd0a2",
+    "awning": "#6d8981",
+    "cargo": "#f4956c"
+  },
+  "locales": {
+    "en": {
+      "title": "Kiln Shift",
+      "subtitle": "Keep the clay moving.",
+      "goal": "Finish with average waits of {limit} s or less. Two blocked windows in a row shut the yard.",
+      "main": "Kiln",
+      "cross": "Feed",
+      "junctions": [
+        "Bisque",
+        "Glaze",
+        "Firing"
+      ],
+      "phases": [
+        "First firing",
+        "Glaze intake",
+        "Last firing"
+      ],
+      "win": "Kilns supplied",
+      "loss": "Yard shut down",
+      "delayLoss": "Last carts missed the firing",
+      "intro": "Give the kiln line more green."
+    },
+    "zh-CN": {
+      "title": "窑场交班",
+      "subtitle": "让泥坯赶上这一窑。",
+      "goal": "交班时平均等待不超过 {limit} 秒。连续两轮堵住，窑场停运。",
+      "main": "窑线",
+      "cross": "支线",
+      "junctions": [
+        "素烧",
+        "施釉",
+        "入窑"
+      ],
+      "phases": [
+        "首窑开工",
+        "釉料进场",
+        "末窑进料"
+      ],
+      "win": "窑料齐了",
+      "loss": "窑场停运",
+      "delayLoss": "末班泥坯误了窑",
+      "intro": "多给窑线一点绿灯。"
+    }
+  },
+  "palette": {
+    "sky": "#ead4b9",
+    "surface": "#f8e7ca",
+    "ink": "#382a27",
+    "accent": "#873923",
+    "on-accent": "#ffefda",
+    "danger": "#912c30",
+    "success": "#365d49",
+    "mid": "#bf8b74",
+    "night": "#47332e",
+    "ground": "#c68e66"
+  }
+}

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Art checks fixture</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; display: grid; grid-template-rows: 2fr 1fr; }
+  section { position: relative; }
+  canvas { display: block; width: 100%; height: 100%; position: absolute; }
+  footer { position: relative; background: linear-gradient(#124752, #236570); }
+  button { position: absolute; width: 40%; height: 100%; top: 0; }
+  button + button { right: 0; }
+  body[data-mode="empty"] button + button { left: 0; }
+  body[data-mode="letterbox"] #stage { object-fit: contain; object-position: left top; }
+  #actor-cover { position: absolute; top: 76px; left: calc(50% - 25px); width: 50px; height: 65px;
+    background: #301d2e; z-index: 1; pointer-events: none; }
+  #actor-cover[hidden] { display: none; }
+  body[data-staging="behind"] #actor-cover { z-index: 0; }
+  body[data-staging="behind"] #stage, body[data-staging="behind"] #effects { z-index: 1; }
+  body[data-staging="clear"] #actor-cover { background: transparent; }
+  body[data-staging="target"] #actor-cover { left: calc(50% + 25px); }
+  @media (min-width: 321px) {
+    body[data-staging="cover"] #actor-cover { display: none; }
+  }
+</style>
+<section data-ga-world data-ga-art-stage>
+  <canvas id="stage"></canvas>
+  <canvas id="effects" aria-hidden="true"></canvas>
+  <canvas id="hidden" hidden style="display:none"></canvas>
+  <div id="actor-cover" data-ga-hud hidden></div>
+</section>
+<footer id="controls">
+  <button data-ga-action="advance">Advance</button>
+  <button data-ga-action="idle">Wait</button>
+</footer>
+<script>
+  const mode = new URLSearchParams(location.search).get('mode') || 'full';
+  const staging = window.fixtureStaging ?? 'good';
+  document.body.dataset.mode = mode;
+  document.body.dataset.staging = staging;
+  document.querySelector('#actor-cover').hidden = !['cover', 'behind', 'clear', 'target'].includes(staging);
+  const stage = document.getElementById('stage');
+  const effects = document.getElementById('effects');
+  const box = stage.getBoundingClientRect();
+  stage.width = Math.ceil(box.width * devicePixelRatio) * (mode === 'letterbox' ? 2 : 1);
+  stage.height = Math.ceil(box.height * devicePixelRatio);
+  if (mode === 'low') {
+    stage.width = Math.floor(stage.width / 4);
+    stage.height = Math.floor(stage.height / 4);
+  }
+  effects.width = Math.ceil(box.width * devicePixelRatio);
+  effects.height = Math.ceil(box.height * devicePixelRatio);
+  if (mode === 'letterbox') effects.hidden = true;
+  if (mode === 'letterbox') effects.style.display = 'none';
+  const world = stage.getContext('2d');
+  const fx = effects.getContext('2d');
+  let step = 0;
+  let changedAt = null;
+  let life, presentation;
+  function draw(now) {
+    world.fillStyle = step ? '#262626' : '#d79640';
+    world.fillRect(0, 0, stage.width, stage.height);
+    fx.clearRect(0, 0, effects.width, effects.height);
+    const drift = mode === 'static' ? 0 : (now % 2000) / 2000 * 0.2;
+    fx.fillStyle = step ? '#646464' : '#251b18';
+    for (const [x, y] of [[0.05, 0.1], [0.3, 0.4], [0.55, 0.7]]) {
+      fx.fillRect((x + drift) * effects.width, y * effects.height, 0.08 * effects.width, 0.1 * effects.height);
+    }
+    const reacting = step > 0 && now - changedAt >= (staging === 'slow' ? 400 : 35);
+    const gap = step && staging === 'float' ? 18 : 0;
+    const jump = step && staging === 'jump' ? 30 : 0;
+    const cameraOffset = step && staging === 'camera' ? 35 : 0;
+    const x = box.width / 2 + jump + cameraOffset, y = 80 - gap;
+    world.save();
+    world.scale(stage.width / box.width, stage.height / box.height);
+    world.fillStyle = step ? '#343434' : '#192787';
+    world.fillRect(x - 24, 120, 48, 3);
+    world.fillStyle = step ? '#aaaaaa' : '#eed993';
+    world.fillRect(x - 7, y, 14, 10);
+    world.fillStyle = step ? '#555555' : '#364353';
+    world.fillRect(x - 8, y + 10, 16, 30);
+    if (reacting) world.fillRect(x + 8, y + 12, 10, 4);
+    const target = { x: box.width / 2 + 42, y: 100, width: 14, height: 14 };
+    world.fillStyle = step ? '#555555' : '#5d1442';
+    world.fillRect(target.x, target.y, target.width, target.height);
+    world.restore();
+    life = { actors: [{ id: 'worker', x, y, height: 40,
+      revision: reacting ? 1 : 0, action: reacting ? 'advance' : null, state: reacting ? 'react' : 'idle' }] };
+    presentation = { scene: 'bench', subjects: [{ id: 'worker', kind: 'actor', layer: stage,
+      bounds: { x: x - 8, y, width: 26, height: 40 }, face: { x: x - 7, y, width: 14, height: 10 },
+      root: { x: jump, y: 120 }, height: 40, contact: { point: { x, y: y + 40 }, surface: { x, y: 120 } } },
+    { id: 'socket', kind: 'target', layer: stage, bounds: target }] };
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+  window.__GA_LIFE__ = () => life;
+  window.__GA_ART_STAGE__ = () => presentation;
+  window.__GA__ = {
+    version: 1,
+    reset() { step = 0; },
+    status: () => step ? 'won' : 'playing',
+    state: () => ({ step }),
+    progress: () => step,
+    legalActions: () => step ? [] : [{ id: 'advance' }, { id: 'idle', idle: true }],
+    step(action) {
+      if ((action.id || action) === 'advance') {
+        step++;
+        changedAt = performance.now();
+      }
+    },
+    snapshot: () => ({ step }),
+    restore(snapshot) { step = snapshot.step; },
+    actionTags: () => [],
+    phase: () => step ? 'dim' : 'lit',
+  };
+  for (const button of document.querySelectorAll('[data-ga-action]')) {
+    button.onclick = () => window.__GA__.step(button.dataset.gaAction);
+  }
+</script>
+</html>

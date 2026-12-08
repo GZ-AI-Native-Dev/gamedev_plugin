@@ -1,0 +1,48 @@
+:root { --tutorial-top: 165px; }
+body { font-size: var(--ga-type-readable); }
+#stage { touch-action: manipulation; }
+#mast { display: grid; justify-items: start; }
+#mast h1 { font-size: var(--ga-type-fluid-display); line-height: .99; }
+.subtitle { font-size: var(--ga-type-readable); margin-top: 8px; color: var(--ga-ink); }
+.goal { font-size: var(--ga-type-label); margin-top: 5px; }
+#stats { gap: var(--ga-space-xs); }
+.measure { border: var(--ga-border) solid var(--ga-ink); border-radius: var(--ga-radius-edge); }
+#pace:empty { display: none; }
+#pace { color: var(--ga-on-accent); background: var(--ga-accent); }
+#settings { gap: var(--ga-space-xs); }
+#settings .setting { padding-inline: var(--ga-space-sm); }
+.target.contact { min-width: 166px; min-height: 56px; font-size: var(--ga-type-label); }
+.target.idle { min-width: 72px; min-height: 44px; text-align: center; padding-inline: var(--ga-space-sm); }
+#signal { min-width: 105px; min-height: 34px; z-index: 1; font-size: var(--ga-type-readable); outline: 1px solid var(--ga-ink); }
+#signal[data-phase="ready"] { background: var(--ga-accent); color: var(--ga-on-accent); }
+#signal[data-phase="passed"] { background: var(--ga-danger); color: var(--ga-on-accent); }
+#news { font-size: var(--ga-type-readable); right: auto; bottom: max(21px, env(safe-area-inset-bottom)); }
+#tally { grid-template-columns: repeat(3, minmax(0, 1fr)); font-variant-numeric: tabular-nums; }
+#tally span { padding: var(--ga-space-sm); border-block-start: 1px solid var(--ga-ink); }
+#tally .reportMisses { grid-column: 1 / -1; }
+#end canvas { display: block; width: 100%; height: 104px; margin-block: var(--ga-space-sm); }
+#end .seal { display: none; }
+#end #restart { width: 100%; }
+#end .recap { font-weight: var(--ga-weight); }
+.ga-tutorial__goal { display: none; }
+.ga-tutorial__prompt, .ga-tutorial__confirmed { font-size: var(--ga-type-readable); }
+.ga-tutorial__controls { z-index: 1; }
+.ga-tutorial__live { overflow: visible; inline-size: min(18rem, 100%); }
+.ga-tutorial__toggle[data-tutorial-control="replay"] { display: none; }
+body:has(#stage[data-status="playing"] #signal:not([hidden])) .ga-tutorial { visibility: hidden; }
+html[data-pack="monochrome-dither"] #mast :is(h1,.subtitle,.goal) { color: var(--ga-surface); }
+@media (max-width: 679px) {
+  :root { --tutorial-top: 190px; }
+  #mast { top: 66px; }
+  #mast h1 { font-size: var(--ga-type-title); }
+  .subtitle { margin-top: 5px; }
+  .goal { font-size: var(--ga-type-readable); }
+  #stats .measure { font-size: var(--ga-type-body); }
+  #settings { top: -53px; }
+  .target.contact { min-height: 50px; font-size: var(--ga-type-label); }
+  .target.idle { min-width: 62px; }
+}
+@media (max-height: 640px) {
+  .subtitle { display: none; }
+  .ga-tutorial__controls { display: none; }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "switchyard",
+  "title": "Switchyard",
+  "knowledgeGoal": "Use the crossing time and projected lane to avoid moving barriers.",
+  "genre": "arcade",
+  "minutes": 1,
+  "entry": "game/index.html",
+  "version": "0.1.0"
+}

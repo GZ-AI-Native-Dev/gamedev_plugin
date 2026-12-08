@@ -1,0 +1,59 @@
+{
+  "id": "action-rpg",
+  "family": {
+    "en": "Action RPG",
+    "zh-CN": "动作角色扮演"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Glasshouse Shift",
+        "zh-CN": "温室夜班"
+      },
+      "stylePack": "cozy-pixel"
+    },
+    {
+      "id": "clocktower",
+      "title": {
+        "en": "Bell Loft",
+        "zh-CN": "钟楼守夜"
+      },
+      "stylePack": "ink-and-paper"
+    },
+    {
+      "id": "kiln",
+      "title": {
+        "en": "Kiln Floor",
+        "zh-CN": "窑厂夜班"
+      },
+      "stylePack": "bold-comic"
+    }
+  ],
+  "readme": [
+    "Action RPG (`action-rpg`)",
+    "**Glasshouse Shift**, Cozy Pixel. Move around the drive, dodge the sweep, and strike the open latch.",
+    "**Kiln Floor**, Bold Comic. **Bell Loft**, Ink & Paper."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      500,
+      450,
+      180,
+      320
+    ],
+    "phone": [
+      2400,
+      380,
+      340,
+      130,
+      220
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "actionRpgFiles"
+  }
+}

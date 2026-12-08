@@ -1,0 +1,67 @@
+{
+  "id": "card-roguelite",
+  "family": {
+    "en": "Card roguelite",
+    "zh-CN": "卡牌肉鸽"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Trail Rescue",
+        "zh-CN": "山路救援"
+      },
+      "stylePack": null
+    },
+    {
+      "id": "derby",
+      "title": {
+        "en": "Yard Derby",
+        "zh-CN": "车场对决"
+      },
+      "stylePack": "cozy-pixel"
+    },
+    {
+      "id": "stage",
+      "title": {
+        "en": "Stage Crew",
+        "zh-CN": "后台应急队"
+      },
+      "stylePack": "monochrome-dither"
+    }
+  ],
+  "readme": [
+    "Card roguelite",
+    "**Trail Rescue**. Counter hazards, pick a route, and upgrade your gear.",
+    "**Yard Derby**, Cozy Pixel. **Stage Crew**, Monochrome Dither."
+  ],
+  "perf": {
+    "laptop": [
+      1350,
+      1900,
+      1800,
+      600,
+      2500
+    ],
+    "phone": [
+      2100,
+      1250,
+      1200,
+      450,
+      1600
+    ]
+  },
+  "materializer": {
+    "module": "../build.mjs",
+    "export": "legacyPackageFiles",
+    "args": [
+      "family",
+      "name",
+      "root",
+      "config",
+      "theme",
+      "options"
+    ]
+  }
+}

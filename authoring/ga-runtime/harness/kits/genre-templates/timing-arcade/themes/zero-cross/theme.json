@@ -1,0 +1,55 @@
+{
+  "id": "zero-shift",
+  "world": "low-voltage zero-cross relay switching",
+  "pack": "bold-comic",
+  "art": {
+    "device": "relay"
+  },
+  "ruleSources": [
+    {
+      "id": "zero-cross-relay",
+      "publisher": "Omron Industrial Automation",
+      "url": "https://www.ia.omron.com/support/guide/31/classifications.html",
+      "version": "Solid-state Relays technical guide",
+      "summary": "A zero-cross relay switches on near zero alternating load voltage.",
+      "scope": "public"
+    }
+  ],
+  "knowledge": {
+    "sourceId": "zero-cross-relay",
+    "section": "SSR Internal Circuit Configuration Examples, note 1",
+    "statement": "Close the relay near a marked voltage zero crossing to switch on the simulated load cleanly.",
+    "misconception": "Close the relay outside the zero-crossing band, where the magnitude of the load voltage is larger.",
+    "boundaryNote": "The operator stands in for automatic zero-cross detection. The game slows a normalized sinusoid for human input, uses a phase tolerance and displays a load indicator. This is a low-voltage simulation with no circuit construction, component-specific tolerances or wiring procedures."
+  },
+  "locales": {
+    "en": {
+      "title": "Zero Shift",
+      "subtitle": "Switching bay",
+      "goal": "Switch on {target} loads cleanly.",
+      "score": "Loads {good}/{target}",
+      "act": "Close relay",
+      "first": "At zero, tap Close relay.",
+      "confirm": "The first load switched on cleanly.",
+      "next": "Close the relay at the next marked zero crossing.",
+      "win": "The bay is online",
+      "loss": "Handover missed",
+      "winReason": "The loads are ready for handover.",
+      "lossReason": "You needed {target} clean switches. Wait for the wave to cross zero."
+    },
+    "zh-CN": {
+      "title": "过零班次",
+      "subtitle": "继电器测试台",
+      "goal": "交班前平稳接通 {target} 路负载。",
+      "score": "已接通 {good}/{target}",
+      "act": "合闸",
+      "first": "过零时，点「合闸」。",
+      "confirm": "第一路负载平稳接通。",
+      "next": "等到下一个过零标记，再合闸。",
+      "win": "测试台已就绪",
+      "loss": "交班未达标",
+      "winReason": "这些负载可以交班了。",
+      "lossReason": "需要平稳接通 {target} 路负载。等波形经过零线再合闸。"
+    }
+  }
+}

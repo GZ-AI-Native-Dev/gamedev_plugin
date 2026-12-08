@@ -1,0 +1,68 @@
+{
+  "id": "switchyard",
+  "title": "Switchyard",
+  "knowledgeGoal": "Use the crossing time and projected lane to avoid moving barriers.",
+  "genre": "arcade",
+  "minutes": 1,
+  "entry": "game/index.html",
+  "version": "0.1.0",
+  "i18n": { "locales": ["zh-CN", "en"], "default": "en", "dir": "game/i18n" },
+  "look": {
+    "dimension": "2d",
+    "style": "art-deco-print",
+    "stylisation": "A two-dimensional depot print with ruled tracks, stepped borders and compact silhouettes.",
+    "palette": ["#d8c6a6", "#e9dcc0", "#263c31", "#983e27"],
+    "camera": "Overhead view of three tracks and one crossing.",
+    "conceit": "The crossing strip changes ahead of the hazard."
+  },
+  "anim": {
+    "cases": [
+      { "id": "left-steer", "seed": 1, "prefix": [], "action": "left" },
+      { "id": "right-steer", "seed": 1, "prefix": [], "action": "right" }
+    ]
+  },
+  "baselines": { "informed": "agents/informed.mjs" },
+  "env": {
+    "version": 1,
+    "observationSpace": {
+      "type": "object",
+      "properties": {
+        "lane": { "type": "integer", "minimum": 0, "maximum": 2 },
+        "sparks": { "type": "integer", "minimum": 0 },
+        "target": { "type": "integer", "minimum": 1 },
+        "turn": { "type": "integer", "minimum": 0 },
+        "buffered": { "enum": [null, "left", "right"] },
+        "bufferUntil": { "type": "integer", "minimum": 0 },
+        "recovering": { "enum": [null, "left", "right"] },
+        "recoveryUntil": { "type": "integer", "minimum": 0 },
+        "staggerUntil": { "type": "integer", "minimum": 0 },
+        "phase": { "enum": ["training", "traffic", "narrow"] },
+        "waves": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "properties": {
+              "tick": { "type": "integer", "minimum": 1 },
+              "spark": { "type": "integer", "minimum": 0, "maximum": 2 },
+              "blocked": { "type": "array", "maxItems": 2, "items": { "type": "integer", "minimum": 0, "maximum": 2 } },
+              "fatal": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+    "actionSpace": { "left": {}, "wait": {}, "right": {} },
+    "tasks": {
+      "splits": { "train": { "from": 100000, "to": 199999 }, "heldout": { "from": 400000, "to": 499999 } },
+      "difficulties": [1, 2, 3],
+      "defaultDifficulty": 1
+    },
+    "capabilities": [{
+      "id": "timed-lane-planning",
+      "description": "Schedule lane changes against approaching barriers and collect sparks across a sequence of crossings.",
+      "eval": { "split": "heldout", "difficulties": [1, 2, 3], "metrics": ["success", "score"] },
+      "leakCheck": "Permute lanes in offscreen waves and vary the reset seed and kernel RNG."
+    }]
+  }
+}

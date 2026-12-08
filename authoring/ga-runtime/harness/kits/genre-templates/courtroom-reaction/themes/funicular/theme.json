@@ -1,0 +1,128 @@
+{
+  "id": "last-car-down",
+  "pack": "bold-comic",
+  "world": "Juniper Hill Funicular",
+  "domain": "Dispatch checks for a fictional hill funicular",
+  "art": {
+    "machine": "rail",
+    "symbols": [
+      "#",
+      "↥",
+      "⇥",
+      "±",
+      "⚑",
+      "✎",
+      "▤"
+    ]
+  },
+  "locales": {
+    "en": {
+      "title": "Last Car Down",
+      "room": "Juniper Hill Funicular",
+      "speaker": "Platform guard",
+      "sheet": "Signed departure card",
+      "wire": "Platform telephone",
+      "subject": "Departure card",
+      "hold": "HOLD THE CAR",
+      "sent": "THE LAST CAR RAN",
+      "stalled": "STILL AT THE PLATFORM",
+      "lost": "DEPARTURE CANCELLED",
+      "stopped": "CONTROL ROOM CLOSED",
+      "goal": "Clear the final descent with {target} trust. Stop any departure that disagrees with its card.",
+      "scenarios": {
+        "ridge-service": "Ridge service",
+        "summit-service": "Summit service"
+      },
+      "acts": {
+        "opening": "Platform call",
+        "rush": "Last boarding",
+        "closing": "Departure bell"
+      },
+      "fields": {
+        "leading": "CAR NO.",
+        "hearsay": "ORIGIN",
+        "relevance": "TERMINUS",
+        "speculation": "PASSENGERS",
+        "character": "TRACK FLAG",
+        "expert": "CLEARANCE",
+        "authentication": "LOG REF"
+      },
+      "grounds": {
+        "leading": "Car no.",
+        "hearsay": "Origin",
+        "relevance": "Terminus",
+        "speculation": "Passengers",
+        "character": "Track flag",
+        "expert": "Clearance",
+        "authentication": "Log ref"
+      },
+      "values": {
+        "Upper": "Upper",
+        "Lower": "Lower",
+        "Middle": "Middle",
+        "Green": "Green",
+        "Loop": "Loop",
+        "Arch": "Arch",
+        "Free": "Free",
+        "Work": "Work",
+        "Deng": "Deng",
+        "Luo": "Luo",
+        "Mo": "Mo"
+      }
+    },
+    "zh-CN": {
+      "title": "末班下山",
+      "room": "杜松山缆车",
+      "speaker": "站台值守",
+      "sheet": "签字发车卡",
+      "wire": "站台电话",
+      "subject": "发车卡",
+      "hold": "暂停发车",
+      "sent": "末班车顺利发出",
+      "stalled": "列车仍在站台",
+      "lost": "班次已取消",
+      "stopped": "调度室已关闭",
+      "goal": "让信任值达到 {target} 并发出末班车。口头交接与发车卡不符时，及时叫停。",
+      "scenarios": {
+        "ridge-service": "山脊线",
+        "summit-service": "山顶线"
+      },
+      "acts": {
+        "opening": "站台呼叫",
+        "rush": "末班检票",
+        "closing": "发车铃"
+      },
+      "fields": {
+        "leading": "车号",
+        "hearsay": "始发站",
+        "relevance": "终点站",
+        "speculation": "乘客数",
+        "character": "轨道旗号",
+        "expert": "放行签字",
+        "authentication": "日志编号"
+      },
+      "grounds": {
+        "leading": "车号",
+        "hearsay": "始发站",
+        "relevance": "终点站",
+        "speculation": "乘客数",
+        "character": "轨道旗号",
+        "expert": "放行签字",
+        "authentication": "日志编号"
+      },
+      "values": {
+        "Upper": "上站",
+        "Lower": "下站",
+        "Middle": "中站",
+        "Green": "绿地站",
+        "Loop": "环道站",
+        "Arch": "拱门站",
+        "Free": "通行",
+        "Work": "施工",
+        "Deng": "邓",
+        "Luo": "罗",
+        "Mo": "莫"
+      }
+    }
+  }
+}

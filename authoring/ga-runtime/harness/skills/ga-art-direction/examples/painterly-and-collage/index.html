@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>末班校样</title>
+  <link rel="stylesheet" href="./study.css">
+  <script type="module" src="./study.mjs"></script>
+</head>
+<body>
+  <main id="stage" data-ga-world data-ga-art-stage>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <p class="sr-only" id="reference-position" data-copy="reference">左半纹样接在偏上的位置。</p>
+    <button class="piece" type="button" data-piece="upper" data-ga-world-object aria-describedby="reference-position"></button>
+    <button class="piece" type="button" data-piece="lower" data-ga-world-object aria-describedby="reference-position"></button>
+    <button class="piece" type="button" data-piece="press" data-ga-world-object disabled></button>
+  </main>
+
+  <header class="masthead" data-ga-hud>
+    <h1 data-copy="title">末班校样</h1>
+    <div class="tools">
+      <nav aria-label="画法" id="styles">
+        <button type="button" data-style="oil" data-copy="oil">油画</button>
+        <button type="button" data-style="sketch" data-copy="sketch">速写</button>
+        <button type="button" data-style="collage" data-copy="collage">拼贴</button>
+      </nav>
+      <a id="language" href="?lang=en" lang="en">EN</a>
+    </div>
+  </header>
+
+  <footer class="caption" data-ga-hud>
+    <p id="prompt" role="status">选一张能接上燕纹的右半样纸。</p>
+    <div class="caption-actions">
+      <button id="retry" type="button" data-copy="retry" hidden>换张新纸</button>
+      <button id="photo-open" type="button" data-copy="photos" hidden>照片素材</button>
+    </div>
+  </footer>
+
+  <dialog id="photo-dialog" aria-labelledby="photo-title">
+    <h2 id="photo-title" data-copy="photos">照片素材</h2>
+    <p data-copy="photoIntro">可加载两张已核对许可的素材，或选本地照片替换。照片只用于表面。</p>
+    <div class="photo-actions">
+      <button id="photo-load" type="button" data-copy="load">加载示例照片</button>
+      <button id="photo-swap" type="button" data-copy="swap" hidden>更换示例木纹</button>
+    </div>
+    <label for="bench-photo" data-copy="bench">木桌照片</label>
+    <input type="file" id="bench-photo" accept="image/jpeg,image/png,image/webp">
+    <label for="cloth-photo" data-copy="cloth">台垫照片</label>
+    <input type="file" id="cloth-photo" accept="image/jpeg,image/png,image/webp">
+    <p id="photo-status" role="status"></p>
+    <form method="dialog"><button data-copy="close">回到校样台</button></form>
+  </dialog>
+</body>
+</html>

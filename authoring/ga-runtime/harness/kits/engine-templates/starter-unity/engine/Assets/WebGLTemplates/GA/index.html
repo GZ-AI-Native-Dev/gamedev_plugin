@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="title"></title>
+<link rel="stylesheet" href="../engine.css">
+</head>
+<body>
+<main data-ga-world data-ga-art-stage>
+  <canvas id="canvas" aria-hidden="true"></canvas>
+  <button type="button" data-ga-action="left" data-ga-world-object data-i18n="left" hidden></button>
+  <button type="button" data-ga-action="right" data-ga-world-object data-i18n="right" hidden></button>
+  <button type="button" data-ga-action="wait" data-ga-world-object data-i18n="wait" hidden></button>
+  <div id="speech" hidden><canvas width="32" height="32" aria-hidden="true"></canvas><span data-ga-life-line></span></div>
+</main>
+<header id="hud" data-ga-hud hidden><span id="readings"></span><span id="score"></span><span id="queue"></span></header>
+<p id="feedback" data-ga-feedback data-ga-hud aria-live="polite"></p>
+<button type="button" id="restart" data-ga-hud data-ga-ui="restart" data-i18n="restart" hidden></button>
+<p id="loading" data-i18n="loading" role="status"></p>
+<script src="../ga-kernel.js"></script>
+<script src="../rules.js"></script>
+<script src="../i18n.js"></script>
+<script src="../engine-bridge.js"></script>
+<script>
+  const loader = document.createElement('script');
+  loader.src = 'Build/{{{ LOADER_FILENAME }}}';
+  loader.onerror = () => GAEngine.fail(new Error('WebGL engine loader request failed'));
+  loader.onload = () => {
+    GAEngine.locale.then(() => createUnityInstance(document.querySelector('#canvas'), {
+      dataUrl: 'Build/{{{ DATA_FILENAME }}}',
+      frameworkUrl: 'Build/{{{ FRAMEWORK_FILENAME }}}',
+      codeUrl: 'Build/{{{ CODE_FILENAME }}}',
+      streamingAssetsUrl: 'StreamingAssets',
+      devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2),
+      showBanner(message, type) {
+        if (type === 'error') GAEngine.fail(new Error(message));
+        else console.warn(message);
+      }
+    })).catch(GAEngine.fail);
+  };
+  document.head.append(loader);
+</script>
+</body>
+</html>

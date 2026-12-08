@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "sessionMinutes": 3,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "Clear sightline",
+        "Bearing separation"
+      ],
+      "rules": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "goal": "Position two rovers to record a survey marker with clear, separated optical bearings."
+    },
+    {
+      "id": "crossing",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "K2"
+      ],
+      "goal": "Position two rovers to record a survey marker with clear, separated optical bearings."
+    },
+    {
+      "id": "last-light",
+      "kind": "climax",
+      "intendedDifficulty": 3,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "K2"
+      ],
+      "goal": "Position two rovers to record a survey marker with clear, separated optical bearings."
+    }
+  ],
+  "turnPressure": {
+    "turnPath": [
+      "round"
+    ],
+    "pressurePath": [
+      "knownPressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 3,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 6,
+        "intendedDifficulty": 3
+      }
+    ]
+  }
+}

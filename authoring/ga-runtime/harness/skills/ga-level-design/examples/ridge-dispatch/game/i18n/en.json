@@ -1,0 +1,7 @@
+{
+  "lookoutTitle": "Lookout run", "lookoutGoal": "Carry the parcel to the lookout.",
+  "orchardTitle": "Orchard turn", "orchardGoal": "Branch off the ridge trail to reach the orchard.",
+  "lastTitle": "Final dispatch", "lastGoal": "Reach the orchard via the fire post.",
+  "trailhead": "Trailhead", "switchback": "Switchback", "lookout": "Lookout", "orchard": "Orchard", "fire-post": "Fire post",
+  "point": "Point {n}", "location": "At {place}", "walk": "Walk to {place}", "arrived": "Parcel delivered", "retry": "Walk again"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "racing",
+  "family": {
+    "en": "Racing",
+    "zh-CN": "竞速"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Orchard Apex",
+        "zh-CN": "果岭弯心"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "kiln",
+      "title": {
+        "en": "Kiln Redline",
+        "zh-CN": "窑场红线"
+      },
+      "stylePack": "bold-comic"
+    },
+    {
+      "id": "night",
+      "title": {
+        "en": "Floodlight Trial",
+        "zh-CN": "夜灯计时赛"
+      },
+      "stylePack": "monochrome-dither"
+    }
+  ],
+  "readme": [
+    "Racing",
+    "**Orchard Apex**, Flat Vector. Brake to charge boost and race the clock over two laps.",
+    "**Kiln Redline**, Bold Comic. **Floodlight Trial**, Monochrome Dither."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      1100,
+      1050,
+      280,
+      650
+    ],
+    "phone": [
+      2400,
+      700,
+      650,
+      200,
+      450
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "racingFiles"
+  }
+}

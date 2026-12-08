@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/branches.md": {
+      "Branch conditions": 15,
+      "Consequences in the scene": 16,
+      "Route replays": 14
+    }
+  },
+  "data": [
+    {
+      "path": "design/branch-graph.json",
+      "minRows": 4,
+      "fields": {
+        "id": "id",
+        "kind": [
+          "scene",
+          "ending"
+        ],
+        "next": "ids",
+        "condition": "text",
+        "effect": "text"
+      },
+      "uniqueBy": "id",
+      "references": [
+        {
+          "field": "next",
+          "path": "design/branch-graph.json",
+          "target": "id"
+        }
+      ],
+      "branchGraph": true
+    }
+  ],
+  "files": []
+}

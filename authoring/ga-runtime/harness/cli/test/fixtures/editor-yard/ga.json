@@ -1,0 +1,9 @@
+{
+  "id": "editor-yard",
+  "title": "Breakwater Yard",
+  "knowledgeGoal": "Keep freight moving as upkeep rises.",
+  "genre": "City builder",
+  "workflow": "city-builder",
+  "entry": "game/index.html",
+  "version": "0.1.0"
+}

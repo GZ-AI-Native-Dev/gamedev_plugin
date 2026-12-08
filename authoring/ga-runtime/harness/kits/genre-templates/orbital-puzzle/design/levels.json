@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "sessionMinutes": 9,
+  "beats": [
+    {
+      "id": "haul",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "rules": [
+        "K1",
+        "K2",
+        "K4",
+        "K6",
+        "K7",
+        "K8"
+      ],
+      "newConcepts": [
+        "Size a tangential burn."
+      ],
+      "goal": "Shape a path, time a transfer, and match the receiver with enough fuel to dock."
+    },
+    {
+      "id": "catchup",
+      "kind": "teach",
+      "intendedDifficulty": 2,
+      "rules": [
+        "K3",
+        "K5",
+        "K7",
+        "K8"
+      ],
+      "newConcepts": [
+        "A lower route catches up."
+      ],
+      "goal": "Shape a path, time a transfer, and match the receiver with enough fuel to dock."
+    },
+    {
+      "id": "descent",
+      "kind": "practise",
+      "intendedDifficulty": 3,
+      "rules": [
+        "K1",
+        "K2",
+        "K4",
+        "K6",
+        "K7",
+        "K8"
+      ],
+      "newConcepts": [],
+      "goal": "Shape a path, time a transfer, and match the receiver with enough fuel to dock."
+    },
+    {
+      "id": "heavy",
+      "kind": "climax",
+      "intendedDifficulty": 4,
+      "rules": [
+        "K1",
+        "K2",
+        "K4",
+        "K6",
+        "K7",
+        "K8"
+      ],
+      "newConcepts": [],
+      "goal": "Shape a path, time a transfer, and match the receiver with enough fuel to dock."
+    }
+  ]
+}

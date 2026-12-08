@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style-pack/entry.css" data-ga-style>
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="tutorial.css">
+  <link rel="stylesheet" href="scene.css">
+</head>
+<body>
+  <main data-ga-world data-ga-art-stage id="stage" class="forecast">
+    <header id="mast">
+      <div class="heading">
+        <p id="subtitle" data-ga-copy="subtitle"></p>
+        <h1 data-ga-copy="title"></h1>
+        <p class="goal" data-ga-goal></p>
+      </div>
+      <div id="settings" data-ga-hud>
+        <button type="button" class="ga-button setting" data-ga-locale-switch id="locale"></button>
+        <button type="button" class="ga-button setting" id="sound" aria-pressed="false"></button>
+        <button type="button" class="ga-button setting" id="pause"></button>
+      </div>
+    </header>
+    <div id="stats" data-ga-hud="critical">
+      <div id="day" class="measure"></div>
+      <div class="trust">
+        <span id="trust-label" class="measure"></span>
+        <div id="meter" data-ga-meter="trust" role="meter"><div></div><i></i></div>
+      </div>
+      <div class="duel">
+        <span id="hits-label" class="measure"></span>
+        <strong id="player-hits"></strong>
+        <span aria-hidden="true">/</span>
+        <strong id="rival-hits"></strong>
+      </div>
+    </div>
+    <div class="workbench">
+      <figure class="illustration">
+        <canvas id="world" aria-hidden="true"></canvas>
+        <figcaption class="scene-label">
+          <span id="place"></span>
+          <strong id="today"></strong>
+        </figcaption>
+        <div id="bark" class="ga-dialogue" data-ga-role="npc" aria-live="off"></div>
+      </figure>
+      <section class="brief">
+        <header class="brief-heading">
+          <h2 id="readings"></h2>
+          <p id="commission"></p>
+        </header>
+        <div class="trace">
+          <strong id="trend-label"></strong>
+          <canvas id="trend-canvas" aria-hidden="true"></canvas>
+        </div>
+        <div id="signals" class="signals"></div>
+      </section>
+    </div>
+    <div class="dispatch">
+      <section id="reveal" class="receipt" data-ga-feedback aria-live="polite" aria-atomic="true">
+        <h2 id="reveal-title"></h2>
+        <p id="reveal-copy"></p>
+        <strong id="change"></strong>
+      </section>
+      <section id="desk" class="desk">
+        <header>
+          <h2 id="call"></h2>
+          <span id="locked"></span>
+        </header>
+        <div id="objects"></div>
+      </section>
+    </div>
+    <section id="end" class="ga-menu" role="dialog" aria-labelledby="result-title" hidden>
+      <div class="seal" aria-hidden="true"></div>
+      <h2 id="result-title"></h2>
+      <p data-ga-cause></p>
+      <p id="result-count"></p>
+      <div id="record" class="record"></div>
+      <button type="button" class="ga-button" data-primary data-ga-ui="restart" id="restart"></button>
+    </section>
+    <section id="menu" class="ga-menu" role="dialog" aria-labelledby="pause-title" hidden>
+      <h2 id="pause-title"></h2>
+      <button type="button" class="ga-button" id="resume"></button>
+      <button type="button" class="ga-button" id="reset"></button>
+    </section>
+  </main>
+  <script src="ga-kernel.js"></script>
+  <script src="rules.js"></script>
+  <script type="module" src="shell.js"></script>
+</body>
+</html>

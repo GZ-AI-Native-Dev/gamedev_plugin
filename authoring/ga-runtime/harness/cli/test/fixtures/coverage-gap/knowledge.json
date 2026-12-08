@@ -1,0 +1,8 @@
+{
+  "rules": [
+    { "id": "K1", "kind": "skill", "statement": "Read the gauge before routing water." },
+    { "id": "K2", "kind": "skill", "statement": "Read the gauge when routing side by side." },
+    { "id": "K3", "kind": "fact", "statement": "At high pressure all three transfers matter." },
+    { "id": "K4", "kind": "skill", "statement": "Divert water into the spill basin." }
+  ]
+}

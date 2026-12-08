@@ -1,0 +1,18 @@
+{
+  "id": "before-the-runoff",
+  "world": "Hillside road drainage",
+  "pack": "flat-vector",
+  "art": {
+    "site": "pass"
+  },
+  "locales": {
+    "en": {
+      "title": "Before the Runoff",
+      "goal": "Keep {target} crossings dry through three surges."
+    },
+    "zh-CN": {
+      "title": "洪峰之前",
+      "goal": "三次洪峰过后，累计保住{target}处路口。"
+    }
+  }
+}

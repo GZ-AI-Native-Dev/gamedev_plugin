@@ -1,0 +1,423 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Civilization-scale 4X content pack",
+  "description": "Civilizations, maps, research and civic progression, units, districts, eras and victories.",
+  "type": "object",
+  "required": [
+    "version",
+    "genre",
+    "civilizations",
+    "regions",
+    "techs",
+    "units",
+    "districts",
+    "eras",
+    "victoryConditions"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "genre": {
+      "const": "strategy-4x"
+    },
+    "seed": {
+      "$ref": "common.schema.json#/$defs/seed"
+    },
+    "civilizations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/civilization"
+      },
+      "minItems": 1
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/region"
+      },
+      "minItems": 1
+    },
+    "techs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/tech"
+      },
+      "minItems": 1
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/unit"
+      },
+      "minItems": 1
+    },
+    "districts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/district"
+      },
+      "minItems": 1
+    },
+    "eras": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/era"
+      },
+      "minItems": 1
+    },
+    "victoryConditions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/victory"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "civilization": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "country",
+        "startRegion",
+        "openingUnit",
+        "startingTechs",
+        "bonuses",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        "startRegion": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "openingUnit": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "startingTechs": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "bonuses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect"
+          }
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "region": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "terrain",
+        "neighbors",
+        "supply",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "terrain": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "neighbors": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "supply": {
+          "$ref": "common.schema.json#/$defs/count"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "tech": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "kind",
+        "era",
+        "requires",
+        "cost",
+        "effects",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "kind": {
+          "enum": [
+            "technology",
+            "civic"
+          ]
+        },
+        "era": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "requires": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "cost": {
+          "$ref": "common.schema.json#/$defs/positive"
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/effect"
+          }
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "effect": {
+      "type": "object",
+      "required": [
+        "stat",
+        "delta"
+      ],
+      "properties": {
+        "stat": {
+          "enum": [
+            "supply",
+            "production",
+            "influence",
+            "movement"
+          ]
+        },
+        "delta": {
+          "$ref": "common.schema.json#/$defs/number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "unit": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "role",
+        "era",
+        "requires",
+        "civilizations",
+        "counteredBy",
+        "cost",
+        "movement",
+        "power",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "role": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "era": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "requires": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "civilizations": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "counteredBy": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "cost": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "movement": {
+          "$ref": "common.schema.json#/$defs/positive"
+        },
+        "power": {
+          "$ref": "common.schema.json#/$defs/positive"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "district": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "role",
+        "era",
+        "requires",
+        "civilizations",
+        "terrain",
+        "cost",
+        "output",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "role": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "era": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "requires": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "civilizations": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "terrain": {
+          "$ref": "common.schema.json#/$defs/nonemptyIds"
+        },
+        "cost": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "output": {
+          "$ref": "common.schema.json#/$defs/positive"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "era": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "order",
+        "requires",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "order": {
+          "$ref": "common.schema.json#/$defs/positiveInt"
+        },
+        "requires": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "victory": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "era",
+        "requires",
+        "civilizations",
+        "metric",
+        "target",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "era": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "requires": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "civilizations": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "metric": {
+          "enum": [
+            "controlled-regions",
+            "researched-techs",
+            "district-types"
+          ]
+        },
+        "target": {
+          "$ref": "common.schema.json#/$defs/positiveInt"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

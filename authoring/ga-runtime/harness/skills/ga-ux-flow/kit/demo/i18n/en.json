@@ -1,0 +1,15 @@
+{
+  "title": "Send the Train",
+  "pull": "Pull lever",
+  "clear": "Turn signal green",
+  "wait": "Wait",
+  "reached": "Train across.",
+  "again": "Run again",
+  "tutorial.goal": "Get the train across the bridge.",
+  "tutorial.pull": "Pull the lever.",
+  "tutorial.aligned": "Track lined up.",
+  "tutorial.clear": "Turn the signal green.",
+  "tutorial.green": "Signal green.",
+  "tutorial.skip": "Skip help",
+  "tutorial.replay": "Replay with help"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "soaring-race",
+  "family": {
+    "en": "3D cross-country soaring race",
+    "zh-CN": "三维越野滑翔竞速"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Kilnwind Cup",
+        "zh-CN": "窑风杯"
+      },
+      "stylePack": null
+    },
+    {
+      "id": "glasshouse",
+      "title": {
+        "en": "Glasshouse Relay",
+        "zh-CN": "暖棚接力"
+      },
+      "stylePack": "low-poly-diorama"
+    },
+    {
+      "id": "snowmelt",
+      "title": {
+        "en": "Snowmelt Sprint",
+        "zh-CN": "融雪冲线"
+      },
+      "stylePack": "toon-3d"
+    }
+  ],
+  "readme": [
+    "3D cross-country soaring race (`soaring-race`)",
+    "**Kilnwind Cup**, Kiln chart. Ride kiln plumes to the bell gantry.",
+    "**Glasshouse Relay**, Low-poly Diorama. **Snowmelt Sprint**, Toon 3D."
+  ],
+  "perf": {
+    "laptop": [
+      2100,
+      1800,
+      1650,
+      1050,
+      2600,
+      25,
+      120,
+      700,
+      16
+    ],
+    "phone": [
+      3700,
+      1250,
+      1150,
+      1000,
+      1750,
+      34,
+      100,
+      500,
+      12
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "soaringFiles"
+  }
+}

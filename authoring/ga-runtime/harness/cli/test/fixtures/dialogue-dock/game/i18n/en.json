@@ -1,0 +1,16 @@
+{
+  "title": "Slack Water",
+  "life.skip": "Skip conversation",
+  "dialogue.next": "Next",
+  "dialogue.wait": "Wait",
+  "dialogue.voice": "Voice",
+  "dialogue.line.jun_rush": "Current or no current, I’m going first.",
+  "dialogue.line.mei_pull": "Look at your float.",
+  "dialogue.line.mei_slack": "It’s holding.",
+  "dialogue.line.jun_shelter": "Never liked this bend. After you.",
+  "dialogue.line.jun_snagged": "…That was my last net.",
+  "dialogue.line.mei_catch": "That one’s yours.",
+  "dialogue.choice.cast_now": "Cast now",
+  "dialogue.choice.shelter": "Take shelter",
+  "dialogue.choice.set_net": "Set the net"
+}

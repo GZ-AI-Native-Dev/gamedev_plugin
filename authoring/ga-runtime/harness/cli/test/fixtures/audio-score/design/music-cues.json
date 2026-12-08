@@ -1,0 +1,36 @@
+{
+  "grid": { "bpm": 240, "beatsPerBar": 4, "fadeBeats": 1 },
+  "states": {
+    "title": "title", "menu": "menu", "explore": "explore", "tension": "tension",
+    "crisis": "crisis", "win": "win", "loss": "loss"
+  },
+  "phases": { "water": "explore", "strike": "tension", "run": "crisis" },
+  "ceremonies": { "water": [], "strike": [], "run": ["landed", "line-broke"] },
+  "routes": [
+    {
+      "seed": 42,
+      "steps": [
+        { "action": "enable", "state": "title" },
+        { "action": "open", "state": "menu" },
+        { "action": "cast", "state": "explore", "phase": "water" },
+        { "action": "bite", "state": "tension", "phase": "strike" },
+        { "action": "run", "state": "crisis", "phase": "run" },
+        { "action": "slacken", "state": "explore", "phase": "water" },
+        { "action": "bite", "state": "tension", "phase": "strike" },
+        { "action": "run", "state": "crisis", "phase": "run" },
+        { "action": "land", "state": "win" }
+      ]
+    },
+    {
+      "seed": 43,
+      "steps": [
+        { "action": "enable", "state": "title" },
+        { "action": "open", "state": "menu" },
+        { "action": "cast", "phase": "water" },
+        { "action": "bite", "phase": "strike" },
+        { "action": "run", "phase": "run" },
+        { "action": "snap", "state": "loss" }
+      ]
+    }
+  ]
+}

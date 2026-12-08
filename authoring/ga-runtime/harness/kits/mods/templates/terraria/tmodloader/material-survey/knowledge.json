@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "goal": "Identify a metal by a scratch test before choosing it for a job.",
+  "player": "A Terraria player who ranks ores by rarity.",
+  "rules": [
+    {
+      "id": "K1",
+      "statement": "On the Mohs scale a material scratches anything softer than itself: tin and lead about 1.5, gold and silver 2.5-3, copper 3, platinum 3.5-4, iron 4-4.5, tungsten 7.5.",
+      "kind": "fact",
+      "boundary": "simplified",
+      "boundaryNote": "Values are for the pure metals; alloys and the game's ores are stand-ins.",
+      "misconception": "Rare or precious metals are the hardest.",
+      "source": "CRC Handbook of Chemistry and Physics (97th ed., 2016), Mohs hardness of the elements; Mohs scale reference minerals (glass ≈ 5.5, quartz 7).",
+      "dependsOn": [],
+      "mechanic": "The assay kit scratches the ore under the cursor against glass and quartz and reports the band."
+    },
+    {
+      "id": "K2",
+      "statement": "A commission that names a property (harder than iron, softer than copper) is met by the measured property, not by rarity or price.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "misconception": "The most valuable ore satisfies any request.",
+      "source": "CRC Handbook of Chemistry and Physics (97th ed., 2016), Mohs hardness of the elements.",
+      "dependsOn": ["K1"]
+    }
+  ]
+}

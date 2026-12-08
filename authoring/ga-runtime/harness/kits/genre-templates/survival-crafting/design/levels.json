@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "Block the draft from the windward side.",
+        "Insulate the camp floor."
+      ],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Gather scarce materials and choose where to block heat loss before each colder night."
+    },
+    {
+      "id": "crosswind",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "newConcepts": [
+        "Move the screen when the wind changes sides."
+      ],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Gather scarce materials and choose where to block heat loss before each colder night."
+    },
+    {
+      "id": "deep-freeze",
+      "kind": "climax",
+      "intendedDifficulty": 3,
+      "newConcepts": [],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Gather scarce materials and choose where to block heat loss before each colder night."
+    }
+  ],
+  "sessionMinutes": 3,
+  "turnPressure": {
+    "turnPath": [
+      "round"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 2,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 4,
+        "intendedDifficulty": 3
+      }
+    ]
+  }
+}

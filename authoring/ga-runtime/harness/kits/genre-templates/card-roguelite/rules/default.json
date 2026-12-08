@@ -1,0 +1,24 @@
+{
+  "rounds": 20,
+  "browserTier": 2,
+  "health": [
+    8,
+    6,
+    4
+  ],
+  "targets": [
+    5,
+    10,
+    15
+  ],
+  "counters": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "integrity": 8,
+  "strike": 3,
+  "nearDelta": 1,
+  "beats": 5
+}

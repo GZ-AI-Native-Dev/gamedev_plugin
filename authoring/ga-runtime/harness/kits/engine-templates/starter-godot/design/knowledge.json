@@ -1,0 +1,10 @@
+{
+  "learner": "Template sample",
+  "rules": [{
+    "id": "K1",
+    "kind": "skill",
+    "statement": "Send a piece left when its size is at most the limit. Send it right otherwise.",
+    "misconception": "One destination works for all pieces.",
+    "mechanic": "An incorrect destination rejects the piece and leaves the score unchanged."
+  }]
+}

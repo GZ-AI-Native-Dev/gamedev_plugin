@@ -1,0 +1,42 @@
+{
+  "id": "lantern-lift",
+  "world": "Lodestone courier routes",
+  "pack": "flat-vector",
+  "camera": "A survey chart of four lantern platforms above a terraced inland basin.",
+  "art": {
+    "terrain": "basin",
+    "craft": "lantern"
+  },
+  "locales": {
+    "en": {
+      "title": "Lantern Lift",
+      "goal": "Carry light to all {total} platforms.",
+      "core": "Lodestone",
+      "skiff": "Lantern skiff",
+      "load": "wick crates",
+      "stations": {
+        "origin": "Wick House",
+        "relay": "Alder Gate",
+        "crossing": "Ridge Light",
+        "summit": "Crown Light"
+      },
+      "win": "The basin is lit.",
+      "reentry": "The skiff crossed the hot field. Aim to keep the whole path outside the hatched ring."
+    },
+    "zh-CN": {
+      "title": "照峡灯运",
+      "goal": "为全部 {total} 座灯台送去灯芯。",
+      "core": "磁心石",
+      "skiff": "运灯舟",
+      "load": "灯芯箱",
+      "stations": {
+        "origin": "灯芯房",
+        "relay": "赤杨门",
+        "crossing": "山脊灯",
+        "summit": "峰顶灯"
+      },
+      "win": "峡谷亮起来了。",
+      "reentry": "运灯舟闯入了灼热区。让整条航线留在斜纹圈外。"
+    }
+  }
+}

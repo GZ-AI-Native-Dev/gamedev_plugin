@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/routing.md": {
+      "Placement and flow": 16,
+      "Bottlenecks and alternatives": 16,
+      "Route checks": 14
+    }
+  },
+  "data": [
+    {
+      "path": "design/route-cases.json",
+      "minRows": 2,
+      "fields": {
+        "seed": "integer",
+        "case": [
+          "nominal",
+          "detour"
+        ],
+        "source": "id",
+        "sink": "id",
+        "path": "nonemptyTexts",
+        "throughput": "positive"
+      },
+      "covers": {
+        "case": [
+          "nominal",
+          "detour"
+        ]
+      }
+    }
+  ],
+  "files": []
+}

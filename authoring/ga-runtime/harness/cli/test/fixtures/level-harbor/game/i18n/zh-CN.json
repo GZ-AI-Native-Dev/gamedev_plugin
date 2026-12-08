@@ -1,0 +1,7 @@
+{
+  "eastTitle": "东岸码头", "eastGoal": "把小船开到东岸码头。",
+  "bayTitle": "避风湾", "bayGoal": "找一条航线开进避风湾。",
+  "lastTitle": "末班船", "lastGoal": "沿航道驶到远岸。",
+  "boathouse": "船屋", "buoy": "航道浮标", "jetty": "东岸码头", "cove": "避风湾", "light": "灯塔",
+  "point": "点位 {n}", "location": "当前位置：{place}", "sail": "驶向{place}", "arrived": "安全靠岸", "retry": "再开一次"
+}

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "approach", "kind": "teach", "intendedDifficulty": 1,
+      "newConcepts": ["Facing terminals", "Latching a relay"], "rules": ["K1"],
+      "goal": "Traverse the six approach bays. A trip engages the bypass."
+    },
+    {
+      "id": "yard", "kind": "practise", "intendedDifficulty": 3,
+      "newConcepts": ["Limited protection trips"], "rules": ["K1"],
+      "goal": "Connect seven yard bays before the fourth trip."
+    },
+    {
+      "id": "summit", "kind": "test", "intendedDifficulty": 5,
+      "newConcepts": [], "rules": ["K1"],
+      "goal": "Commission nine live bays without a trip."
+    }
+  ]
+}

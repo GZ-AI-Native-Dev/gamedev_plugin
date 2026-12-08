@@ -1,0 +1,106 @@
+{
+  "template": "builder-sandbox",
+  "theme": "wire-the-park",
+  "cast": {
+    "jo": {
+      "role": "Installer and practiced hand",
+      "actor": "installer",
+      "prop": "Wire reel",
+      "name": "castJo",
+      "want": "Leave a working lamp at every bend she signs off.",
+      "tic": { "en": "Uses ‘Right’ to move from talk to work.", "zh-CN": "动手之前常说一句「行」。" }
+    },
+    "bea": {
+      "role": "Groundskeeper and the person waiting for light",
+      "actor": "groundskeeper",
+      "prop": "Park lamp",
+      "name": "castBea",
+      "want": "Give the late dog walkers a lit way home.",
+      "tic": { "en": "Says ‘Mind…’ when something needs looking after.", "zh-CN": "总把要紧事说成一句「留神……」。" }
+    },
+    "len": {
+      "role": "Storekeeper and the voice of the shortcut",
+      "actor": "storekeeper",
+      "prop": "Box of spare wire",
+      "name": "castLen",
+      "want": "Keep enough wire in the shed for tomorrow’s jobs.",
+      "tic": { "en": "Sizes things up with ‘That’ll do.’", "zh-CN": "估摸够用就说一句「能凑合」。" }
+    }
+  },
+  "barks": {
+    "dry": { "speaker": "jo", "success": "barkJoSuccess", "failure": "barkJoFailure", "waiting": "barkJoWaiting", "danger": "barkJoDanger" },
+    "warm": { "speaker": "bea", "success": "barkBeaSuccess", "failure": "barkBeaFailure", "waiting": "barkBeaWaiting", "danger": "barkBeaDanger" },
+    "brisk": { "speaker": "len", "success": "barkLenSuccess", "failure": "barkLenFailure", "waiting": "barkLenWaiting", "danger": "barkLenDanger" }
+  },
+  "hud": { "opening": "hudDark", "placed": "hudJoint", "weakPlaced": "hudWeak", "notConnected": "hudShort", "tooWeak": "hudFailedJoint", "overBudget": "hudCost", "networkLive": "hudLit", "crewMovedOn": "hudMoves" },
+  "exchange": {
+    "opening": [
+      { "speaker": "len", "to": "jo", "line": "exchangeLenWire" },
+      { "speaker": "jo", "to": "len", "line": "exchangeJoRed" }
+    ],
+    "replies": {
+      "placed": { "speaker": "len", "to": "jo", "line": "exchangeLenThick" },
+      "weakPlaced": { "speaker": "len", "to": "jo", "line": "exchangeLenReel" }
+    }
+  },
+  "locales": {
+    "en": {
+      "castJo": "Jo",
+      "castBea": "Bea",
+      "castLen": "Len",
+      "barkJoSuccess": "Right. Leave that switch on.",
+      "barkJoFailure": "Right. Let’s walk the line back.",
+      "barkJoWaiting": "Right. I’ll hold this end.",
+      "barkJoDanger": "Hold up. Look at that red socket.",
+      "barkBeaSuccess": "You can see the bend again.",
+      "barkBeaFailure": "Mind your step. It’s still dark.",
+      "barkBeaWaiting": "I’ll wait by the lamp.",
+      "barkBeaDanger": "Mind the bend till we’ve got light.",
+      "barkLenSuccess": "That’ll do. Put the reel away.",
+      "barkLenFailure": "That didn’t do it, did it?",
+      "barkLenWaiting": "Will this bit do?",
+      "barkLenDanger": "We’re down to the last of it.",
+      "hudDark": "The park lamp is dark.",
+      "hudJoint": "The wire reaches one joint farther.",
+      "hudWeak": "Regular wire is on a red joint.",
+      "hudShort": "The wire stops before the lamp.",
+      "hudFailedJoint": "Wire failed at a red joint.",
+      "hudCost": "Spent {cost}. Limit {budget}.",
+      "hudLit": "The park lamp lights up.",
+      "hudMoves": "The crew leaves the lamp dark.",
+      "exchangeLenWire": "This bit of wire’ll do.",
+      "exchangeJoRed": "Right here, Len. See the red?",
+      "exchangeLenThick": "Good thing we kept the heavy wire.",
+      "exchangeLenReel": "I’ll get the heavy wire."
+    },
+    "zh-CN": {
+      "castJo": "乔",
+      "castBea": "贝娅",
+      "castLen": "莱恩",
+      "barkJoSuccess": "行，开关就这么开着。",
+      "barkJoFailure": "行，顺着线查回去。",
+      "barkJoWaiting": "行，我扶着这头。",
+      "barkJoDanger": "慢着，看看那个红接点。",
+      "barkBeaSuccess": "这下看得清拐弯了。",
+      "barkBeaFailure": "留神脚下，灯还黑着。",
+      "barkBeaWaiting": "我在灯底下等。",
+      "barkBeaDanger": "灯还没亮，拐弯留神。",
+      "barkLenSuccess": "这回行了，把线盘收起来。",
+      "barkLenFailure": "看来这回凑合不过去。",
+      "barkLenWaiting": "这一截能凑合吗？",
+      "barkLenDanger": "线就剩这么一点了。",
+      "hudDark": "园路上的灯还黑着。",
+      "hudJoint": "电线又接了一段。",
+      "hudWeak": "红接点接的是普通线。",
+      "hudShort": "电线还没接到灯上。",
+      "hudFailedJoint": "红接点没通过测试。",
+      "hudCost": "花了 {cost}，预算 {budget}。",
+      "hudLit": "园路上的灯亮了。",
+      "hudMoves": "收工了，路灯还没亮。",
+      "exchangeLenWire": "这截普通线能凑合。",
+      "exchangeJoRed": "莱恩，看这儿。红的。",
+      "exchangeLenThick": "幸好粗线还留着。",
+      "exchangeLenReel": "我去拿那盘粗线来。"
+    }
+  }
+}

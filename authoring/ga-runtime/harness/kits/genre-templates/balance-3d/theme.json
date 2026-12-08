@@ -1,0 +1,180 @@
+{
+  "id": "balance-the-load",
+  "domain": "load balancing",
+  "pack": "low-poly-diorama",
+  "art": {
+    "crown": "#81a365",
+    "roof": "#b45c47",
+    "rail": "#d9ae6d",
+    "load": "#b65b38",
+    "counter": "#4e97a0",
+    "site": "yard",
+    "skyTop": "#8ec9d6",
+    "skyLow": "#fbe7c0",
+    "ground": "#a9bd7c",
+    "apron": "#d8cba6",
+    "wall": "#ead7b0",
+    "hill": "#90ad74",
+    "crownShade": "#5f8f6a",
+    "crane": "#e2b33c"
+  },
+  "locales": {
+    "en": {
+      "switchLanguage": "Chinese",
+      "pause": "Pause",
+      "resume": "Resume",
+      "restart": "Play again",
+      "sound": "Sound",
+      "mute": "Mute",
+      "title": "Balance the Load",
+      "goal": "Balance {target} loads before handover.",
+      "score": "{good}/{target} balanced · Load {shown}/{total}",
+      "load": "{mass} kg at {arm} m",
+      "counter": "{counter} kg weight",
+      "margin": "±{tolerance} kg·m",
+      "balanced": "The beam is level.",
+      "heavyLoad": "The load side dipped.",
+      "heavyCounter": "The weight side dipped.",
+      "passed": "Load skipped.",
+      "won": "Loads secured",
+      "lost": "Loads left behind",
+      "wonReason": "The level loads are ready for the next crew.",
+      "lostReason": "Too few loads stayed level for handover.",
+      "finalScore": "{good}/{target} loads balanced",
+      "controls": {
+        "socket-1": "{distance} m",
+        "socket-2": "{distance} m",
+        "socket-3": "{distance} m",
+        "wait": "Skip load"
+      },
+      "prompts": [
+        "Tap the {distance} m socket.",
+        "Tap the {distance} m socket."
+      ],
+      "subtitle": "A longer arm pulls harder."
+    },
+    "zh-CN": {
+      "switchLanguage": "英语",
+      "pause": "暂停",
+      "resume": "继续",
+      "restart": "再玩一次",
+      "sound": "声音",
+      "mute": "静音",
+      "title": "平衡货台",
+      "goal": "交班前平衡 {target} 批货物。",
+      "score": "已平衡 {good}/{target} · 第 {shown}/{total} 批",
+      "load": "{mass} 公斤 · {arm} 米",
+      "counter": "配重 {counter} 公斤",
+      "margin": "允许误差 ±{tolerance}",
+      "balanced": "货台平了。",
+      "heavyLoad": "货物一侧下沉。",
+      "heavyCounter": "配重一侧下沉。",
+      "passed": "跳过这批货物。",
+      "won": "货物已就位",
+      "lost": "货物未交完",
+      "wonReason": "平衡好的货物可以交给下一班。",
+      "lostReason": "平衡的批次太少，无法交班。",
+      "finalScore": "已平衡 {good}/{target} 批",
+      "controls": {
+        "socket-1": "{distance} 米",
+        "socket-2": "{distance} 米",
+        "socket-3": "{distance} 米",
+        "wait": "跳过"
+      },
+      "prompts": [
+        "点选 {distance} 米插槽。",
+        "点选 {distance} 米插槽。"
+      ],
+      "subtitle": "离支点越远，拉力越见效。"
+    }
+  },
+  "firstlook": {
+    "en": {
+      "about": [
+        "Balance the Load",
+        "Balancing loads",
+        "Load balancing",
+        "Balancing a load",
+        "Balancing cargo",
+        "Balancing loads with a counterweight",
+        "Balancing loads on a lever",
+        "Balancing weights on a lever"
+      ],
+      "goal": [
+        "Balance {target} loads before handover.",
+        "Balance {target} loads",
+        "Balance the load",
+        "Balance the loads before handover",
+        "Balance {target} of {rounds} loads",
+        "Balance the beam"
+      ],
+      "firstAction": [
+        "2 m",
+        "2 m socket",
+        "the highlighted 2 m socket",
+        "highlighted 2 m button",
+        "2 m position",
+        "2-meter socket"
+      ],
+      "confirmed": [
+        "The beam is level.",
+        "The beam leveled out",
+        "The beam balanced",
+        "The load balanced",
+        "The load is balanced",
+        "The beam was balanced",
+        "The beam is now level",
+        "Balanced the first load"
+      ],
+      "nextAction": [
+        "4 m",
+        "4 m socket",
+        "the highlighted 4 m socket",
+        "highlighted 4 m button",
+        "4 m position",
+        "4-meter socket"
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        "平衡货台",
+        "平衡货物",
+        "货台平衡",
+        "用配重平衡货台",
+        "用配重平衡货物",
+        "货台配重",
+        "让货台保持平衡",
+        "在货台上平衡货物"
+      ],
+      "goal": [
+        "交班前平衡 {target} 批货物。",
+        "平衡 {target} 批货物",
+        "让货台保持平衡",
+        "平衡货物",
+        "交班前平衡货物"
+      ],
+      "firstAction": [
+        "2 米",
+        "2 米插槽",
+        "高亮的 2 米插槽",
+        "2 米位置"
+      ],
+      "confirmed": [
+        "货台平了。",
+        "货台已经平衡",
+        "货台已平衡",
+        "货台变平衡了",
+        "货台平了，已平衡 1/{target} 批货物。",
+        "货台平了，已平衡 1/{target}。",
+        "成功平衡了一批货物",
+        "已平衡 1/{target}，进入第 2/{rounds} 批。"
+      ],
+      "nextAction": [
+        "4 米",
+        "4 米插槽",
+        "高亮的 4 米插槽",
+        "4 米位置"
+      ]
+    }
+  }
+}

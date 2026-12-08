@@ -1,0 +1,112 @@
+{
+  "id": "tin-chorus",
+  "world": "Mill Lane clockwork shop",
+  "pack": "cozy-pixel",
+  "art": {
+    "scene": "clockwork",
+    "camera": "A copper-lit clock shop with chunky pixel gears and a work ledge.",
+    "colours": [
+      "#8acfc4",
+      "#f1b25d",
+      "#cd5d7a"
+    ],
+    "stage": [
+      "#4b2d47",
+      "#ba6e58",
+      "#f1987c",
+      "#f9dca9"
+    ]
+  },
+  "locales": {
+    "en": {
+      "title": "Tin Chorus",
+      "goal": "Fill {orders} clockwork orders. Couple two toys to copy their traits.",
+      "creature": "Springbot",
+      "colour": [
+        "Teal",
+        "Brass",
+        "Berry"
+      ],
+      "edge": [
+        "Toothed",
+        "Smooth"
+      ],
+      "height": [
+        "Short pin",
+        "Long pin"
+      ],
+      "bench": "Charging bay",
+      "pair": "Couple the toys",
+      "self": "Copy one",
+      "new": "New toy",
+      "first": "Tap the first springbot.",
+      "confirm": "First parent selected.",
+      "next": "Tap the second springbot to pair.",
+      "crossDone": "New batch on the bench.",
+      "winReason": "Every customer got the traits they asked for.",
+      "orders": {
+        "blend": {
+          "name": "Mo · Tinkerer",
+          "bark": "A brass one for my mantel."
+        },
+        "recessive": {
+          "name": "Jo · Mechanic",
+          "bark": "A short pin fits my machine."
+        },
+        "linked": {
+          "name": "Nell · Toymaker",
+          "bark": "I need a toothed rim for the chorus."
+        },
+        "line": {
+          "name": "Kit · Conductor",
+          "bark": "Send a long pin that copies true."
+        }
+      }
+    },
+    "zh-CN": {
+      "title": "铁皮合唱团",
+      "goal": "完成 {orders} 单发条玩偶订单。把两个玩偶接到一起，复制它们的特征。",
+      "creature": "发条偶",
+      "colour": [
+        "蓝绿",
+        "黄铜",
+        "莓红"
+      ],
+      "edge": [
+        "齿边",
+        "光边"
+      ],
+      "height": [
+        "短轴",
+        "长轴"
+      ],
+      "bench": "上弦台",
+      "pair": "接好两个玩偶",
+      "self": "单机复制",
+      "new": "新玩偶",
+      "first": "点第一只发条偶。",
+      "confirm": "已选中第一个亲本。",
+      "next": "再点另一只发条偶配对。",
+      "crossDone": "新的一批已上台。",
+      "winReason": "每位客人都拿到了想要的那件。",
+      "orders": {
+        "blend": {
+          "name": "莫师傅｜修补匠",
+          "bark": "壁炉台上想摆一只黄铜色的。"
+        },
+        "recessive": {
+          "name": "小舟｜机修工",
+          "bark": "我的机器只装得下短轴。"
+        },
+        "linked": {
+          "name": "阿宁｜玩具匠",
+          "bark": "合唱团缺一只齿边的。"
+        },
+        "line": {
+          "name": "小齐｜指挥",
+          "bark": "送一只长轴的来，复制时也要一样。"
+        }
+      }
+    }
+  }
+}

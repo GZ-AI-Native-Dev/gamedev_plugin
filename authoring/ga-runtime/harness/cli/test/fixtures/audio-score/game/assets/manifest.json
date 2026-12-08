@@ -1,0 +1,17 @@
+{
+  "assets": [],
+  "reuse": [
+    {
+      "path": "vendor/tone/Tone.js",
+      "licenseFile": "vendor/tone/LICENSE.md",
+      "noticesFile": "vendor/tone/Tone.js.LICENSE.txt",
+      "version": "15.1.22",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/Tonejs/Tone.js/releases/tag/15.1.22",
+        "author": "Yotam Mann and Tone.js contributors",
+        "license": "MIT"
+      }
+    }
+  ]
+}

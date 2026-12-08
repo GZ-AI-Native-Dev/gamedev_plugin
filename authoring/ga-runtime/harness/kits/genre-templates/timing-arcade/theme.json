@@ -1,0 +1,79 @@
+{
+  "id": "lantern-swing",
+  "world": "pendulum impulse",
+  "pack": "flat-vector",
+  "art": {
+    "device": "lantern"
+  },
+  "ruleSources": [
+    {
+      "id": "small-angle-pendulum",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums",
+      "version": "University Physics Volume 1",
+      "summary": "A small-angle pendulum follows simple harmonic motion.",
+      "scope": "public"
+    },
+    {
+      "id": "harmonic-motion",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "version": "University Physics Volume 1",
+      "summary": "The oscillator moves fastest through equilibrium and stops at its turning points.",
+      "scope": "public"
+    },
+    {
+      "id": "impulse-momentum",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions",
+      "version": "University Physics Volume 1",
+      "summary": "A fixed impulse changes the momentum by a fixed amount.",
+      "scope": "public"
+    },
+    {
+      "id": "kinetic-energy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy",
+      "version": "University Physics Volume 1",
+      "summary": "The square of the speed determines kinetic energy at a fixed mass.",
+      "scope": "public"
+    }
+  ],
+  "knowledge": {
+    "sourceId": "small-angle-pendulum",
+    "section": "§15.4 The Simple Pendulum, with §15.1, §9.2 and §7.2",
+    "statement": "Time a rightward push near the center of the swing on its rightward pass to transfer the most energy.",
+    "misconception": "Push as soon as the lantern starts coming into view, or wait past the contact zone.",
+    "boundaryNote": "For tangential impulse J, the kinetic-energy gain is Jv + J²/(2m), maximized at the greatest rightward speed. The model bins phase in authored tolerances and uses a stylized display arc. Each swing is reset to its prescribed small-angle trajectory, so energy earnings do not alter its amplitude."
+  },
+  "locales": {
+    "en": {
+      "title": "Lantern Swing",
+      "subtitle": "Orchard at dusk",
+      "goal": "Light {target} lanterns before the shift ends.",
+      "score": "Lamps {good}/{target}",
+      "act": "Nudge",
+      "first": "In the band, tap Nudge.",
+      "confirm": "One lantern lit.",
+      "next": "Nudge the next lantern in the band.",
+      "win": "The orchard is lit",
+      "loss": "The orchard is still dark",
+      "winReason": "The row is ready for the evening.",
+      "lossReason": "The row needed {target} lit lanterns. Watch for the center crossing."
+    },
+    "zh-CN": {
+      "title": "摇灯入夜",
+      "subtitle": "黄昏果园",
+      "goal": "收工前点亮 {target} 盏灯。",
+      "score": "亮灯 {good}/{target}",
+      "act": "推一下",
+      "first": "灯摆入区，点「推一下」。",
+      "confirm": "第一盏灯亮了。",
+      "next": "下一盏进入标记区时，再推一下。",
+      "win": "果园亮起来了",
+      "loss": "果园还没亮",
+      "winReason": "今晚的果园亮起了灯。",
+      "lossReason": "还没点够 {target} 盏灯。留意灯摆经过中央的时机。"
+    }
+  }
+}

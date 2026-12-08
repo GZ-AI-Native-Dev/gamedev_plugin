@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "goal": "Plan seeded crosses from phenotype, pedigree and test results while filling orders under deadline.",
+  "player": "A player new to this workshop who can identify the visible traits.",
+  "rules": [
+    {
+      "id": "K1",
+      "title": "Hidden recessive",
+      "kind": "skill",
+      "sourceId": "fictional-inheritance",
+      "section": "Label inference",
+      "statement": "Cross two carriers to bring out a recessive trait.",
+      "misconception": "Use a known pure dominant parent when trying to reveal a hidden recessive, or clear the last known carrier.",
+      "verification": "A confirmed carrier can contribute either allele. A recessive child needs a recessive allele from both parents.",
+      "dependsOn": [],
+      "boundary": "fictionalised",
+      "boundaryNote": "Applies to the three-marker authored simulation."
+    },
+    {
+      "id": "K2",
+      "title": "Repeat line",
+      "kind": "skill",
+      "sourceId": "fictional-inheritance",
+      "section": "Order logic",
+      "statement": "Use pedigree or a clean cross with a recessive tester to check a repeatable dominant trait.",
+      "misconception": "Deliver a repeat line based only on the visible dominant trait.",
+      "verification": "A clean test label takes 4 matching tester offspring. Delivery checks 12 selfed copies. The test label is evidence, not certainty.",
+      "dependsOn": [],
+      "boundary": "fictionalised",
+      "boundaryNote": "Applies to the three-marker authored simulation."
+    },
+    {
+      "id": "K3",
+      "title": "Linked traits",
+      "kind": "skill",
+      "sourceId": "fictional-inheritance",
+      "section": "Inheritance",
+      "statement": "Use the visible paired labels to find a parent that can pass both wanted markers together.",
+      "misconception": "Treat two visibly identical double carriers as interchangeable.",
+      "verification": "The colour and edge markers travel together except when they recombine (chance 0.1 per gamete).",
+      "dependsOn": [],
+      "boundary": "fictionalised",
+      "boundaryNote": "Applies to the three-marker authored simulation."
+    },
+    {
+      "id": "K4",
+      "title": "Intermediate colour",
+      "kind": "skill",
+      "sourceId": "fictional-inheritance",
+      "section": "Phenotype",
+      "statement": "Pair opposite pure colours to get the middle colour.",
+      "misconception": "Pair a pure parent with itself when the order wants the middle colour.",
+      "verification": "The two colour allele values add to 0, 1 or 2. Value 1 needs one marker of each kind.",
+      "dependsOn": [],
+      "boundary": "fictionalised",
+      "boundaryNote": "Applies to the three-marker authored simulation."
+    },
+    {
+      "id": "K5",
+      "title": "Separate trait",
+      "kind": "fact",
+      "sourceId": "fictional-inheritance",
+      "section": "Inheritance",
+      "statement": "Consider the third marker separately from the two linked markers.",
+      "misconception": "Assume the third trait must travel with either of the linked markers.",
+      "verification": "The third marker is chosen independently from its own two values.",
+      "dependsOn": [],
+      "boundary": "fictionalised",
+      "boundaryNote": "Applies to the three-marker authored simulation."
+    }
+  ]
+}

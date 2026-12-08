@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta id="sample-root" name="style-samples" content="../../../kits/style-packs/">
+  <title>Motion workshop</title>
+  <link rel="stylesheet" href="./gallery.css">
+  <script type="importmap">{"imports":{"three":"../../../kits/engine-templates/3d/game/assets/three/three.module.js"}}</script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <h1 data-text="title"></h1>
+      <div class="settings">
+        <label><input id="reduce" type="checkbox"><span data-text="reduce"></span></label>
+        <a id="language" hreflang="zh-CN"></a>
+      </div>
+    </header>
+    <nav id="exhibits" aria-labelledby="exhibit-label">
+      <span class="visually-hidden" id="exhibit-label" data-text="exhibits"></span>
+      <button type="button" data-exhibit="smooth" data-text="smooth"></button>
+      <button type="button" data-exhibit="clay" data-text="clay"></button>
+      <button type="button" data-exhibit="paper" data-text="paper"></button>
+      <button type="button" data-exhibit="pixel" data-text="pixel"></button>
+      <button type="button" data-exhibit="rigs" data-text="rigs"></button>
+    </nav>
+    <section id="comparison">
+      <div class="pair" id="pair" inert>
+        <div class="take baseline">
+          <div class="slate" data-text="before"></div>
+          <iframe id="before"></iframe>
+        </div>
+        <div class="take enhanced">
+          <div class="slate" data-text="after"></div>
+          <iframe id="after"></iframe>
+        </div>
+      </div>
+      <footer class="transport">
+        <div>
+          <h2 id="scene-name"></h2>
+
+        </div>
+        <div class="commands">
+          <button type="button" id="replay" class="secondary" data-text="reset"></button>
+        </div>
+      </footer>
+      <p id="sampleStatus" role="status"></p>
+    </section>
+    <section id="rigs" hidden aria-label="">
+      <div id="rigView"></div>
+      <div class="transport rig-transport">
+        <h2 data-text="rigTitle"></h2>
+        <div id="poses" class="commands"></div>
+      </div>
+      <p id="rigStatus" role="status"></p>
+    </section>
+  </main>
+  <script type="module" src="./gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Complete the steps of an order in sequence before the deadline.",
+      "misconception": "Working a station out of order consumes time and cannot finish the ticket.",
+      "source": "Package game/data/domain.source.txt and game/data/rules.json. The simulation uses discrete, simplified units.",
+      "accuracy": "simplified",
+      "dependsOn": []
+    }
+  ]
+}

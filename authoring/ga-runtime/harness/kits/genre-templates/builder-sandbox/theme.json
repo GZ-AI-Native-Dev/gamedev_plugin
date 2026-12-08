@@ -1,0 +1,47 @@
+{
+  "id": "wire-the-park",
+  "world": "electric",
+  "pack": "",
+  "locales": {
+    "en": {
+      "title": "Light the Park",
+      "names": [
+        "Power",
+        "Lamp"
+      ],
+      "objects": [
+        "Wire",
+        "Heavy wire"
+      ],
+      "goal": "Light {target} park paths.",
+      "first": "Start at the middle socket.",
+      "confirm": "First wire in place.",
+      "next": "Use heavy wire on the red socket.",
+      "tip": "Long runs need heavier wire."
+    },
+    "zh-CN": {
+      "title": "点亮公园",
+      "names": [
+        "电源",
+        "路灯"
+      ],
+      "objects": [
+        "普通线",
+        "粗线"
+      ],
+      "goal": "点亮 {target} 条园路。",
+      "first": "从中间的接点开始。",
+      "confirm": "第一段线接好了。",
+      "next": "红色接点要用粗线。",
+      "tip": "长距离供电需要较粗的线。"
+    }
+  },
+  "art": {
+    "symbols": [
+      "⌁",
+      "≋"
+    ],
+    "terrain": "park",
+    "pieces": "wire"
+  }
+}

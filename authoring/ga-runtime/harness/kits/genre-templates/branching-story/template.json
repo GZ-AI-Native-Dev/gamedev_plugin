@@ -1,0 +1,64 @@
+{
+  "id": "branching-story",
+  "family": {
+    "en": "Branching story",
+    "zh-CN": "分支叙事"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "The Lantern Edition",
+        "zh-CN": "灯巷夜刊"
+      },
+      "stylePack": "ink-and-paper"
+    },
+    {
+      "id": "cinema",
+      "title": {
+        "en": "Courtyard Reel",
+        "zh-CN": "小院放映"
+      },
+      "stylePack": "cozy-pixel"
+    },
+    {
+      "id": "radio",
+      "title": {
+        "en": "Six on Air",
+        "zh-CN": "六点开麦"
+      },
+      "stylePack": "bold-comic"
+    }
+  ],
+  "readme": [
+    "Branching story (`branching-story`)",
+    "**The Lantern Edition**, Ink & Paper. Keep a promise and clear the night edition for print.",
+    "**Six on Air**, Bold Comic. **Courtyard Reel**, Cozy Pixel."
+  ],
+  "perf": {
+    "laptop": [
+      1350,
+      500,
+      450,
+      200,
+      450
+    ],
+    "phone": [
+      2100,
+      450,
+      400,
+      180,
+      420
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "branchingStoryFiles",
+    "args": [
+      "rules",
+      "theme",
+      "options"
+    ]
+  }
+}

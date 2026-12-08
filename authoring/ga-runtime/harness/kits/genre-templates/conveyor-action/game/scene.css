@@ -1,0 +1,65 @@
+/* Conveyor sorting: the HUD sits on the scene as one signboard, readouts are fixtures. */
+#mast { inset: var(--ga-space-md) var(--ga-space-md) auto; }
+#mast h1, #mast .subtitle, #mast .goal, #mast #stats {
+  max-width: min(340px, calc(100vw - 2 * var(--ga-space-md)));
+  margin: 0;
+  border: var(--ga-border) solid var(--ga-ink);
+  border-block-width: 0;
+  box-sizing: border-box;
+}
+#mast h1 {
+  font-size: var(--ga-type-fluid-title);
+  padding: var(--ga-space-sm) var(--ga-space-md) var(--ga-space-xs);
+  border-block-start-width: var(--ga-border);
+  border-inline-start: var(--ga-border) solid var(--ga-ink);
+  border-radius: var(--ga-radius-edge) var(--ga-radius-edge) 0 0;
+  width: min(340px, calc(100vw - 2 * var(--ga-space-md)));
+}
+#mast .subtitle, #mast .goal {
+  width: min(340px, calc(100vw - 2 * var(--ga-space-md)));
+  padding: 0 var(--ga-space-md) var(--ga-space-xs);
+  font-size: var(--ga-type-readable);
+  line-height: 1.25;
+}
+#mast #stats {
+  width: min(340px, calc(100vw - 2 * var(--ga-space-md)));
+  padding: var(--ga-space-xs) var(--ga-space-md);
+  border-block-width: var(--ga-border);
+  border-radius: 0 0 var(--ga-radius-edge) var(--ga-radius-edge);
+  background: var(--ga-accent);
+  color: var(--ga-on-accent);
+  font-weight: var(--ga-weight);
+  box-shadow: var(--ga-shadow);
+}
+.annotation.readout {
+  font-weight: var(--ga-weight);
+  box-shadow: 2px 2px 0 var(--ga-ink);
+}
+.annotation.readout:first-child {
+  background: var(--ga-ink);
+  color: var(--ga-surface);
+  border-color: var(--ga-surface);
+  font-variant-numeric: tabular-nums;
+  padding-inline: var(--ga-space-sm);
+}
+/* Hover colour switches at once: a timed fade would run on wall time, not the game clock. */
+#objects .fixture {
+  transition: none;
+  border-width: var(--ga-border);
+  font-weight: var(--ga-weight);
+  min-inline-size: 76px;
+  box-shadow: 0 4px 0 var(--ga-ink);
+}
+#objects .fixture[aria-pressed="true"] { background: var(--ga-success); color: var(--ga-on-accent); }
+#objects .fixture[data-queued] { outline: var(--ga-border) dashed var(--ga-ink); outline-offset: var(--ga-border); }
+.annotation.prompt { width: min(176px, 44vw); box-shadow: 3px 3px 0 var(--ga-ink); border: var(--ga-border) solid var(--ga-ink); }
+#news { left: 50%; translate: -50% 0; top: var(--ga-space-md); bottom: auto; text-align: center; max-width: min(46vw, 460px); }
+#news[data-ga-confirmed] { top: var(--ga-space-md); }
+@media (max-width: 679px) {
+  #mast { inset: calc(44px + var(--ga-space-sm)) var(--ga-space-sm) auto; }
+  #mast h1 { font-size: var(--ga-type-label); }
+  #objects .fixture { min-inline-size: 64px; padding-inline: var(--ga-space-xs); }
+  /* Long gate status may wrap on a phone so it stays clear of the size readout. */
+  .annotation.readout[data-readout^="gate"] { white-space: normal; max-inline-size: 50vw; text-align: center; text-wrap: balance; }
+  #news, #news[data-ga-confirmed] { top: auto; bottom: var(--ga-space-sm); left: 50%; max-width: calc(100vw - 24px); }
+}

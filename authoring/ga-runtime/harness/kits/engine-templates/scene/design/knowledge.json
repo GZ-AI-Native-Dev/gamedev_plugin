@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "goal": "Route adjacent circuit parts by matching facing terminals.",
+  "learner": "A first-time player.",
+  "rules": [
+    {
+      "id": "K1",
+      "statement": "A link in this grid conducts when the terminals on adjoining parts face each other.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "boundaryNote": "This is a grid connectivity model. Open branches trip the yard's fictional protection system. Voltage, current and component values are outside the simulation.",
+      "source": "Grid adjacency and port alignment as modelled in game/rules.js.",
+      "misconception": "A relay on the same tile as the gap conducts even if its terminals face across the line.",
+      "misconceptionSource": "Hypothesised for this sample.",
+      "dependsOn": [],
+      "mechanic": "Latch the relay with facing terminals to link the section. Selecting the perpendicular relay trips it and engages a bypass."
+    }
+  ]
+}

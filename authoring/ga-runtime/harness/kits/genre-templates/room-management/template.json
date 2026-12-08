@@ -1,0 +1,67 @@
+{
+  "id": "room-management",
+  "family": {
+    "en": "Room management",
+    "zh-CN": "房间经营"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Corner Bakery",
+        "zh-CN": "街角面包店"
+      },
+      "stylePack": null
+    },
+    {
+      "id": "bicycle",
+      "title": {
+        "en": "Bike Workshop",
+        "zh-CN": "自行车修理铺"
+      },
+      "stylePack": "textured-wash"
+    },
+    {
+      "id": "print",
+      "title": {
+        "en": "Print Shop",
+        "zh-CN": "丝网印刷店"
+      },
+      "stylePack": "ink-and-paper"
+    }
+  ],
+  "readme": [
+    "Room management",
+    "**Corner Bakery**. Run the workstations in ticket order as customers wait.",
+    "**Bike Workshop**, Textured Wash. **Print Shop**, Ink & Paper."
+  ],
+  "perf": {
+    "laptop": [
+      1550,
+      2600,
+      2450,
+      850,
+      3500
+    ],
+    "phone": [
+      2600,
+      1850,
+      1750,
+      700,
+      2500
+    ]
+  },
+  "materializer": {
+    "module": "../build.mjs",
+    "export": "legacyPackageFiles",
+    "args": [
+      "family",
+      "name",
+      "root",
+      "config",
+      "theme",
+      "options"
+    ]
+  }
+}

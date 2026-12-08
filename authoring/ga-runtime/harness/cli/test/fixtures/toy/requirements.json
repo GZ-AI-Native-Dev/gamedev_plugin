@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "frozen": true,
+ "userWords": "a tiny granary game",
+ "requirements": [
+  {
+   "id": "R1",
+   "text": "granary game",
+   "source": "user",
+   "quote": "granary game",
+   "check": {
+    "kind": "state",
+    "script": [
+     "plant"
+    ],
+    "expect": "s.field === 1"
+   }
+  }
+ ]
+}

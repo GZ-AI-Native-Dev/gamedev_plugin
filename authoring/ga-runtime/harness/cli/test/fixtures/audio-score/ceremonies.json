@@ -1,0 +1,6 @@
+{
+  "scenes": [
+    { "seed": 42, "steps": [{ "action": "land", "ceremony": "landed", "phase": "run", "status": "won" }] },
+    { "seed": 43, "steps": [{ "action": "snap", "ceremony": "line-broke", "phase": "run", "status": "lost" }] }
+  ]
+}

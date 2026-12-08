@@ -1,0 +1,5 @@
+{
+  "file": "game/main.js",
+  "original": "const autoEnabled = () => !fast && !window.__GA_AGENTS__;",
+  "replacement": "const autoEnabled = () => fast || !window.__GA_AGENTS__;"
+}

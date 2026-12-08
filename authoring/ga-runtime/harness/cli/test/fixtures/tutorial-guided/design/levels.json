@@ -1,0 +1,6 @@
+{
+  "beats": [
+    { "id": "opening", "kind": "teach", "intendedDifficulty": 1 },
+    { "id": "signal", "kind": "practice", "intendedDifficulty": 1 }
+  ]
+}

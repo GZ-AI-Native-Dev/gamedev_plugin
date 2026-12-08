@@ -1,0 +1,86 @@
+{
+  "browserTier": 2,
+  "base": 1,
+  "stockMax": 9,
+  "travel": [
+    1,
+    3
+  ],
+  "windows": [
+    11,
+    10,
+    9
+  ],
+  "build": {
+    "cost": 3,
+    "ticks": 2,
+    "gain": 2
+  },
+  "sources": [
+    {
+      "first": 1,
+      "cycle": 2,
+      "loads": 3,
+      "yield": 3
+    },
+    {
+      "first": 2,
+      "cycle": 3,
+      "yield": 4
+    }
+  ],
+  "pumps": [
+    {
+      "lag": 0,
+      "cost": 1,
+      "gain": 2
+    },
+    {
+      "lag": 1,
+      "cost": 2,
+      "gain": 4
+    }
+  ],
+  "tiers": [
+    {
+      "target": 1,
+      "relief": 1
+    },
+    {
+      "target": 3,
+      "relief": 0
+    },
+    {
+      "target": 5,
+      "relief": 0
+    }
+  ],
+  "waves": [
+    [
+      [
+        3,
+        5
+      ]
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    [
+      [
+        7,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ]
+  ]
+}

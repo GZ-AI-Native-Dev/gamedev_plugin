@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "sessionMinutes": 3,
+  "beats": [
+    { "id": "opening", "kind": "teach", "intendedDifficulty": 1, "newConcepts": ["Hire to fit the post", "Full bays block service"], "rules": ["K1"] },
+    { "id": "rush", "kind": "practise", "intendedDifficulty": 2, "newConcepts": [], "rules": ["K1"] },
+    { "id": "closing", "kind": "climax", "intendedDifficulty": 3, "newConcepts": [], "rules": ["K1"] }
+  ],
+  "turnPressure": {
+    "turnPath": ["round"],
+    "pressurePath": ["pressure"],
+    "checkpoints": [
+      { "turn": 0, "intendedDifficulty": 1 },
+      { "turn": 2, "intendedDifficulty": 2 },
+      { "turn": 4, "intendedDifficulty": 3 }
+    ]
+  }
+}

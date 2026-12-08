@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "genre": "strategy-4x",
+  "seed": 7,
+  "civilizations": [
+    {
+      "id": "qin",
+      "nameKey": "civ.qin",
+      "country": "CN",
+      "startRegion": "east-court",
+      "openingUnit": "levy",
+      "startingTechs": [],
+      "bonuses": [
+        {
+          "stat": "production",
+          "delta": 1
+        }
+      ],
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "5.1 Ancient China",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K1"
+    },
+    {
+      "id": "achaemenid",
+      "nameKey": "civ.achaemenid",
+      "country": "IR",
+      "startRegion": "west-court",
+      "openingUnit": "outrider",
+      "startingTechs": [],
+      "bonuses": [
+        {
+          "stat": "supply",
+          "delta": 1
+        }
+      ],
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "4.3 The Persian Empire",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K2"
+    }
+  ],
+  "regions": [
+    {
+      "id": "east-court",
+      "nameKey": "region.east-court",
+      "terrain": "plain",
+      "neighbors": [
+        "crossing"
+      ],
+      "supply": 4,
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "5.1 Ancient China",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K1"
+    },
+    {
+      "id": "crossing",
+      "nameKey": "region.crossing",
+      "terrain": "river",
+      "neighbors": [
+        "east-court",
+        "west-court"
+      ],
+      "supply": 6,
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "4.3 The Persian Empire",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K1"
+    },
+    {
+      "id": "west-court",
+      "nameKey": "region.west-court",
+      "terrain": "plain",
+      "neighbors": [
+        "crossing"
+      ],
+      "supply": 3,
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "4.3 The Persian Empire",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K1"
+    }
+  ],
+  "techs": [
+    {
+      "id": "weights",
+      "nameKey": "research.weights",
+      "kind": "civic",
+      "era": "founding",
+      "requires": [],
+      "cost": 5,
+      "effects": [
+        {
+          "stat": "production",
+          "delta": 1
+        }
+      ],
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "5.1 Ancient China",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K1"
+    },
+    {
+      "id": "relay-post",
+      "nameKey": "research.relay-post",
+      "kind": "technology",
+      "era": "founding",
+      "requires": [],
+      "cost": 5,
+      "effects": [
+        {
+          "stat": "supply",
+          "delta": 1
+        }
+      ],
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "4.3 The Persian Empire",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K2"
+    },
+    {
+      "id": "provincial-office",
+      "nameKey": "research.provincial-office",
+      "kind": "civic",
+      "era": "reform",
+      "requires": [
+        "weights",
+        "relay-post"
+      ],
+      "cost": 7,
+      "effects": [
+        {
+          "stat": "influence",
+          "delta": 2
+        }
+      ],
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "4.3 The Persian Empire",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K2"
+    }
+  ],
+  "units": [
+    {
+      "id": "levy",
+      "nameKey": "unit.levy",
+      "role": "garrison",
+      "civilizations": [
+        "qin"
+      ],
+      "counteredBy": [
+        "outrider"
+      ],
+      "cost": 3,
+      "movement": 1,
+      "power": 3,
+      "era": "founding",
+      "requires": [],
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "5.1 Ancient China",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K1"
+    },
+    {
+      "id": "outrider",
+      "nameKey": "unit.outrider",
+      "role": "scout",
+      "civilizations": [
+        "achaemenid"
+      ],
+      "counteredBy": [
+        "levy"
+      ],
+      "cost": 4,
+      "movement": 2,
+      "power": 3,
+      "era": "founding",
+      "requires": [],
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "4.3 The Persian Empire",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K1"
+    }
+  ],
+  "districts": [
+    {
+      "id": "supply-post",
+      "nameKey": "district.supply-post",
+      "role": "logistics",
+      "era": "founding",
+      "requires": [
+        "relay-post"
+      ],
+      "civilizations": [],
+      "terrain": [
+        "plain",
+        "river"
+      ],
+      "cost": 3,
+      "output": 2,
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "4.3 The Persian Empire",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K2"
+    },
+    {
+      "id": "office",
+      "nameKey": "district.office",
+      "role": "administration",
+      "era": "reform",
+      "requires": [
+        "provincial-office"
+      ],
+      "civilizations": [],
+      "terrain": [
+        "plain"
+      ],
+      "cost": 6,
+      "output": 3,
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "5.1 Ancient China",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K1"
+    }
+  ],
+  "eras": [
+    {
+      "id": "founding",
+      "nameKey": "era.founding",
+      "order": 1,
+      "requires": [],
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "5.1 Ancient China",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K1"
+    },
+    {
+      "id": "reform",
+      "nameKey": "era.reform",
+      "order": 2,
+      "requires": [
+        "weights"
+      ],
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "4.3 The Persian Empire",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K2"
+    }
+  ],
+  "victoryConditions": [
+    {
+      "id": "unified-measures",
+      "nameKey": "victory.unified-measures",
+      "era": "reform",
+      "requires": [
+        "provincial-office"
+      ],
+      "civilizations": [],
+      "metric": "researched-techs",
+      "target": 3,
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "5.1 Ancient China",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K1"
+    },
+    {
+      "id": "corridor",
+      "nameKey": "victory.corridor",
+      "era": "founding",
+      "requires": [
+        "relay-post"
+      ],
+      "civilizations": [],
+      "metric": "controlled-regions",
+      "target": 2,
+      "source": {
+        "kind": "textbook",
+        "title": "OpenStax World History, Volume 1: to 1500",
+        "locator": "4.3 The Persian Empire",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+        "boundary": "fictionalised"
+      },
+      "knowledgeTag": "K2"
+    }
+  ]
+}

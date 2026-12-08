@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "domain": "Snowline convection rally",
+  "browserTier": 1,
+  "tickMs": 240,
+  "airframe": {
+    "stall": 67,
+    "min": 60,
+    "max": 180,
+    "step": 20,
+    "banks": [0, 30, 45, 60],
+    "referenceSpeed": 100,
+    "polar": {
+      "a": 0.000133,
+      "v0": 82,
+      "s0": 0.67
+    },
+    "acceleration": 16,
+    "climbCredit": 1.05,
+    "stallLoss": [60, 120]
+  },
+  "course": {
+    "baseline": [395, 440],
+    "finishElevation": 420,
+    "releaseAt": 720,
+    "firstSource": [1550, 1760],
+    "waves": [
+      {
+        "height": [100, 150],
+        "scale": 1800
+      },
+      {
+        "height": [32, 68],
+        "scale": 820
+      },
+      {
+        "height": [100, 150],
+        "scale": 3100
+      }
+    ],
+    "ridgeFromFinish": 3150,
+    "ridgeWidth": 680,
+    "reserve": 105,
+    "glideFactor": 0.8,
+    "startApron": [300, 350],
+    "finishApron": [480, 990]
+  },
+  "lift": {
+    "life": [505, 710],
+    "period": [720, 935],
+    "peakStart": 0.28,
+    "peakEnd": 0.79,
+    "visibleAge": 0.16,
+    "edgeSink": 0.4,
+    "groundBand": 240,
+    "ceilingBand": 215,
+    "centreRate": 4.5,
+    "bands": [
+      {
+        "hidden": 0.11,
+        "strength": 1,
+        "gap": 1
+      },
+      {
+        "hidden": 0.08,
+        "strength": 1.05,
+        "gap": 0.92
+      },
+      {
+        "hidden": 0.87,
+        "strength": 0.86,
+        "gap": 1.23
+      },
+      {
+        "hidden": 0.39,
+        "strength": 0.78,
+        "gap": 1
+      },
+      {
+        "hidden": 0.58,
+        "strength": 0.74,
+        "gap": 1
+      }
+    ]
+  },
+  "days": [
+    {
+      "goal": 4400,
+      "release": 880,
+      "wind": 0.55,
+      "sink": [0.55, 0.95],
+      "W": [2.65, 3.85],
+      "R": [180, 246],
+      "gap": [1440, 1820],
+      "blue": 0.24,
+      "base": 1500,
+      "ticks": 125,
+      "ridge": 0,
+      "rival": 0.9,
+      "openingLift": 0
+    },
+    {
+      "goal": 10400,
+      "release": 510,
+      "wind": 0.65,
+      "sink": [0.71, 1.15],
+      "W": [3.68, 4.95],
+      "R": [222, 298],
+      "gap": [1530, 2380],
+      "blue": 0.31,
+      "base": 1570,
+      "ticks": 300,
+      "ridge": 440,
+      "rival": 1,
+      "openingLift": 4.75
+    },
+    {
+      "goal": 15800,
+      "release": 470,
+      "wind": -0.8,
+      "sink": [0.81, 1.24],
+      "W": [3.8, 4.95],
+      "R": [200, 289],
+      "gap": [1650, 2490],
+      "blue": 0.5,
+      "base": 1590,
+      "ticks": 460,
+      "ridge": 240,
+      "rival": 1.05,
+      "openingLift": 4.65
+    },
+    {
+      "goal": 20900,
+      "release": 450,
+      "wind": -2.35,
+      "sink": [0.93, 1.42],
+      "W": [3.86, 5.15],
+      "R": [189, 277],
+      "gap": [1840, 2800],
+      "blue": 0.62,
+      "base": 1620,
+      "ticks": 595,
+      "ridge": 395,
+      "rival": 1.16,
+      "openingLift": 4.6
+    }
+  ]
+}

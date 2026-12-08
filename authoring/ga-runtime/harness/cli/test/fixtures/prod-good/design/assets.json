@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ferry",
+    "purpose": "Carry grain across water",
+    "size": "48 screen pixels",
+    "placement": "river lane",
+    "states": [
+      "loading",
+      "crossing"
+    ],
+    "animations": [
+      "sway"
+    ],
+    "source": "code",
+    "recipe": "layer hull shapes against one shared pivot",
+    "costMinutes": 45,
+    "costMinorUnits": 0,
+    "currency": "USD"
+  },
+  {
+    "id": "dock",
+    "purpose": "Give the player a berth to place",
+    "size": "24 screen pixels",
+    "placement": "bank socket",
+    "states": [
+      "secure",
+      "exposed"
+    ],
+    "animations": [
+      "plank shift"
+    ],
+    "source": "code",
+    "recipe": "build deck polygon and two posts in scene coordinates",
+    "costMinutes": 45,
+    "costMinorUnits": 0,
+    "currency": "USD"
+  },
+  {
+    "id": "council-seal",
+    "purpose": "Show accepted contract",
+    "size": "16 screen pixels",
+    "placement": "grain crate",
+    "states": [
+      "blank",
+      "stamped"
+    ],
+    "animations": [
+      "stamp"
+    ],
+    "source": "code",
+    "recipe": "draw grained outline and closure ring",
+    "costMinutes": 45,
+    "costMinorUnits": 0,
+    "currency": "USD"
+  }
+]

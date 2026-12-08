@@ -1,0 +1,10 @@
+{
+  "pivot": [8, 15],
+  "frames": [
+    { "name": "crop-frame-1", "rect": [16, 0, 16, 16] },
+    { "name": "crop-frame-2", "rect": [32, 0, 16, 16] },
+    { "name": "crop-frame-3", "rect": [48, 0, 16, 16] },
+    { "name": "crop-frame-4", "rect": [64, 0, 16, 16] },
+    { "name": "crop-frame-5", "rect": [80, 0, 16, 16] }
+  ]
+}

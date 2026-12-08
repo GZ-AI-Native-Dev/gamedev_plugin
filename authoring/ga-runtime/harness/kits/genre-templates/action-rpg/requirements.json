@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "frozen": true,
+  "ruleSources": [
+    {
+      "id": "openstax-torque",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque",
+      "version": "University Physics Volume 1, §10.6",
+      "summary": "Torque magnitude uses the applied force and perpendicular lever arm, or r F sin(theta).",
+      "scope": "public"
+    },
+    {
+      "id": "service-fixture-v1",
+      "publisher": "Game-Anything template authors",
+      "file": "design/fixture-spec.md",
+      "version": "1",
+      "summary": "Defines the fictional drive's guard cycle, sweep, latch values, tools and shift budget.",
+      "scope": "public"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "source": "template",
+      "text": "Strike the marked drive and release its first latch on the opening screen.",
+      "check": { "kind": "state", "seed": 1, "script": ["strike"], "expect": "st === 'playing' && s.enemy.left === 1 && s.torque === 18 && s.guide === 1" }
+    },
+    {
+      "id": "R2",
+      "source": "template",
+      "text": "Dodge the marked sweep, step into reach and release the second latch to reach a fitting bench.",
+      "check": { "kind": "state", "seed": 1, "script": ["strike", "dodge", "move-n", "strike", "fit-long"], "expect": "s.round === 1 && s.mode === 'fight' && s.gear === 'long' && s.hp === s.hpMax" }
+    },
+    {
+      "id": "R3",
+      "source": "domain",
+      "text": "An in-range diagonal strike transmits insufficient torque for the same opening fixture.",
+      "check": { "kind": "state", "seed": 1, "script": ["move-e", "strike"], "expect": "s.enemy.left === 2 && s.torque === 12 && s.notice === 'glanced'" }
+    },
+    {
+      "id": "R4",
+      "source": "template",
+      "text": "Play to a result, read the cause and retry.",
+      "check": { "kind": "play" }
+    }
+  ]
+}

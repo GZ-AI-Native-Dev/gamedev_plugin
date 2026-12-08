@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "sessionMinutes": 3,
+  "beats": [
+    {
+      "id": "intake",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "minutes": 1,
+      "newConcepts": [
+        "Public licence",
+        "Witnessed promise"
+      ],
+      "rules": [
+        "K1",
+        "K3"
+      ],
+      "goal": "Carry a promise from intake through publication, balancing permissions, credit, audience and the deadline."
+    },
+    {
+      "id": "proof",
+      "kind": "practise",
+      "intendedDifficulty": 3,
+      "minutes": 1,
+      "newConcepts": [
+        "Proof and applicable credit"
+      ],
+      "rules": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "goal": "Carry a promise from intake through publication, balancing permissions, credit, audience and the deadline."
+    },
+    {
+      "id": "release",
+      "kind": "climax",
+      "intendedDifficulty": 5,
+      "minutes": 1,
+      "newConcepts": [],
+      "rules": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "goal": "Carry a promise from intake through publication, balancing permissions, credit, audience and the deadline."
+    }
+  ],
+  "turnPressure": {
+    "turnPath": [
+      "index"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 7,
+        "intendedDifficulty": 3
+      },
+      {
+        "turn": 14,
+        "intendedDifficulty": 5
+      }
+    ]
+  }
+}

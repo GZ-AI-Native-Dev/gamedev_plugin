@@ -1,0 +1,27 @@
+{
+  "id": "dialogue-dock",
+  "title": "Slack Water",
+  "knowledgeGoal": "Time fishing by the local current",
+  "genre": "fishing",
+  "entry": "game/index.html",
+  "version": "0.1.0",
+  "i18n": { "locales": ["zh-CN", "en"], "default": "en" },
+  "env": {
+    "version": 1,
+    "capabilities": ["Use visible conditions to choose between acting now and waiting"],
+    "observationSpace": {
+      "type": "object",
+      "properties": {
+        "knot": { "type": "string" },
+        "slack": { "type": "boolean" },
+        "nets": { "type": "integer", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "actionSpace": { "cast-now": {}, "take-shelter": {}, "set-net": {}, "wait": {} },
+    "tasks": {
+      "splits": { "train": { "from": 1001, "to": 1010 }, "heldout": { "from": 2001, "to": 2010 } },
+      "difficulties": [1, 2],
+      "defaultDifficulty": 1
+    }
+  }
+}

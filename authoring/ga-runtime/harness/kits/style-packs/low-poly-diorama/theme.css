@@ -1,0 +1,5 @@
+.ga-button { border-block-end-width: 4px; }
+.ga-menu, .ga-card, .ga-panel { border-color: var(--ga-mid); }
+.ga-dialogue { border-radius: 24px 24px 24px 7px; }
+.ga-toast { border-radius: 30px; }
+.ga-hud { border-radius: 5px 28px 28px 5px; border-left-width: 5px; }

@@ -1,0 +1,10 @@
+{
+  "bold-comic": { "danger": "#481719", "success": "#568078" },
+  "cozy-pixel": { "danger": "#361319", "success": "#517767" },
+  "flat-vector": { "danger": "#5c2217", "success": "#609183" },
+  "ink-and-paper": { "danger": "#541f17", "success": "#738470" },
+  "low-poly-diorama": { "danger": "#56231b", "success": "#5f8e77" },
+  "monochrome-dither": { "success": "#70837d" },
+  "textured-wash": { "danger": "#601f28", "success": "#7a8c79" },
+  "toon-3d": { "danger": "#541a31", "success": "#5a8980" }
+}

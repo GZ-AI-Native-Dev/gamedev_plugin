@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "beats": [
+    { "id": "lookout-run", "kind": "teach", "intendedDifficulty": 1, "rules": [], "newConcepts": ["Follow a marked trail"], "goal": "Reach the lookout." },
+    { "id": "orchard-turn", "kind": "practise", "intendedDifficulty": 2, "rules": [], "newConcepts": ["Take a branch"], "goal": "Reach the orchard." },
+    { "id": "ridge-circuit", "kind": "climax", "intendedDifficulty": 4, "rules": [], "newConcepts": [], "goal": "Reach the orchard via the fire post." }
+  ]
+}

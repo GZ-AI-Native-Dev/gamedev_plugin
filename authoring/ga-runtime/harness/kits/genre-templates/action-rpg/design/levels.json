@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "sessionMinutes": 3,
+  "beats": [
+    { "id": "opening", "kind": "teach", "intendedDifficulty": 1, "newConcepts": ["Square hits", "Marked sweeps"], "rules": ["K1", "K2"], "goal": "Release two latches and dodge the marked jab." },
+    { "id": "service", "kind": "practise", "intendedDifficulty": 2, "newConcepts": ["Bar fittings"], "rules": ["K1", "K2"], "goal": "Choose a bar at the bench. Read lane and burst patterns." },
+    { "id": "finale", "kind": "climax", "intendedDifficulty": 4, "newConcepts": ["A combined sweep"], "rules": ["K1", "K2"], "goal": "Clear the tightest drive during short open windows." }
+  ],
+  "turnPressure": {
+    "turnPath": ["bay"],
+    "pressurePath": ["pressure"],
+    "checkpoints": [
+      { "turn": 0, "intendedDifficulty": 1 },
+      { "turn": 1, "intendedDifficulty": 2 },
+      { "turn": 3, "intendedDifficulty": 4 }
+    ]
+  }
+}

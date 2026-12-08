@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "sessionMinutes": 2,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "rules": [
+        "K1"
+      ],
+      "newConcepts": [
+        "Reach and matching"
+      ],
+      "goal": "Place complementary stations in reach of moving loads and budget upgrades for arrival bursts."
+    },
+    {
+      "id": "surge",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "rules": [
+        "K1"
+      ],
+      "newConcepts": [
+        "Capacity under surges"
+      ],
+      "goal": "Place complementary stations in reach of moving loads and budget upgrades for arrival bursts."
+    },
+    {
+      "id": "mixed",
+      "kind": "climax",
+      "intendedDifficulty": 4,
+      "rules": [
+        "K1"
+      ],
+      "newConcepts": [],
+      "goal": "Place complementary stations in reach of moving loads and budget upgrades for arrival bursts."
+    }
+  ],
+  "turnPressure": {
+    "turnPath": [
+      "round"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 2,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 7,
+        "intendedDifficulty": 4
+      }
+    ]
+  }
+}

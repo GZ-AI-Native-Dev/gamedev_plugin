@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "ford",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "rules": [
+        "K1"
+      ],
+      "newConcepts": [
+        "ford"
+      ],
+      "goal": "Pilot grain across the ford."
+    },
+    {
+      "id": "storm",
+      "kind": "test",
+      "intendedDifficulty": 3,
+      "rules": [
+        "K1"
+      ],
+      "newConcepts": [
+        "storm"
+      ],
+      "goal": "Move supplies before the surge."
+    },
+    {
+      "id": "council",
+      "kind": "climax",
+      "intendedDifficulty": 5,
+      "rules": [
+        "K1"
+      ],
+      "newConcepts": [
+        "council"
+      ],
+      "goal": "Settle the trade pact."
+    }
+  ]
+}

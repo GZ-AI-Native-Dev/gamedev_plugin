@@ -1,0 +1,11 @@
+{
+  "title": "Guide a Cargo Boat Through a Canal",
+  "subtitle": "One small boat is waiting to pass.",
+  "goal": "Get the cargo boat past the gate.",
+  "raise": "Raise the gate",
+  "raisePrompt": "Start here. Raise the gate.",
+  "raised": "The gate is up.",
+  "move": "Move the boat",
+  "movePrompt": "Now move the boat.",
+  "won": "The boat made it!"
+}

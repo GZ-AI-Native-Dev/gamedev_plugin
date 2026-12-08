@@ -1,0 +1,112 @@
+{
+  "id": "lamplight-hatchery",
+  "world": "Maple Street lantern loft",
+  "pack": "ink-and-paper",
+  "art": {
+    "scene": "lantern",
+    "camera": "A firelit timber loft with paper lanterns along the cradle rail.",
+    "colours": [
+      "#f4d992",
+      "#ed995d",
+      "#c65a36"
+    ],
+    "stage": [
+      "#36291f",
+      "#bf874f",
+      "#c05536",
+      "#efc971"
+    ]
+  },
+  "locales": {
+    "en": {
+      "title": "Lamplight Hatchery",
+      "goal": "Fill {orders} lantern orders. Pair lanternlings to hatch the requested traits.",
+      "creature": "Lanternling",
+      "colour": [
+        "Ivory",
+        "Honey",
+        "Ember"
+      ],
+      "edge": [
+        "Fringed",
+        "Plain"
+      ],
+      "height": [
+        "Low flame",
+        "High flame"
+      ],
+      "bench": "Cradle",
+      "pair": "Pair the lanternlings",
+      "self": "Hatch alone",
+      "new": "Hatchling",
+      "first": "Tap the first lanternling.",
+      "confirm": "First parent selected.",
+      "next": "Tap the second lanternling to pair.",
+      "crossDone": "New batch on the bench.",
+      "winReason": "Every customer got the traits they asked for.",
+      "orders": {
+        "blend": {
+          "name": "Ann · Baker",
+          "bark": "Honey light for my bread window."
+        },
+        "recessive": {
+          "name": "Bo · Clockkeeper",
+          "bark": "A low flame for the clock face."
+        },
+        "linked": {
+          "name": "Lin · Tailor",
+          "bark": "Fringes, please. Look at their ribbons."
+        },
+        "line": {
+          "name": "Ren · Lampkeeper",
+          "bark": "My stairwell needs a high flame that repeats."
+        }
+      }
+    },
+    "zh-CN": {
+      "title": "灯灵孵坊",
+      "goal": "完成 {orders} 单灯灵订单。让灯灵配对，孵出客人要的样子。",
+      "creature": "灯灵",
+      "colour": [
+        "象牙白",
+        "蜜黄",
+        "炭红"
+      ],
+      "edge": [
+        "流苏边",
+        "素边"
+      ],
+      "height": [
+        "矮火苗",
+        "高火苗"
+      ],
+      "bench": "孵灯座",
+      "pair": "让两只灯灵配对",
+      "self": "单独孵化",
+      "new": "灯灵幼体",
+      "first": "点第一只灯灵。",
+      "confirm": "已选中第一个亲本。",
+      "next": "再点另一只灯灵配对。",
+      "crossDone": "新的一批已上台。",
+      "winReason": "每位客人都拿到了想要的那件。",
+      "orders": {
+        "blend": {
+          "name": "阿安｜面包师",
+          "bark": "店窗想挂一盏蜜黄色的灯。"
+        },
+        "recessive": {
+          "name": "小博｜守钟人",
+          "bark": "钟面配矮一点的火苗。"
+        },
+        "linked": {
+          "name": "阿琳｜裁缝",
+          "bark": "我要流苏边。看看灯灵的系带。"
+        },
+        "line": {
+          "name": "阿任｜守灯人",
+          "bark": "楼梯间要高火苗，还得盏盏一样。"
+        }
+      }
+    }
+  }
+}

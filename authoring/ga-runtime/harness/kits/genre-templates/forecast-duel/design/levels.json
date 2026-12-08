@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "sessionMinutes": 5,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "rules": [
+        "K1",
+        "K2"
+      ],
+      "newConcepts": [
+        "Movement",
+        "Outcome"
+      ],
+      "goal": "Forecast the next trend and outcome from visible instrument signals, and finish with enough trust to keep the commission."
+    },
+    {
+      "id": "shift",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "rules": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "newConcepts": [
+        "Conflicting readings"
+      ],
+      "goal": "Forecast the next trend and outcome from visible instrument signals, and finish with enough trust to keep the commission."
+    },
+    {
+      "id": "deadline",
+      "kind": "climax",
+      "intendedDifficulty": 4,
+      "rules": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "newConcepts": [],
+      "goal": "Forecast the next trend and outcome from visible instrument signals, and finish with enough trust to keep the commission."
+    }
+  ],
+  "turnPressure": {
+    "turnPath": [
+      "turn"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 4,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 30,
+        "intendedDifficulty": 4
+      }
+    ]
+  }
+}

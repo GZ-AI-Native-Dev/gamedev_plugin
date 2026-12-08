@@ -1,0 +1,27 @@
+[
+  {
+    "id": "towpath",
+    "era": 1,
+    "requires": [],
+    "cost": 12,
+    "unlock": "Safe bank road"
+  },
+  {
+    "id": "lock",
+    "era": 1,
+    "requires": [
+      "towpath"
+    ],
+    "cost": 24,
+    "unlock": "Bidirectional passage"
+  },
+  {
+    "id": "river-charter",
+    "era": 2,
+    "requires": [
+      "lock"
+    ],
+    "cost": 36,
+    "unlock": "Council majority victory"
+  }
+]

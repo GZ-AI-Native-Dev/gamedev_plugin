@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "tickMs": 1180,
+  "browserTier": 2,
+  "patchHeal": 4,
+  "benchHeal": 2,
+  "gear": {
+    "quick": {
+      "force": 9,
+      "arm": 2,
+      "reach": 1.5,
+      "recovery": 0
+    },
+    "long": {
+      "force": 9,
+      "arm": 3,
+      "reach": 2.25,
+      "recovery": 1
+    }
+  },
+  "rooms": [
+    {
+      "attack": "jab",
+      "threshold": 15,
+      "bias": 0,
+      "window": 15,
+      "windup": 3,
+      "damage": 1,
+      "afterFirstThreshold": 12
+    },
+    {
+      "attack": "sweep",
+      "threshold": 19,
+      "bias": 1,
+      "window": 4,
+      "windup": 2,
+      "damage": 2
+    },
+    {
+      "attack": "burst",
+      "threshold": 15,
+      "bias": 1,
+      "window": 3,
+      "windup": 2,
+      "damage": 3
+    },
+    {
+      "attack": "split",
+      "threshold": 23,
+      "bias": 2,
+      "window": 3,
+      "windup": 1,
+      "damage": 4
+    }
+  ],
+  "tiers": [
+    {
+      "hp": 26,
+      "supplies": 1,
+      "limits": [
+        45,
+        80,
+        80,
+        85
+      ],
+      "latches": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "thresholdOffset": -10,
+      "windowBonus": 2,
+      "windupBonus": 1,
+      "damageOffset": -2
+    },
+    {
+      "hp": 14,
+      "supplies": 1,
+      "limits": [
+        27,
+        30,
+        31,
+        36
+      ],
+      "latches": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "thresholdOffset": -3,
+      "windowBonus": 1,
+      "windupBonus": 0,
+      "damageOffset": 0
+    },
+    {
+      "hp": 14,
+      "supplies": 1,
+      "limits": [
+        57,
+        33,
+        43,
+        43
+      ],
+      "latches": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "thresholdOffset": 0,
+      "windowBonus": 0,
+      "windupBonus": 0,
+      "damageOffset": 0
+    }
+  ]
+}

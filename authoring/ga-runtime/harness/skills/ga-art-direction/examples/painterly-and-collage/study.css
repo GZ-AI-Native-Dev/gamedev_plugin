@@ -1,0 +1,98 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #2e2a21;
+  background: #303a32;
+  --paper: #f3e5c9;
+  --paper-edge: #b6a688;
+  --ink: #2e2a21;
+  --selected: #34463e;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-block-size: 100dvh; }
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+.sr-only {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+#stage, #scene { position: fixed; inset: 0; inline-size: 100%; block-size: 100%; }
+.piece {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  touch-action: manipulation;
+}
+.piece:disabled { cursor: default; pointer-events: none; }
+.piece:focus-visible { outline: 0; } /* The canvas paints a ring from the same polygon. */
+.masthead, .caption {
+  position: fixed;
+  display: grid;
+  pointer-events: none;
+}
+.masthead {
+  inset: max(20px, env(safe-area-inset-top)) clamp(16px, 5vw, 68px) auto;
+  justify-items: start;
+  gap: 13px;
+}
+h1, .tools, .caption {
+  width: fit-content;
+  background: var(--paper);
+  border: 1px solid var(--paper-edge);
+}
+h1 {
+  margin: 0;
+  padding: 6px 14px 8px;
+  font-family: ui-serif, Georgia, serif;
+  font-size: clamp(1.55rem, 3.2vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.05;
+}
+.tools, nav, .caption-actions, .photo-actions { display: flex; flex-wrap: wrap; gap: 4px; }
+.tools { padding: 3px; pointer-events: auto; }
+.tools button, .tools a, .caption button, dialog button {
+  border: 1px solid transparent;
+  color: var(--ink);
+  background: transparent;
+  padding: 7px 10px;
+  min-block-size: 36px;
+  text-decoration: none;
+}
+.tools a { align-content: center; }
+.tools button[aria-pressed="true"] { color: var(--paper); background: var(--selected); }
+.tools a:hover, .tools button:hover, .caption button:hover, dialog button:hover { border-color: currentColor; }
+:focus-visible { outline: 2px solid #8b3c30; outline-offset: 2px; }
+.caption {
+  top: var(--caption-y, auto);
+  bottom: auto;
+  left: 50%;
+  translate: -50% 0;
+  max-inline-size: calc(100% - 24px);
+  justify-items: center;
+  gap: 3px;
+  min-inline-size: min(260px, calc(100% - 24px));
+  padding: 8px 12px;
+  text-align: center;
+}
+.caption p { margin: 0; max-inline-size: 34ch; line-height: 1.35; }
+.caption button { pointer-events: auto; text-decoration: underline; text-underline-offset: 3px; }
+dialog {
+  width: min(430px, calc(100% - 28px));
+  max-block-size: calc(100dvh - 28px);
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--paper-edge);
+  padding: 16px;
+}
+dialog::backdrop { background: #211f1ac7; }
+dialog h2 { margin: 0; font-size: 1.2rem; }
+dialog p { margin: 10px 0; }
+dialog label { display: block; margin: 12px 0 4px; }
+dialog input { max-inline-size: 100%; }
+dialog button { border-color: var(--paper-edge); }

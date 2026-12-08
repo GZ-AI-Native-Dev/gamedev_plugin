@@ -1,0 +1,5 @@
+{
+  "file": "game/rules.js",
+  "original": "if (wave.fatal) {",
+  "replacement": "if (wave.fatal && action.id === 'wait') {"
+}

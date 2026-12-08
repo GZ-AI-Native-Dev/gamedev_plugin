@@ -1,0 +1,15 @@
+{
+  "id": "lantern-backwater",
+  "world": "Lantern oxbow",
+  "pack": "cozy-pixel",
+  "art": {
+    "site": "lantern", "sky": "#46314d", "horizon": "#df967c", "far": "#89617d",
+    "near": "#624864", "water": "#54597e", "deep": "#2f3454", "glint": "#eaa78a",
+    "shore": "#40334c", "lightLeaf": "#738063", "wood": "#9f5e58", "trim": "#4c2c46",
+    "sun": "#ffe1a2", "float": "#f77d53", "lamp": "#ffd479"
+  },
+  "locales": {
+    "en": {"title":"Lantern Oxbow","site0":"Lily cove","site1":"Bridge pool","cue0":"Insect rings","cue1":"Deep pilings"},
+    "zh-CN": {"title":"灯下牛轭湾","site0":"睡莲湾","site1":"桥墩深水","cue0":"虫落起纹","cue1":"深水桥墩"}
+  }
+}

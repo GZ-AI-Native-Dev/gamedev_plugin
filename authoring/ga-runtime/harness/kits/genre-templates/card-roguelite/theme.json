@@ -1,0 +1,56 @@
+{
+  "id": "trail-rescue",
+  "world": "mountain",
+  "pack": "",
+  "locales": {
+    "en": {
+      "title": "Trail Rescue",
+      "names": [
+        "Wind gust",
+        "Loose stone",
+        "Poor light",
+        "Steep ledge"
+      ],
+      "objects": [
+        "Anchor line",
+        "Clear stone",
+        "Raise lamp",
+        "Set ladder"
+      ],
+      "goal": "Get through {target} hazards to reach the cabin.",
+      "first": "Play Anchor line against the gust.",
+      "confirm": "The line held.",
+      "next": "Match a card to the next hazard."
+    },
+    "zh-CN": {
+      "title": "山路救援",
+      "names": [
+        "阵风",
+        "碎石",
+        "视线受阻",
+        "陡坡"
+      ],
+      "objects": [
+        "系安全绳",
+        "清碎石",
+        "举灯",
+        "架梯"
+      ],
+      "goal": "闯过 {target} 处险地，抵达山屋。",
+      "first": "打出「系安全绳」稳住阵风。",
+      "confirm": "安全绳拉稳了。",
+      "next": "用对应的牌应对下一处险情。"
+    }
+  },
+  "art": {
+    "symbols": [
+      "⛓",
+      "⛏",
+      "☀",
+      "≋"
+    ],
+    "scenery": "peaks",
+    "actor": "worker",
+    "obstacle": "rocks"
+  }
+}

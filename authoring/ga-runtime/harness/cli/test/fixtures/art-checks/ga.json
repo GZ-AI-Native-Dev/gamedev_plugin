@@ -1,0 +1,14 @@
+{
+  "id": "art-checks",
+  "title": "Art checks fixture",
+  "knowledgeGoal": "Observe phase changes",
+  "genre": "simulation",
+  "entry": "game/index.html",
+  "version": "1",
+  "shots": { "seeds": [1001], "steps": [0], "freezeViewports": ["desktop"] },
+  "art": {
+    "lightingPhases": ["lit", "dim"],
+    "staging": { "cases": [{ "id": "advance", "seed": 1001, "prefix": [], "action": "advance", "actor": "worker" }] }
+  },
+  "playtest": { "maxSteps": 1 }
+}

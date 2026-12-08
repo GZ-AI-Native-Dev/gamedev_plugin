@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "goal": "Find the one junction that holds back freight and fix only that.",
+  "player": "A city builder who widens roads by habit when traffic jams.",
+  "rules": [
+    {
+      "id": "K1",
+      "statement": "A road network moves no more vehicles than its most constrained junction; widening other roads moves the queue, not the flow.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "boundaryNote": "The game's traffic model approximates junction capacity with lane connections and turning conflicts.",
+      "misconception": "Widening the jammed road fixes the jam.",
+      "source": "Transportation Research Board, Highway Capacity Manual (7th ed., 2022), Chapter 19 Signalized Intersections: intersection capacity governs arterial flow.",
+      "dependsOn": [],
+      "mechanic": "The mod counts freight trucks, the share that is blocked, and trips finished per report; F9 jumps to the truck blocked longest."
+    },
+    {
+      "id": "K2",
+      "statement": "Adding roads can make a network slower when drivers all switch to the same new route (Braess's paradox).",
+      "kind": "fact",
+      "boundary": "simplified",
+      "misconception": "Another road always adds capacity.",
+      "source": "Dietrich Braess, Über ein Paradoxon aus der Verkehrsplanung, Unternehmensforschung 12 (1968), pp. 258-268.",
+      "dependsOn": ["K1"]
+    }
+  ]
+}

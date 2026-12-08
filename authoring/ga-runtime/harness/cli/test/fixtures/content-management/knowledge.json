@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "goal": "Set a price and staff a counter to meet market demand.",
+  "learner": "A player running a market stall.",
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "An increase in price reduces the quantity demanded in this market.",
+      "misconception": "Charging more maintains the same volume.",
+      "boundary": "simplified",
+      "source": "OpenStax Principles of Economics 3e §3.1",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "kind": "skill",
+      "statement": "Higher shift capacity can support more orders at a wage premium.",
+      "misconception": "Taking more orders has no staffing cost.",
+      "boundary": "simplified",
+      "source": "OpenStax Principles of Economics 3e §4.1",
+      "dependsOn": []
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Tide-Power",
+  "subtitle": "Through the seventh seal.",
+  "goal": "Complete the alignment.",
+  "raise": "Attune",
+  "raisePrompt": "Attune the seal.",
+  "raised": "Seal resonance.",
+  "move": "Align",
+  "movePrompt": "Align the charter.",
+  "won": "The charter holds."
+}

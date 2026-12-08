@@ -1,0 +1,8 @@
+{
+  "id": "level-harbor",
+  "title": "Harbor Run · 港湾接驳",
+  "version": "0.1.0",
+  "genre": "navigation",
+  "knowledgeGoal": "Read a connected route between landing points.",
+  "entry": "game/index.html"
+}

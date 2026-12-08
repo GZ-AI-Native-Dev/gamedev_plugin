@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "path": "three/three.module.js",
+      "kind": "reference",
+      "source": {
+        "kind": "reuse",
+        "author": "three.js authors",
+        "url": "https://github.com/mrdoob/three.js/releases/tag/r187",
+        "license": "MIT"
+      }
+    },
+    {
+      "path": "three/three.core.js",
+      "kind": "reference",
+      "source": {
+        "kind": "reuse",
+        "author": "three.js authors",
+        "url": "https://github.com/mrdoob/three.js/releases/tag/r187",
+        "license": "MIT"
+      }
+    }
+  ],
+  "reuse": [
+    {
+      "path": "vendor/three/addons/loaders/GLTFLoader.js",
+      "licenseFile": "THIRD-PARTY-NOTICES.md",
+      "version": "r187",
+      "source": {
+        "kind": "reuse",
+        "author": "three.js authors",
+        "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/loaders/GLTFLoader.js",
+        "license": "MIT"
+      }
+    },
+    {
+      "path": "vendor/three/addons/utils/BufferGeometryUtils.js",
+      "licenseFile": "THIRD-PARTY-NOTICES.md",
+      "version": "r187",
+      "source": {
+        "kind": "reuse",
+        "author": "three.js authors",
+        "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/utils/BufferGeometryUtils.js",
+        "license": "MIT"
+      }
+    },
+    {
+      "path": "vendor/three/addons/utils/SkeletonUtils.js",
+      "licenseFile": "THIRD-PARTY-NOTICES.md",
+      "version": "r187",
+      "source": {
+        "kind": "reuse",
+        "author": "three.js authors",
+        "url": "https://github.com/mrdoob/three.js/blob/r187/examples/jsm/utils/SkeletonUtils.js",
+        "license": "MIT"
+      }
+    },
+    {
+      "path": "vendor/kaykit/Traveler.glb",
+      "licenseFile": "THIRD-PARTY-NOTICES.md",
+      "version": "1.0 (672074b73ba276876a19e8816ecdc5241817ab47)",
+      "source": {
+        "kind": "reuse",
+        "author": "Kay Lousberg",
+        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Knight.glb",
+        "license": "CC0-1.0"
+      }
+    }
+  ]
+}

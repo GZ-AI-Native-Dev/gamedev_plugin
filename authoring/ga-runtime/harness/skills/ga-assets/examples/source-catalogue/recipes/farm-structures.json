@@ -1,0 +1,7 @@
+{
+  "frames": [
+    { "name": "yard-tile-a", "rect": [0, 0, 32, 32], "pivot": [0, 0] },
+    { "name": "yard-tile-b", "rect": [32, 0, 32, 32], "pivot": [0, 0] },
+    { "name": "yard-detail", "rect": [224, 0, 32, 32], "pivot": [16, 23] }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "sourceId": "dispatch-rules",
+      "section": "transitions, channels, tiers.*.accuracy",
+      "statement": "Use the lead signal to identify a likely next outcome. Other public signals can support or undermine that call.",
+      "verification": "Settle the same seed and first trend with the opening signal’s outcome and with an outcome from another risk class. Compare the result, score and remaining trust.",
+      "boundary": "fictionalised",
+      "boundaryNote": "This rule describes the authored simulation and its instruments.",
+      "dependsOn": [],
+      "misconception": "Publish a different outcome even when the lead reading and corroborating signals agree."
+    },
+    {
+      "id": "K2",
+      "kind": "fact",
+      "sourceId": "dispatch-rules",
+      "section": "trend.threshold, trend.step, trendScore",
+      "statement": "The sign of the public trace is a noisy indicator of the next trend. The threshold includes its endpoints.",
+      "verification": "Check changes at both thresholds and immediately inside them. Choosing the opposite trend on the opening loses a point.",
+      "boundary": "fictionalised",
+      "boundaryNote": "This rule describes the authored simulation and its instruments.",
+      "dependsOn": []
+    },
+    {
+      "id": "K3",
+      "kind": "fact",
+      "sourceId": "dispatch-rules",
+      "section": "classes, outcomeScore, trendScore, trustCap, tiers.*.big, tiers.*.practice",
+      "statement": "Both calls settle together. Featured commissions double their points. In ranked play, a wrong risk class halves trust after the point change and cap.",
+      "verification": "Replay the same opening with a changed score-table cell. Compare the exact doubled points, clamp and halving order in ordinary and boundary cases.",
+      "boundary": "fictionalised",
+      "boundaryNote": "This rule describes the authored simulation and its instruments.",
+      "dependsOn": []
+    }
+  ]
+}

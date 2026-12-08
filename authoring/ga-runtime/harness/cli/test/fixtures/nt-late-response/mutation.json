@@ -1,0 +1,4 @@
+{
+  "original": "now - changedAt >= 48",
+  "replacement": "now - changedAt >= 304"
+}

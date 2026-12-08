@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "kind": "level-catalog",
+  "levels": [
+    {
+      "id": "lookout-run",
+      "kind": "teach",
+      "titleKey": "lookoutTitle",
+      "goalKey": "lookoutGoal",
+      "intendedDifficulty": 1,
+      "newConcepts": ["Follow a marked trail"],
+      "optional": false,
+      "start": "trailhead",
+      "goal": "lookout",
+      "nodes": [
+        { "id": "trailhead", "x": 1, "y": 3 },
+        { "id": "switchback", "x": 4, "y": 2 },
+        { "id": "lookout", "x": 6, "y": 1 }
+      ],
+      "links": [
+        { "from": "trailhead", "to": "switchback" },
+        { "from": "switchback", "to": "lookout" }
+      ]
+    },
+    {
+      "id": "orchard-turn",
+      "kind": "practise",
+      "titleKey": "orchardTitle",
+      "goalKey": "orchardGoal",
+      "intendedDifficulty": 2,
+      "newConcepts": ["Take a branch"],
+      "optional": false,
+      "start": "trailhead",
+      "goal": "orchard",
+      "nodes": [
+        { "id": "trailhead", "x": 1, "y": 3 },
+        { "id": "switchback", "x": 3, "y": 2 },
+        { "id": "lookout", "x": 5, "y": 1 },
+        { "id": "orchard", "x": 6, "y": 3 }
+      ],
+      "links": [
+        { "from": "trailhead", "to": "switchback" },
+        { "from": "switchback", "to": "lookout" },
+        { "from": "switchback", "to": "orchard" },
+        { "from": "lookout", "to": "switchback" }
+      ]
+    },
+    {
+      "id": "ridge-circuit",
+      "kind": "climax",
+      "titleKey": "lastTitle",
+      "goalKey": "lastGoal",
+      "intendedDifficulty": 4,
+      "newConcepts": [],
+      "optional": false,
+      "start": "trailhead",
+      "goal": "orchard",
+      "nodes": [
+        { "id": "trailhead", "x": 0, "y": 4 },
+        { "id": "switchback", "x": 2, "y": 1 },
+        { "id": "lookout", "x": 4, "y": 3 },
+        { "id": "fire-post", "x": 5, "y": 1 },
+        { "id": "orchard", "x": 7, "y": 2 }
+      ],
+      "links": [
+        { "from": "trailhead", "to": "switchback" },
+        { "from": "switchback", "to": "lookout" },
+        { "from": "lookout", "to": "fire-post" },
+        { "from": "lookout", "to": "switchback" },
+        { "from": "fire-post", "to": "orchard" }
+      ]
+    }
+  ]
+}

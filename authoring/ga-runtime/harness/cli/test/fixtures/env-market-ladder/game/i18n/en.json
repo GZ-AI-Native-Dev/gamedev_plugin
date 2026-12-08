@@ -1,0 +1,38 @@
+{
+  "title": "Corner Market",
+  "scene": "A cutaway of Corner Market",
+  "controls": "Store controls",
+  "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "weather": { "rain": "Rain", "fair": "Clear" },
+  "actions": {
+    "crate-half": "6 units",
+    "crate-full": "12 units",
+    "discount": "$8",
+    "premium": "$14",
+    "open": "Open tills"
+  },
+  "match": "Find rival",
+  "watch": "Champion replay",
+  "restart": "Reopen",
+  "leaveReplay": "Back to shop",
+  "pause": "Pause",
+  "play": "Play",
+  "next": "Next",
+  "rating": "Rating {rating} ± {uncertainty}",
+  "bots": { "random": "Street Stall", "informed": "Corner Champion" },
+  "matched": "{bot} · {chance}%",
+  "noRival": "No fresh rival in range",
+  "ratingUnavailable": "Rivals unavailable",
+  "replayUnavailable": "Replay unavailable",
+  "receipts": {
+    "win": "Won",
+    "lose": "Lost",
+    "draw": "Draw",
+    "broke": "Out of cash",
+    "targetMet": "Market made",
+    "targetMissed": "Shutters down",
+    "settlement": "Till {revenue} · Rent {rent}",
+    "waste": " · {waste} spoiled"
+  },
+  "coach": { "champion": "Champion", "player": "You" }
+}

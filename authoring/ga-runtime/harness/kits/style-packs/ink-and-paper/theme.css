@@ -1,0 +1,9 @@
+.ga-panel, .ga-dialogue, .ga-menu, .ga-card {
+  border-inline-start: 3px double var(--ga-ink);
+  background-image: repeating-linear-gradient(2deg, transparent 0 5px, #795a300a 6px 7px);
+}
+.ga-button { border-radius: 2px 5px 1px 3px; }
+.ga-button[data-primary] { border-color: var(--ga-danger); outline: 1px solid var(--ga-on-accent); outline-offset: -4px; }
+.ga-hud { border-inline: 0; box-shadow: none; }
+.ga-toast { border: 3px double var(--ga-accent); }
+.ga-tooltip { border-style: dashed; }

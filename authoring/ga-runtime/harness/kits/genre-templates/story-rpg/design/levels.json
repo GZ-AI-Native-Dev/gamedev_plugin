@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "sessionMinutes": 3,
+  "beats": [
+    {
+      "id": "petition",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "minutes": 1,
+      "goal": "Win the opening vote",
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4"
+      ],
+      "newConcepts": [
+        "Present voters and quorum",
+        "Reply to an objection"
+      ]
+    },
+    {
+      "id": "hearing",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "minutes": 1,
+      "goal": "Earn public backing at the hearing",
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4"
+      ],
+      "newConcepts": []
+    },
+    {
+      "id": "verdict",
+      "kind": "climax",
+      "intendedDifficulty": 4,
+      "minutes": 1,
+      "goal": "Reach quorum and pass the final vote",
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4"
+      ],
+      "newConcepts": []
+    }
+  ],
+  "turnPressure": {
+    "turnPath": [
+      "turn"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 9,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 16,
+        "intendedDifficulty": 4
+      }
+    ]
+  }
+}

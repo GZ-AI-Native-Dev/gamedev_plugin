@@ -1,0 +1,102 @@
+{
+  "template": "room-management",
+  "theme": "corner-bakery",
+  "cast": {
+    "nell": {
+      "role": "Baker and practiced hand",
+      "actor": "crew",
+      "prop": "Mixing bowl",
+      "name": "castNell",
+      "want": "Get the last order out before she locks up.",
+      "tic": { "en": "Says ‘Hang on’ before getting specific.", "zh-CN": "先说一句「等等」，再点出手里的活。" }
+    },
+    "mia": {
+      "role": "Regular and the face of a missed order",
+      "actor": "guest-0",
+      "prop": "First order ticket",
+      "name": "castMia",
+      "want": "Take a hot loaf home for supper.",
+      "tic": { "en": "Starts requests with ‘Could you…’ even in a rush.", "zh-CN": "着急时也习惯先问「能不能……」。" }
+    },
+    "ben": {
+      "role": "Impatient regular and the voice of the shortcut",
+      "actor": "guest-1",
+      "prop": "Second order ticket",
+      "name": "castBen",
+      "want": "Leave with his bread before his bus pulls away.",
+      "tic": { "en": "Ends hurried questions with ‘now?’", "zh-CN": "一着急就追问一句「现在行吗？」。" }
+    }
+  },
+  "barks": {
+    "dry": { "speaker": "nell", "success": "barkNellSuccess", "failure": "barkNellFailure", "waiting": "barkNellWaiting", "danger": "barkNellDanger" },
+    "warm": { "speaker": "mia", "success": "barkMiaSuccess", "failure": "barkMiaFailure", "waiting": "barkMiaWaiting", "danger": "barkMiaDanger" },
+    "brisk": { "speaker": "ben", "success": "barkBenSuccess", "failure": "barkBenFailure", "waiting": "barkBenWaiting", "danger": "barkBenDanger" }
+  },
+  "hud": { "opening": "hudTicket", "workDone": "hudFirstStep", "ticketDone": "hudPickedUp", "wrongStation": "hudRework", "timeSpent": "hudWaiting", "roundLate": "hudClosing" },
+  "exchange": {
+    "opening": [
+      { "speaker": "ben", "to": "nell", "line": "exchangeBenOven" },
+      { "speaker": "nell", "to": "ben", "line": "exchangeNellFlour" }
+    ],
+    "replies": {
+      "workDone": { "speaker": "nell", "to": "ben", "line": "exchangeNellDough" },
+      "wrongStation": { "speaker": "ben", "to": "nell", "line": "exchangeBenBowl" }
+    }
+  },
+  "locales": {
+    "en": {
+      "castNell": "Nell",
+      "castMia": "Mia",
+      "castBen": "Ben",
+      "barkNellSuccess": "Next ticket, please.",
+      "barkNellFailure": "Hang on. Let me see the ticket.",
+      "barkNellWaiting": "Hang on. I’ve got two hands.",
+      "barkNellDanger": "Hang on. How long have we got?",
+      "barkMiaSuccess": "Still warm. My dad’s going to grin.",
+      "barkMiaFailure": "I can come back tomorrow.",
+      "barkMiaWaiting": "Could you tell me when it’s my turn?",
+      "barkMiaDanger": "Could you still fit mine in?",
+      "barkBenSuccess": "Thanks! I might make the bus.",
+      "barkBenFailure": "Ah. I’ll try again tomorrow.",
+      "barkBenWaiting": "Any chance mine’s ready now?",
+      "barkBenDanger": "Can I still make my bus?",
+      "hudTicket": "{name}’s order is up.",
+      "hudFirstStep": "{name}’s first step is done.",
+      "hudPickedUp": "{name}’s order is ready.",
+      "hudRework": "The ticket is still at the counter.",
+      "hudWaiting": "The queue’s waiting.",
+      "hudClosing": "Time’s up. Orders are still waiting.",
+      "exchangeBenOven": "Oven’s hot. Can we bake it now?",
+      "exchangeNellFlour": "Hang on. It’s still flour.",
+      "exchangeNellDough": "Now it’ll hold together.",
+      "exchangeBenBowl": "Ah. I forgot about the bowl."
+    },
+    "zh-CN": {
+      "castNell": "奈尔",
+      "castMia": "米娅",
+      "castBen": "本",
+      "barkNellSuccess": "下一张单子给我。",
+      "barkNellFailure": "等等，我看眼单子。",
+      "barkNellWaiting": "等等，我就两只手。",
+      "barkNellDanger": "等等，还剩多久？",
+      "barkMiaSuccess": "还热呢！我爸准乐。",
+      "barkMiaFailure": "那我明天再来。",
+      "barkMiaWaiting": "轮到我了能不能喊一声？",
+      "barkMiaDanger": "能不能赶上我这单？",
+      "barkBenSuccess": "谢了！没准还能赶上车。",
+      "barkBenFailure": "唉，明天再来。",
+      "barkBenWaiting": "现在能拿我那份吗？",
+      "barkBenDanger": "这下还赶得上车吗？",
+      "hudTicket": "轮到{name}这单了。",
+      "hudFirstStep": "{name}这单做完第一步了。",
+      "hudPickedUp": "{name}这单做好了。",
+      "hudRework": "单子还在柜台上。",
+      "hudWaiting": "队里还在等。",
+      "hudClosing": "时间到，还有单子没做完。",
+      "exchangeBenOven": "炉子热了。现在能烤吗？",
+      "exchangeNellFlour": "等等，还是一盆面粉呢。",
+      "exchangeNellDough": "这回揉成团了。",
+      "exchangeBenBowl": "啊，忘了先和面。"
+    }
+  }
+}

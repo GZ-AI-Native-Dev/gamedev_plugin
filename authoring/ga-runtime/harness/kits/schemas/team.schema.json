@@ -1,0 +1,537 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Game-Anything production team",
+  "description": "The clarify-time staffing and tool plan for one game. Keep with production/team.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {"const": 1},
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "genre": {"type": "string", "minLength": 1},
+        "template": {"type": "string", "minLength": 1},
+        "dimension": {"enum": ["2d", "2.5d", "3d"]},
+        "style": {"type": "string", "minLength": 1},
+        "stylePack": {"type": ["string", "null"]},
+        "engine": {"enum": ["plain", "scene", "realtime", "3d", "godot", "unity"]},
+        "features": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "concept": {"type": "boolean"},
+            "motion": {"type": "boolean"},
+            "audio": {"type": "boolean"},
+            "geometry": {"type": "boolean"},
+            "pixel": {"type": "boolean"},
+            "illustration": {"type": "boolean"},
+            "materials": {"type": "boolean"},
+            "techArt": {"type": "boolean"},
+            "engineTools": {"type": "boolean"},
+            "levels": {"type": "boolean"},
+            "narrative": {"type": "boolean"},
+            "economy": {"type": "boolean"},
+            "vfx": {"type": "boolean"},
+            "music": {"type": "boolean"},
+            "voice": {"type": "boolean"},
+            "skeletal": {"type": "boolean"},
+            "store": {"type": "boolean"},
+            "hub": {"type": "boolean"}
+          },
+          "required": [
+            "concept",
+            "motion",
+            "audio",
+            "geometry",
+            "pixel",
+            "illustration",
+            "materials",
+            "techArt",
+            "engineTools"
+          ]
+        },
+        "packFamilies": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "sprites": {"enum": ["local", "kenney", "poly-haven", "opentextures"]},
+            "models": {"enum": ["local", "kenney", "poly-haven", "opentextures"]},
+            "audio": {"enum": ["local", "kenney", "poly-haven", "opentextures"]}
+          },
+          "required": []
+        },
+        "wishes": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "allowGenerated": {"type": "boolean"},
+            "fast": {"type": "boolean"},
+            "modeling": {"enum": ["auto", "hand-modelled", "parametric", "generated"]},
+            "blender2d": {"type": "boolean"}
+          },
+          "required": ["allowGenerated", "fast", "modeling", "blender2d"]
+        }
+      },
+      "required": [
+        "genre",
+        "template",
+        "dimension",
+        "style",
+        "stylePack",
+        "engine",
+        "features",
+        "packFamilies",
+        "wishes"
+      ]
+    },
+    "engine": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "selected": {"enum": ["plain", "scene", "realtime", "3d", "godot", "unity"]},
+        "reason": {"type": "string", "minLength": 1}
+      },
+      "required": ["selected", "reason"]
+    },
+    "capabilities": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "measuredAt": {"type": "string", "format": "date-time"},
+        "host": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "platform": {"type": "string", "minLength": 1},
+            "arch": {"type": "string", "minLength": 1},
+            "cpu": {"type": "integer", "minimum": 1},
+            "cpuClass": {"type": "string", "minLength": 1},
+            "ramGiB": {"type": "number", "minimum": 0},
+            "diskGiB": {"type": ["integer", "null"], "minimum": 0},
+            "gpuClass": {"enum": ["software", "hardware", "unknown"]},
+            "graphics": {"type": "array", "items": {"type": "string", "minLength": 1}}
+          },
+          "required": ["platform", "arch", "cpu", "cpuClass", "ramGiB", "diskGiB", "gpuClass", "graphics"]
+        },
+        "tools": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "node": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {"available": {"type": "boolean"}, "version": {"type": ["string", "null"]}},
+              "required": ["available", "version"]
+            },
+            "blender": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "available": {"type": "boolean"},
+                "version": {"type": ["string", "null"]},
+                "command": {"type": "string", "minLength": 1}
+              },
+              "required": ["available", "version"]
+            },
+            "ffmpeg": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "available": {"type": "boolean"},
+                "version": {"type": ["string", "null"]},
+                "command": {"type": "string", "minLength": 1}
+              },
+              "required": ["available", "version"]
+            },
+            "browser": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "available": {"type": "boolean"},
+                "version": {"type": ["string", "null"]},
+                "webgl2": {"type": "boolean"},
+                "renderer": {"type": ["string", "null"]}
+              },
+              "required": ["available", "version", "webgl2", "renderer"]
+            },
+            "godot": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "available": {"type": "boolean"},
+                "version": {"type": ["string", "null"]},
+                "webTemplates": {"type": "boolean"},
+                "license": {"type": "string", "minLength": 1}
+              },
+              "required": ["available", "version", "webTemplates", "license"]
+            },
+            "unity": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "available": {"type": "boolean"},
+                "version": {"type": ["string", "null"]},
+                "webgl": {"type": "boolean"},
+                "license": {"type": "string", "minLength": 1},
+                "activation": {"type": "string", "minLength": 1}
+              },
+              "required": ["available", "version", "webgl", "license", "activation"]
+            },
+            "image": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "available": {"type": "boolean"},
+                "keyConfigured": {"type": "boolean"},
+                "status": {"type": "string", "minLength": 1},
+                "localTool": {
+                  "oneOf": [
+                    {"type": "null"},
+                    {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {"version": {"type": "string", "minLength": 1}, "command": {"type": "string", "minLength": 1}},
+                      "required": ["version", "command"]
+                    }
+                  ]
+                }
+              },
+              "required": ["available", "keyConfigured", "status", "localTool"]
+            },
+            "video": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "available": {"type": "boolean"},
+                "keyConfigured": {"type": "boolean"},
+                "status": {"type": "string", "minLength": 1},
+                "localTool": {
+                  "oneOf": [
+                    {"type": "null"},
+                    {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {"version": {"type": "string", "minLength": 1}, "command": {"type": "string", "minLength": 1}},
+                      "required": ["version", "command"]
+                    }
+                  ]
+                }
+              },
+              "required": ["available", "keyConfigured", "status", "localTool"]
+            },
+            "mesh": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "available": {"type": "boolean"},
+                "keyConfigured": {"type": "boolean"},
+                "status": {"type": "string", "minLength": 1},
+                "localTool": {
+                  "oneOf": [
+                    {"type": "null"},
+                    {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {"version": {"type": "string", "minLength": 1}, "command": {"type": "string", "minLength": 1}},
+                      "required": ["version", "command"]
+                    }
+                  ]
+                }
+              },
+              "required": ["available", "keyConfigured", "status", "localTool"]
+            }
+          },
+          "required": ["node", "blender", "ffmpeg", "browser", "godot", "unity", "image", "video", "mesh"]
+        },
+        "assets": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kenney": {"type": "boolean"},
+            "poly-haven": {"type": "boolean"},
+            "opentextures": {"type": "boolean"}
+          },
+          "required": ["kenney", "poly-haven", "opentextures"]
+        }
+      },
+      "required": ["measuredAt", "host", "tools", "assets"]
+    },
+    "blockers": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "roles": {
+      "type": "array",
+      "minItems": 31,
+      "maxItems": 31,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/roleId"},
+          "staffed": {"type": "boolean"},
+          "status": {"enum": ["staffed", "out-of-scope", "blocked"]},
+          "toolPath": {"$ref": "#/$defs/toolOrNone"},
+          "fallback": {"$ref": "#/$defs/toolOrNone"},
+          "secondaryPaths": {"type": "array", "items": {"$ref": "#/$defs/toolId"}},
+          "reason": {"type": "string", "minLength": 1},
+          "stages": {
+            "type": "array",
+            "items": {"enum": ["clarify", "target", "first-assets", "greybox", "slice", "release"]},
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": ["id", "staffed", "status", "toolPath", "fallback", "secondaryPaths", "reason", "stages"],
+        "if": {"properties": {"status": {"const": "staffed"}}},
+        "then": {"properties": {"staffed": {"const": true}, "toolPath": {"type": "string"}}},
+        "else": {
+          "properties": {
+            "staffed": {"const": false},
+            "toolPath": {"type": "null"},
+            "fallback": {"type": "null"},
+            "secondaryPaths": {"maxItems": 0}
+          }
+        }
+      },
+      "allOf": [
+        {
+          "contains": {"properties": {"id": {"const": "producer"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "game-director"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "systems-designer"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "level-designer"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "narrative"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "economy-balance"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "ux-designer"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "domain-expert"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "art-director"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "concept-artist"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "2d-artist"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "pixel-artist"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "3d-modeler"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "material-artist"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "rigger-animator"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "technical-artist"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "vfx-artist"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "ui-designer"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "sound-designer"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "composer"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "voice-director"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "gameplay-programmer"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "engine-tools-programmer"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "rl-environment-engineer"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "build-release-engineer"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "qa-tester"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "playtest-researcher"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "accessibility-reviewer"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "localization-lead"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "store-marketing"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {"properties": {"id": {"const": "community-manager"}}, "required": ["id"]},
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ]
+    }
+  },
+  "required": ["version", "profile", "engine", "capabilities", "blockers", "roles"],
+  "$defs": {
+    "roleId": {
+      "enum": [
+        "producer",
+        "game-director",
+        "systems-designer",
+        "level-designer",
+        "narrative",
+        "economy-balance",
+        "ux-designer",
+        "domain-expert",
+        "art-director",
+        "concept-artist",
+        "2d-artist",
+        "pixel-artist",
+        "3d-modeler",
+        "material-artist",
+        "rigger-animator",
+        "technical-artist",
+        "vfx-artist",
+        "ui-designer",
+        "sound-designer",
+        "composer",
+        "voice-director",
+        "gameplay-programmer",
+        "engine-tools-programmer",
+        "rl-environment-engineer",
+        "build-release-engineer",
+        "qa-tester",
+        "playtest-researcher",
+        "accessibility-reviewer",
+        "localization-lead",
+        "store-marketing",
+        "community-manager"
+      ]
+    },
+    "toolId": {
+      "enum": [
+        "batch-simulation",
+        "blender-2d",
+        "blender-rig",
+        "blender-scripted",
+        "browser-data",
+        "browser-effects",
+        "browser-locales",
+        "browser-profile",
+        "browser-review",
+        "browser-runtime",
+        "code-art",
+        "code-motion",
+        "domain-research",
+        "engine-motion",
+        "ffmpeg-audio",
+        "ffmpeg-trailer",
+        "flat-materials",
+        "game-editor",
+        "generated-image",
+        "generated-mesh",
+        "host-video",
+        "hub-preview",
+        "locale-tables",
+        "node-runtime",
+        "offline-data",
+        "offline-evidence",
+        "pack-audio",
+        "pack-models",
+        "pack-sprites",
+        "pixel-grid",
+        "production-notes",
+        "shader-materials",
+        "simulation-notes",
+        "still-kit",
+        "three-parametric",
+        "voice-handoff",
+        "voice-stems",
+        "web-audio",
+        "webgl-profile",
+        "writing-tables"
+      ]
+    },
+    "toolOrNone": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/toolId"}]}
+  }
+}

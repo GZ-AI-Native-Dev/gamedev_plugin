@@ -1,0 +1,5 @@
+{
+  "start": "start",
+  "items": { "ticket": "ticket_owner", "loaf": "loaf_owner" },
+  "memory": { "ben": ["tried_oven"], "mia": ["stayed_quiet"] }
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "goal": "Use anticipated customer demand and stock age to operate a profitable perishable-goods shop.",
+  "learner": "Management-sim players and inventory policies",
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Perishable quantities should track likely demand and stock already on hand.",
+      "misconception": "Fill the shelf whenever there is money for a large delivery.",
+      "boundary": "simplified",
+      "source": "Corner Market operating model",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "kind": "skill",
+      "statement": "Use inventory position and likely foot traffic when choosing a price.",
+      "misconception": "A higher margin or more foot traffic alone makes a price better, regardless of what is on the shelf and how long it can sell.",
+      "boundary": "simplified",
+      "source": "Corner Market operating model",
+      "dependsOn": [
+        "K1"
+      ]
+    }
+  ]
+}

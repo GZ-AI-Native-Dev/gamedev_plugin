@@ -1,0 +1,186 @@
+{
+  "id": "cider-apple-sort",
+  "domain": "cider apple sizing",
+  "pack": "cozy-pixel",
+  "art": {
+    "shape": "pixel",
+    "fruit": "#b2bd64",
+    "highlight": "#f3e5a3",
+    "belt": "#ab7854",
+    "render": "pixel",
+    "item": "apple",
+    "bin": "crate",
+    "metal": "#302033",
+    "chute": "#8b4860",
+    "active": "#35614e",
+    "binBody": "#ab7854",
+    "binBack": "#302033",
+    "tags": [
+      "#35614e",
+      "#d48764",
+      "#9b3546"
+    ],
+    "stripe": "#f3e5a3",
+    "glow": "#d48764",
+    "leaf": "#35614e"
+  },
+  "locales": {
+    "en": {
+      "switchLanguage": "Chinese",
+      "pause": "Pause",
+      "resume": "Resume",
+      "restart": "Play again",
+      "sound": "Sound",
+      "mute": "Mute",
+      "title": "Cider Apple Sort",
+      "goal": "Sort {target} apples into the right bins.",
+      "score": "{good}/{target} sorted · Apple {shown}/{total}",
+      "size": "Ø {size} mm",
+      "cutLow": "< {low}",
+      "cutMid": "{low}–{last}",
+      "cutHigh": "≥ {high}",
+      "firstSorted": "The small apple rolled into Bin 1.",
+      "sorted": "Apple sorted.",
+      "missed": "The gate stayed shut.",
+      "wrongBin": "Wrong size for that bin.",
+      "won": "Crates ready",
+      "lost": "Crates short",
+      "wonReason": "The bins have enough apples in the right sizes.",
+      "lostReason": "Too few apples reached the right bins.",
+      "finalScore": "{good}/{target} apples sorted",
+      "controls": {
+        "bin-1": "Bin 1",
+        "bin-2": "Bin 2",
+        "bin-3": "Bin 3",
+        "wait": "Let roll"
+      },
+      "prompts": [
+        "Tap Bin 1.",
+        "Tap Bin 2."
+      ],
+      "subtitle": "Choose a bin before the apple crosses the stripe.",
+      "gateLocked": "Gate locked",
+      "gateMoving": "Gate moving",
+      "lateSwitch": "Too late. The gate stayed in place.",
+      "gateReady": "Pick a bin · Belt starts in {seconds}s"
+    },
+    "zh-CN": {
+      "switchLanguage": "英语",
+      "pause": "暂停",
+      "resume": "继续",
+      "restart": "再玩一次",
+      "sound": "声音",
+      "mute": "静音",
+      "title": "果酒苹果分拣",
+      "goal": "把 {target} 个苹果分进正确的筐。",
+      "score": "已分拣 {good}/{target} · 第 {shown}/{total} 个",
+      "size": "直径 {size} 毫米",
+      "cutLow": "< {low}",
+      "cutMid": "{low}–{last}",
+      "cutHigh": "≥ {high}",
+      "firstSorted": "小苹果滚进了 1 号筐。",
+      "sorted": "苹果分好了。",
+      "missed": "闸门没打开。",
+      "wrongBin": "这个筐的尺寸不合适。",
+      "won": "苹果装好了",
+      "lost": "苹果没装够",
+      "wonReason": "各筐已经装进足量的合规格苹果。",
+      "lostReason": "进对筐的苹果太少。",
+      "finalScore": "分对了 {good}/{target} 个苹果",
+      "controls": {
+        "bin-1": "1 号筐",
+        "bin-2": "2 号筐",
+        "bin-3": "3 号筐",
+        "wait": "继续滚"
+      },
+      "prompts": [
+        "点 1 号筐。",
+        "点 2 号筐。"
+      ],
+      "subtitle": "苹果滚过横线前，选好筐。",
+      "gateLocked": "闸门已锁定",
+      "gateMoving": "正在切换闸门",
+      "lateSwitch": "拨晚了，闸门没换。",
+      "gateReady": "先选筐 · 传送带 {seconds} 秒后启动"
+    }
+  },
+  "firstlook": {
+    "en": {
+      "about": [
+        "Cider Apple Sort",
+        "Apple sorting",
+        "Sorting apples",
+        "Sorting orchard apples",
+        "Sorting apples by size",
+        "Sorting orchard apples by size",
+        "Sorting apples into bins",
+        "Sorting apples in an orchard"
+      ],
+      "goal": [
+        "Sort {target} apples into the right bins.",
+        "Sort {target} apples",
+        "Sort {target} apples correctly",
+        "Sort apples into the right bins",
+        "Sort {target} apples by size",
+        "Get {target} apples into the right bins",
+        "Sort {target} apples into the right bins before they cross the stripe"
+      ],
+      "firstAction": [
+        "Bin 1",
+        "highlighted Bin 1",
+        "the Bin 1 button"
+      ],
+      "nextAction": [
+        "Bin 2",
+        "highlighted Bin 2",
+        "the Bin 2 button"
+      ],
+      "confirmed": [
+        "The small apple rolled into Bin 1.",
+        "The small apple went into Bin 1",
+        "A small apple rolled into Bin 1",
+        "The first apple went into Bin 1",
+        "The apple rolled into Bin 1",
+        "The small apple was sorted into Bin 1"
+      ]
+    },
+    "zh-CN": {
+      "about": [
+        "果酒苹果分拣",
+        "苹果分拣",
+        "分拣苹果",
+        "按大小分拣苹果",
+        "果园分拣苹果",
+        "苹果大小分拣",
+        "按尺寸分拣苹果",
+        "果园里的苹果分拣"
+      ],
+      "goal": [
+        "把 {target} 个苹果分进正确的筐。",
+        "把 {target} 个苹果放进正确的筐",
+        "分拣 {target} 个苹果",
+        "正确分拣 {target} 个苹果",
+        "将 {target} 个苹果分进正确的筐",
+        "按大小把苹果分进正确的筐"
+      ],
+      "firstAction": [
+        "1 号筐",
+        "高亮的 1 号筐"
+      ],
+      "nextAction": [
+        "2 号筐",
+        "高亮的 2 号筐"
+      ],
+      "confirmed": [
+        "小苹果滚进了 1 号筐。",
+        "小苹果进了 1 号筐",
+        "小苹果已经滚进 1 号筐",
+        "苹果滚进了 1 号筐",
+        "小苹果被分进了 1 号筐",
+        "小苹果被分到 1 号筐",
+        "第一个苹果滚进了 1 号筐",
+        "小苹果已进入 1 号筐"
+      ]
+    }
+  }
+}

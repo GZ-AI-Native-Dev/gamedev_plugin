@@ -1,0 +1,14 @@
+{
+  "title": "新游戏",
+  "action.tend": "照料",
+  "action.retry": "再来一局",
+  "action.wait": "结束一天",
+  "keeper.start": "照料一块苗床吧。",
+  "keeper.growing": "长高了。",
+  "keeper.harvest": "丰收！",
+  "keeper.newDay": "新的一天。",
+  "hud.season": "第 {day}/{days} 天 · 收成 {score}/{target}",
+  "hud.water": "余水 {count}",
+  "ending.won": "收成保住了",
+  "ending.lost": "庄稼冻坏了"
+}

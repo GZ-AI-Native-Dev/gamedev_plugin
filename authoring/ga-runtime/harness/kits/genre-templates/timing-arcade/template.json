@@ -1,0 +1,64 @@
+{
+  "id": "timing-arcade",
+  "family": {
+    "en": "Timing arcade",
+    "zh-CN": "时机街机"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Lantern Swing",
+        "zh-CN": "摇灯入夜"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "exposure",
+      "title": {
+        "en": "Silver Exposure",
+        "zh-CN": "银盐定格"
+      },
+      "stylePack": "monochrome-dither"
+    },
+    {
+      "id": "zero-cross",
+      "title": {
+        "en": "Zero Shift",
+        "zh-CN": "过零班次"
+      },
+      "stylePack": "bold-comic"
+    }
+  ],
+  "readme": [
+    "Timing arcade (`timing-arcade`)",
+    "**Lantern Swing**, Flat Vector. Nudge a pendulum on its rightward center pass to light an orchard.",
+    "**Silver Exposure**, Monochrome Dither. **Zero Shift**, Bold Comic."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      500,
+      460,
+      150,
+      400
+    ],
+    "phone": [
+      2300,
+      400,
+      360,
+      110,
+      300
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "timingArcadeFiles",
+    "args": [
+      "config",
+      "theme",
+      "options"
+    ]
+  }
+}

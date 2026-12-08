@@ -1,0 +1,55 @@
+{
+  "title": "街角小店",
+  "scene": "街角小店剖面场景",
+  "controls": "店内操作",
+  "weekdays": [
+    "周一",
+    "周二",
+    "周三",
+    "周四",
+    "周五",
+    "周六",
+    "周日"
+  ],
+  "weather": {
+    "rain": "雨",
+    "fair": "晴"
+  },
+  "actions": {
+    "crate-half": "进货 6 件",
+    "crate-full": "进货 12 件",
+    "discount": "$8",
+    "premium": "$14",
+    "open": "开张"
+  },
+  "match": "找对手",
+  "watch": "冠军回放",
+  "restart": "重新开店",
+  "leaveReplay": "回到小店",
+  "pause": "暂停",
+  "play": "播放",
+  "next": "下一步",
+  "rating": "段位分 {rating} ± {uncertainty}",
+  "bots": {
+    "random": "街边摊",
+    "informed": "街坊冠军"
+  },
+  "matched": "{bot} · {chance}%",
+  "noRival": "暂无合适的新对手",
+  "ratingUnavailable": "暂时无法匹配",
+  "replayUnavailable": "暂时无法回放",
+  "receipts": {
+    "win": "胜",
+    "lose": "负",
+    "draw": "平",
+    "broke": "资金耗尽",
+    "targetMet": "达标",
+    "targetMissed": "收摊",
+    "settlement": "入账 {revenue} · 店租 {rent}",
+    "waste": " · 损耗 {waste} 件"
+  },
+  "coach": {
+    "champion": "冠军",
+    "player": "你"
+  }
+}

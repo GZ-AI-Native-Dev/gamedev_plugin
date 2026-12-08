@@ -1,0 +1,46 @@
+{
+  "id": "mill-run",
+  "world": "grain mill dispatch",
+  "pack": "flat-vector",
+  "art": {
+    "scene": "mill"
+  },
+  "locales": {
+    "en": {
+      "title": "Mill Run",
+      "posts": [
+        "Feed",
+        "Mill",
+        "Bag"
+      ],
+      "crew": [
+        "Feeder",
+        "Miller",
+        "Bagger",
+        "Relief"
+      ],
+      "first": "Hire the Miller.",
+      "confirm": "Miller is on your crew.",
+      "nextPrompt": "Put the Miller at Mill.",
+      "goal": "Win {target} of {rounds} heats before closing."
+    },
+    "zh-CN": {
+      "title": "谷仓竞速",
+      "posts": [
+        "投料",
+        "研磨",
+        "装袋"
+      ],
+      "crew": [
+        "投料手",
+        "磨工",
+        "装袋手",
+        "替补"
+      ],
+      "first": "先招磨工。",
+      "confirm": "磨工已入队。",
+      "nextPrompt": "派磨工去研磨位。",
+      "goal": "打烊前，从 {rounds} 场里赢下 {target} 场。"
+    }
+  }
+}

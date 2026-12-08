@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/sandbox.md": {
+      "Model and boundaries": 18,
+      "Experiment design": 16,
+      "Tipping points": 14
+    }
+  },
+  "data": [
+    {
+      "path": "game/data/components.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "model": "id",
+        "ports": "nonemptyIds",
+        "parameters": "ids"
+      },
+      "uniqueBy": "id",
+      "references": [
+        { "field": "parameters", "path": "design/parameters.json", "target": "id" }
+      ]
+    },
+    {
+      "path": "game/data/experiments.json",
+      "minRows": 3,
+      "fields": {
+        "beat": "id",
+        "seed": "integer",
+        "components": "nonemptyIds",
+        "objective": "text"
+      },
+      "uniqueBy": "beat",
+      "coverBeats": "beat",
+      "references": [
+        { "field": "components", "path": "game/data/components.json", "target": "id" }
+      ]
+    },
+    {
+      "path": "design/parameters.json",
+      "minRows": 2,
+      "fields": {
+        "id": "id",
+        "unit": "text",
+        "min": "number",
+        "start": "number",
+        "max": "number"
+      },
+      "uniqueBy": "id",
+      "ordered": [
+        [
+          "min",
+          "start",
+          "max"
+        ]
+      ]
+    },
+    {
+      "path": "design/tipping-points.json",
+      "minRows": 1,
+      "fields": {
+        "parameter": "id",
+        "low": "number",
+        "high": "number",
+        "lowOutcome": "text",
+        "highOutcome": "text",
+        "seed": "integer"
+      },
+      "ordered": [
+        [
+          "low",
+          "high"
+        ]
+      ],
+      "references": [
+        {
+          "field": "parameter",
+          "path": "design/parameters.json",
+          "target": "id"
+        }
+      ],
+      "bracketParameter": true
+    }
+  ],
+  "files": []
+}

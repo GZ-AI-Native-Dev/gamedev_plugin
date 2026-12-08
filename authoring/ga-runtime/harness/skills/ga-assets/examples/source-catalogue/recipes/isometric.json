@@ -1,0 +1,7 @@
+{
+  "pivot": [32, 24],
+  "frames": [
+    { "name": "terrain-a", "rect": [0, 0, 64, 48] },
+    { "name": "terrain-b", "rect": [64, 0, 64, 48] }
+  ]
+}

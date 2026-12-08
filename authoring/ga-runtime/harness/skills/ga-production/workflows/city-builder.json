@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/city.md": {
+      "Land and zoning": 18,
+      "Service networks": 18,
+      "Growth and failure": 18,
+      "City stress cases": 14
+    }
+  },
+  "data": [
+    {
+      "path": "game/data/districts.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "terrain": "text",
+        "population": "nonnegativeInt",
+        "serviceDemand": "positive",
+        "tileset": "text"
+      },
+      "uniqueBy": "id"
+    },
+    {
+      "path": "game/data/services.json",
+      "minRows": 2,
+      "fields": {
+        "id": "id",
+        "capacity": "positive",
+        "operatingCost": "positive",
+        "coverageRule": "text"
+      },
+      "uniqueBy": "id"
+    },
+    {
+      "path": "design/city-runs.json",
+      "minRows": 3,
+      "fields": {
+        "scenario": [
+          "growth",
+          "outage",
+          "recovery"
+        ],
+        "seed": "integer",
+        "district": "id",
+        "service": "id",
+        "ticks": "positiveInt",
+        "unserved": "nonnegativeInt",
+        "outcome": "text"
+      },
+      "covers": {
+        "scenario": [
+          "growth",
+          "outage",
+          "recovery"
+        ]
+      },
+      "references": [
+        {
+          "field": "district",
+          "path": "game/data/districts.json",
+          "target": "id"
+        },
+        {
+          "field": "service",
+          "path": "game/data/services.json",
+          "target": "id"
+        }
+      ]
+    }
+  ],
+  "files": []
+}

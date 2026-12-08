@@ -1,0 +1,7 @@
+{
+  "mastery": {
+    "checkpoints": ["informed", "agents/gauge.mjs"],
+    "scenario": "paired",
+    "difficulty": 3
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "auto-battler",
+  "family": {
+    "en": "Auto-battler",
+    "zh-CN": "自动战斗"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Last Dispatch",
+        "zh-CN": "末班发车"
+      },
+      "stylePack": "ink-and-paper"
+    },
+    {
+      "id": "mill",
+      "title": {
+        "en": "Mill Run",
+        "zh-CN": "谷仓竞速"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "press",
+      "title": {
+        "en": "After Hours Press",
+        "zh-CN": "深夜印坊"
+      },
+      "stylePack": "bold-comic"
+    }
+  ],
+  "readme": [
+    "Auto-battler (`auto-battler`)",
+    "**Last Dispatch**, Ink & Paper. Hire and place a depot crew, then race a rival line.",
+    "**Mill Run**, Flat Vector. **After Hours Press**, Bold Comic."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      2500,
+      2400,
+      750,
+      3000
+    ],
+    "phone": [
+      2400,
+      1750,
+      1650,
+      600,
+      2200
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "autoBattlerFiles"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "hosts": [
+    {
+      "gameId": "minecraft", "edition": "java",
+      "name": { "en": "Minecraft", "zh-CN": "我的世界" },
+      "editionName": { "en": "Java 1.21.1 · NeoForge + Create", "zh-CN": "Java 版 1.21.1 · NeoForge + Create" },
+      "platform": "desktop", "delivery": { "en": "World save with a data pack", "zh-CN": "带数据包的世界存档" },
+      "target": { "gameVersion": "1.21.1", "platform": "desktop", "loader": "neoforge", "loaderVersion": "21.1",
+        "requiredContent": [{ "id": "create", "name": "Create", "version": "6.0", "url": "https://modrinth.com/mod/create" }], "installRole": "player" },
+      "adapter": "minecraft-java"
+    },
+    {
+      "gameId": "civilization", "edition": "vi",
+      "name": { "en": "Civilization", "zh-CN": "文明" },
+      "editionName": { "en": "Civilization VI · Gathering Storm", "zh-CN": "文明 VI · 风云变幻" },
+      "platform": "desktop", "delivery": { "en": "Gameplay mod", "zh-CN": "玩法 Mod" },
+      "target": { "gameVersion": "1.0.12", "platform": "desktop", "loader": null, "loaderVersion": null,
+        "requiredContent": [{ "id": "expansion2", "name": "Gathering Storm", "version": "1.0.12", "url": "https://store.steampowered.com/app/947510/" }], "installRole": "player" },
+      "adapter": "civilization-vi"
+    },
+    {
+      "gameId": "cities-skylines", "edition": "i",
+      "name": { "en": "Cities: Skylines", "zh-CN": "城市：天际线" },
+      "editionName": { "en": "Cities: Skylines (first game)", "zh-CN": "城市：天际线 一代" },
+      "platform": "desktop", "delivery": { "en": "Source mod the game compiles itself", "zh-CN": "游戏自行编译的源码 Mod" },
+      "target": { "gameVersion": "1.17", "platform": "desktop", "loader": null, "loaderVersion": null, "requiredContent": [], "installRole": "player" },
+      "adapter": "cities-skylines-i"
+    },
+    {
+      "gameId": "gta-v", "edition": "fivem",
+      "name": { "en": "GTA V", "zh-CN": "GTA V" },
+      "editionName": { "en": "GTA V on a FiveM server", "zh-CN": "GTA V · FiveM 私服" },
+      "platform": "desktop", "delivery": { "en": "Server resource for the host", "zh-CN": "房主安装的服务器资源" },
+      "target": { "gameVersion": "fxserver", "platform": "desktop", "loader": "fivem", "loaderVersion": "cerulean",
+        "requiredContent": [], "installRole": "server-host" },
+      "adapter": "fivem"
+    },
+    {
+      "gameId": "stardew-valley", "edition": "desktop",
+      "name": { "en": "Stardew Valley", "zh-CN": "星露谷物语" },
+      "editionName": { "en": "1.6 · SMAPI + Content Patcher", "zh-CN": "1.6 · SMAPI + Content Patcher" },
+      "platform": "desktop", "delivery": { "en": "Content Patcher content pack", "zh-CN": "Content Patcher 内容包" },
+      "target": { "gameVersion": "1.6", "platform": "desktop", "loader": "smapi", "loaderVersion": "4.0",
+        "requiredContent": [{ "id": "Pathoschild.ContentPatcher", "name": "Content Patcher", "version": "2.0.0", "url": "https://www.nexusmods.com/stardewvalley/mods/1915" }], "installRole": "player" },
+      "adapter": "stardew-content-patcher"
+    },
+    {
+      "gameId": "terraria", "edition": "tmodloader",
+      "name": { "en": "Terraria", "zh-CN": "泰拉瑞亚" },
+      "editionName": { "en": "tModLoader (1.4.4)", "zh-CN": "tModLoader（1.4.4）" },
+      "platform": "desktop", "delivery": { "en": "Mod source, built once in tModLoader", "zh-CN": "Mod 源码，在 tModLoader 里构建一次" },
+      "target": { "gameVersion": "1.4.4", "platform": "desktop", "loader": "tmodloader", "loaderVersion": "2024.x", "requiredContent": [], "installRole": "player" },
+      "adapter": "tmodloader"
+    },
+    {
+      "gameId": "skyrim", "edition": "se",
+      "name": { "en": "Skyrim", "zh-CN": "上古卷轴 V" },
+      "editionName": { "en": "Skyrim Special Edition", "zh-CN": "上古卷轴 V 特别版" },
+      "platform": "desktop", "delivery": { "en": "Quest plugin", "zh-CN": "任务插件" },
+      "target": { "gameVersion": "1.6", "platform": "desktop", "loader": null, "loaderVersion": null, "requiredContent": [], "installRole": "player" },
+      "adapter": "skyrim-se"
+    }
+  ]
+}

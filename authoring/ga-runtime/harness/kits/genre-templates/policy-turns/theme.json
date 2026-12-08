@@ -1,0 +1,56 @@
+{
+  "id": "orchard-airworks",
+  "world": "Inland orchard ventilation station",
+  "pack": "flat-vector",
+  "art": {
+    "scene": "orchard",
+    "instrument": "rotor",
+    "signal": "flag",
+    "texture": "flat",
+    "camera": "Cutaway across orchard beds, roof vents and an exposed air duct."
+  },
+  "locales": {
+    "en": {
+      "title": "Orchard Airworks",
+      "site": "West orchard",
+      "goal": "Bring bed heat into its target band by handover. Keep the beds working and the crew on side.",
+      "reading": "Bed heat",
+      "strain": "Bed strain",
+      "instrument": "Fan setting",
+      "first": "Raise the fan by +0.25.",
+      "confirm": "Fan order queued. The beds will feel it later.",
+      "next": "Signal “Increase next” to the crew.",
+      "openingDone": "Signal sent. The crew is expecting an increase.",
+      "news": {
+        "open": "Warm beds on the west slope.",
+        "quiet": "The roof crew reports a steady shift.",
+        "sunbreak": "Sun hits the glass. Expect a short heat spike.",
+        "warm-roof": "The hot roof is still shedding heat.",
+        "delivery": "A new load of trays is warming the beds.",
+        "delivery-late": "The second cart has reached the west beds.",
+        "cold-front": "Cold air is entering the intake."
+      }
+    },
+    "zh-CN": {
+      "title": "果园风房",
+      "site": "西坡果园",
+      "goal": "交班时把苗床温度稳在目标区间内，同时控制苗床负荷，守住班组信任。",
+      "reading": "苗床温度",
+      "strain": "苗床负荷",
+      "instrument": "风机档位",
+      "first": "把风机调高 +0.25。",
+      "confirm": "风机指令已入队，苗床晚几班才会感受到。",
+      "next": "向班组发出「下班调高」信号。",
+      "openingDone": "信号已发，班组预计下班调高。",
+      "news": {
+        "open": "西坡苗床偏热。",
+        "quiet": "屋顶班组报告一切平稳。",
+        "sunbreak": "阳光照到玻璃，温度即将短暂上冲。",
+        "warm-roof": "玻璃顶还在释放余热。",
+        "delivery": "新一批苗盘正在给苗床增温。",
+        "delivery-late": "第二辆苗盘车已抵达西坡。",
+        "cold-front": "冷空气正在进入进风口。"
+      }
+    }
+  }
+}

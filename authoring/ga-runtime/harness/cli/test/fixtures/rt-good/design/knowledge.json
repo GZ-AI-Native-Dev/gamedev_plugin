@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "goal": "Predict which lane will be occupied when a barrier crosses and steer to a clear lane in time.",
+  "learner": "A first-time arcade player.",
+  "rules": [
+    {
+      "id": "K1",
+      "statement": "A crossing is safe when your lane is clear at the moment the barrier reaches it.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "boundaryNote": "Objects stay in discrete lanes and meet on a single tick. The training barriers demonstrate contact without ending the run.",
+      "misconception": "A lane that is clear at the crossing now will remain safe, so there is no need to account for the approaching barrier.",
+      "misconceptionSource": "Hypothesised for this sample.",
+      "source": "Relative position and timing as modelled in game/rules.js.",
+      "dependsOn": [],
+      "mechanic": "At the crossing tick, an action that leaves the cart in a barrier lane collides. An action that leaves it in a clear lane passes safely."
+    }
+  ]
+}

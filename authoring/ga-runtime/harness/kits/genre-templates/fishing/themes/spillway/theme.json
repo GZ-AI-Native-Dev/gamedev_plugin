@@ -1,0 +1,15 @@
+{
+  "id": "spillway-survey",
+  "world": "Coppergate spillway pool",
+  "pack": "flat-vector",
+  "art": {
+    "site": "dam", "sky": "#f6e1b7", "horizon": "#f7edcc", "far": "#b5bf9d",
+    "near": "#8eaa8f", "water": "#508e9d", "deep": "#285e73", "glint": "#b8dee0",
+    "shore": "#486e5b", "lightLeaf": "#bed09b", "wood": "#cb9670", "trim": "#714f3d",
+    "sun": "#f6c373", "float": "#e25536", "lamp": "#e78d50"
+  },
+  "locales": {
+    "en": {"title":"Below Coppergate","site0":"Tailrace","site1":"Quiet steps","cue0":"Scoured bed","cue1":"Insect rings"},
+    "zh-CN": {"title":"铜闸下游","site0":"泄洪尾水","site1":"静水石阶","cue0":"冲刷深槽","cue1":"虫落起纹"}
+  }
+}

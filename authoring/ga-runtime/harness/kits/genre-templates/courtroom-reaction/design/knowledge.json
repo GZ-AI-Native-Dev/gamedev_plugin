@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "goal": "Compare incoming statements with a signed record, intervene on the right ground in time, and let matching statements stand.",
+  "player": "A new player acting as the duty clerk during a live handoff.",
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "fact",
+      "statement": "Run code on the incoming call must match the signed record exactly.",
+      "misconception": "Let this field through when it contradicts the signed record, or stop a matching call on this ground.",
+      "sourceId": "dispatch-spec",
+      "section": "fields.leading",
+      "boundary": "exact",
+      "dependsOn": [],
+      "boundaryNote": "Applies to this fictional dispatch procedure and the current signed record.",
+      "verification": "Use the legal ground after the conflicting field is heard. Check inclusive numeric edges where the field is numeric."
+    },
+    {
+      "id": "K2",
+      "kind": "fact",
+      "statement": "Source on the incoming call must match the signed record exactly.",
+      "misconception": "Let this field through when it contradicts the signed record, or stop a matching call on this ground.",
+      "sourceId": "dispatch-spec",
+      "section": "fields.hearsay",
+      "boundary": "exact",
+      "dependsOn": [],
+      "boundaryNote": "Applies to this fictional dispatch procedure and the current signed record.",
+      "verification": "Use the legal ground after the conflicting field is heard. Check inclusive numeric edges where the field is numeric."
+    },
+    {
+      "id": "K3",
+      "kind": "fact",
+      "statement": "Drop point on the incoming call must match the signed record exactly.",
+      "misconception": "Let this field through when it contradicts the signed record, or stop a matching call on this ground.",
+      "sourceId": "dispatch-spec",
+      "section": "fields.relevance",
+      "boundary": "exact",
+      "dependsOn": [],
+      "boundaryNote": "Applies to this fictional dispatch procedure and the current signed record.",
+      "verification": "Use the legal ground after the conflicting field is heard. Check inclusive numeric edges where the field is numeric."
+    },
+    {
+      "id": "K4",
+      "kind": "fact",
+      "statement": "Sheet count on the incoming call must fall within the inclusive tolerance on the signed record.",
+      "misconception": "Let this field through when it contradicts the signed record, or stop a matching call on this ground.",
+      "sourceId": "dispatch-spec",
+      "section": "fields.speculation",
+      "boundary": "exact",
+      "dependsOn": [],
+      "boundaryNote": "Applies to this fictional dispatch procedure and the current signed record.",
+      "verification": "Use the legal ground after the conflicting field is heard. Check inclusive numeric edges where the field is numeric."
+    },
+    {
+      "id": "K5",
+      "kind": "fact",
+      "statement": "Hold mark on the incoming call must match the signed record exactly.",
+      "misconception": "Let this field through when it contradicts the signed record, or stop a matching call on this ground.",
+      "sourceId": "dispatch-spec",
+      "section": "fields.character",
+      "boundary": "exact",
+      "dependsOn": [],
+      "boundaryNote": "Applies to this fictional dispatch procedure and the current signed record.",
+      "verification": "Use the legal ground after the conflicting field is heard. Check inclusive numeric edges where the field is numeric."
+    },
+    {
+      "id": "K6",
+      "kind": "fact",
+      "statement": "Sign-off on the incoming call must match the signed record exactly.",
+      "misconception": "Let this field through when it contradicts the signed record, or stop a matching call on this ground.",
+      "sourceId": "dispatch-spec",
+      "section": "fields.expert",
+      "boundary": "exact",
+      "dependsOn": [],
+      "boundaryNote": "Applies to this fictional dispatch procedure and the current signed record.",
+      "verification": "Use the legal ground after the conflicting field is heard. Check inclusive numeric edges where the field is numeric."
+    },
+    {
+      "id": "K7",
+      "kind": "fact",
+      "statement": "Proof ref on the incoming call must match the signed record exactly.",
+      "misconception": "Let this field through when it contradicts the signed record, or stop a matching call on this ground.",
+      "sourceId": "dispatch-spec",
+      "section": "fields.authentication",
+      "boundary": "exact",
+      "dependsOn": [],
+      "boundaryNote": "Applies to this fictional dispatch procedure and the current signed record.",
+      "verification": "Use the legal ground after the conflicting field is heard. Check inclusive numeric edges where the field is numeric."
+    },
+    {
+      "id": "K8",
+      "kind": "skill",
+      "section": "scenarios[].acts[].turns and fields",
+      "statement": "Stop a contradictory call on its conflicting field and send matching calls through.",
+      "misconception": "Interrupt a clean call, pick a different field, or clear a call with a known contradiction.",
+      "verification": "Seed 1, first four actions pass/pass/pass/leading. The cleared packet adds one trust and the sustained hold adds four.",
+      "sourceId": "dispatch-spec",
+      "boundary": "exact",
+      "dependsOn": []
+    },
+    {
+      "id": "K9",
+      "kind": "fact",
+      "section": "browserTier and scenarios[].acts",
+      "statement": "Interruptions depend on the spoken prefix. A silent decision ends in release when its clock expires.",
+      "misconception": "Call a contradiction before that part of the claim is spoken, or wait until the release fires.",
+      "verification": "Test the advanced first-clause boundary and the standard 3.5-second timeout.",
+      "sourceId": "dispatch-spec",
+      "boundary": "exact",
+      "dependsOn": [
+        "K8"
+      ]
+    },
+    {
+      "id": "K10",
+      "kind": "fact",
+      "section": "scenarios[].acts[].turns[].record and readRecord",
+      "statement": "Correcting the archived reference retains the full record, which adds three points at the closing review.",
+      "misconception": "Let the wrong reference into the archive and expect an intact record.",
+      "verification": "Fork before the archive decision and compare the reward at the final clean call.",
+      "sourceId": "dispatch-spec",
+      "boundary": "exact",
+      "dependsOn": [
+        "K8"
+      ]
+    }
+  ]
+}

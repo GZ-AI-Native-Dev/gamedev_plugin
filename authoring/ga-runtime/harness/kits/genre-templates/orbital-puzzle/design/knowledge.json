@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "goal": "Shape a path, time a transfer, and match the receiver with enough fuel to dock.",
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "A speed change at a low or high point moves the opposite end of the path. Aim that far point at the receiver ring.",
+      "misconception": "The strongest burn is always best.",
+      "source": "design/field-spec.md §1, game/data/rules.json",
+      "boundary": "simplified",
+      "boundaryNote": "Impulses are discrete and tangential. Guidance accepts a burn within half a coast tick of an apsis, or on a nearly circular orbit.",
+      "dependsOn": [
+        "K4"
+      ],
+      "sourceId": "carrier-field",
+      "section": "1",
+      "verification": "Seed 1. Compare the first +200 burn with coast. Fuel falls and the far side moves out on the same tick."
+    },
+    {
+      "id": "K2",
+      "kind": "skill",
+      "statement": "For a half-ellipse transfer the receiver must lead by half a turn minus the angle it will travel during the transfer.",
+      "misconception": "Depart as soon as the receiver is directly overhead.",
+      "source": "design/field-spec.md §2, game/data/rules.json",
+      "boundary": "simplified",
+      "boundaryNote": "The opening marks a window within 0.9 capture radii of the ideal lead measured along the receiver ring.",
+      "dependsOn": [
+        "K4",
+        "K5"
+      ],
+      "sourceId": "carrier-field",
+      "section": "2",
+      "verification": "Seed 1. Compare the same departure before and after coasting out of the window. The late burn is tagged K2:violate."
+    },
+    {
+      "id": "K3",
+      "kind": "skill",
+      "statement": "Drop onto a shorter orbit to catch a receiver ahead on the same ring, then match it when it comes into range.",
+      "misconception": "Speed up to overtake the receiver.",
+      "source": "design/field-spec.md §2, game/data/rules.json",
+      "boundary": "simplified",
+      "boundaryNote": "Applies to same-ring phasing. The lower path must clear the hazard field.",
+      "dependsOn": [
+        "K5",
+        "K7"
+      ],
+      "sourceId": "carrier-field",
+      "section": "2",
+      "verification": "Reach the second contract and try one +200 or −200 burn. The lower path has the shorter period and receives K3:follow."
+    },
+    {
+      "id": "K4",
+      "kind": "fact",
+      "statement": "With attraction parameter μ, the model uses v² = μ(2/r − 1/a) for a bound path with semimajor axis a.",
+      "misconception": "A carrier must thrust continuously to stay on its path.",
+      "source": "design/field-spec.md §1, game/data/rules.json",
+      "boundary": "exact",
+      "boundaryNote": "Exact within the fictional point-field model prior to numerical rounding.",
+      "dependsOn": [],
+      "sourceId": "carrier-field",
+      "section": "1",
+      "verification": "Compare the closed-form circular speed and the propagated radius."
+    },
+    {
+      "id": "K5",
+      "kind": "fact",
+      "statement": "A smaller semimajor axis means a shorter period, with period proportional to a raised to three halves.",
+      "misconception": "All rings rotate at the same angular rate.",
+      "source": "design/field-spec.md §1, game/data/rules.json",
+      "boundary": "exact",
+      "boundaryNote": "Point-field model with stationary center and no secondary forces.",
+      "dependsOn": [],
+      "sourceId": "carrier-field",
+      "section": "1",
+      "verification": "Compare the periods of a lower and a higher circular path in the same field."
+    },
+    {
+      "id": "K6",
+      "kind": "fact",
+      "statement": "The same burn consumes more fuel on a heavier carrier. The cost is current wet mass times one minus exp of negative speed change divided by exhaust velocity.",
+      "misconception": "Each burn button always costs the same amount of fuel.",
+      "source": "design/field-spec.md §3, game/data/rules.json",
+      "boundary": "exact",
+      "boundaryNote": "The model charges at the instant of the impulse and rounds to a tenth of a kilogram.",
+      "dependsOn": [],
+      "sourceId": "carrier-field",
+      "section": "3",
+      "verification": "Change the same seed and action only by adding cargo to the first contract. The burn costs more."
+    },
+    {
+      "id": "K7",
+      "kind": "skill",
+      "statement": "If the path dips below the hazard radius, time advancement ends the run at the inward crossing.",
+      "misconception": "A speed reduction is always safe while the carrier is far from the center.",
+      "source": "design/field-spec.md §3, game/data/rules.json",
+      "boundary": "simplified",
+      "boundaryNote": "The hazard is a fatal boundary with no gradual drag or damage. Escape and paths beyond the chart limit are illegal.",
+      "dependsOn": [
+        "K1"
+      ],
+      "sourceId": "carrier-field",
+      "section": "3",
+      "verification": "Coast toward the inward crossing. Moving the deadline before that crossing changes the failure cause to late."
+    },
+    {
+      "id": "K8",
+      "kind": "fact",
+      "statement": "Dock when the receiver is within capture radius and the carrier can pay to match its motion and close the remaining gap.",
+      "misconception": "Entering the capture radius guarantees delivery regardless of fuel.",
+      "source": "design/field-spec.md §3, game/data/rules.json",
+      "boundary": "simplified",
+      "boundaryNote": "Docking matches velocity in the carrier's bearing and adds a distance surcharge. Crossing the capture zone between sampled turns does not dock.",
+      "dependsOn": [
+        "K6"
+      ],
+      "sourceId": "carrier-field",
+      "section": "3",
+      "verification": "Set a close-pass dock in range, then drain the tank. Dock drops out of the legal mask."
+    }
+  ]
+}

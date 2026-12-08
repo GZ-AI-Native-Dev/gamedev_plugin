@@ -1,0 +1,11 @@
+{
+  "scenes": [
+    {
+      "seed": 42,
+      "steps": [
+        { "action": "cast", "phase": "fight" },
+        { "action": "land", "ceremony": "landed", "impactMs": 160, "phase": "landed", "status": "won" }
+      ]
+    }
+  ]
+}

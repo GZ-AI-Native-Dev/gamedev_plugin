@@ -1,0 +1,10 @@
+{
+  "hubBaseUrl": "",
+  "lobbyUrl": "https://agx.cool/#/gamehub",
+  "playUrl": "https://{id}.gameanything.cc/game/index.html",
+  "repo": "HKUDS/Game-Anything",
+  "npm": "",
+  "pypi": "",
+  "community": [],
+  "comment": "lobbyUrl is the live GameHub lobby and playUrl the live page of each game ({id} is the game folder); they take precedence over hubBaseUrl. Set hubBaseUrl to the public GameHub URL ending in /hub/ or to its site root. Set repo to the repository OWNER/REPO slug to enable the live CI badge. After publishing, set `npm` to game-anything (`package.json`) and `pypi` to ga-env (`harness/agent-api/python/pyproject.toml`) to enable version badges. Add community entries as {\"label\": \"Community name\", \"url\": \"https://example.org/community\"} to show badges. Leave fields empty until their destinations are ready. Run node scripts/sync-readme-links.mjs after changing this file."
+}

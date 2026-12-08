@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "id": "clay-stopmotion",
+  "name": {
+    "en": "Clay Stop-Motion",
+    "zh-CN": "黏土定格"
+  },
+  "description": {
+    "en": "Three kiln keepers share a workbench. Press a clay die three times to decide who takes the kiln key. Thumb dents, soft foot shadows and held poses give the handoff weight.",
+    "zh-CN": "三位窑工共用一张工作台。压三次黏土模，决定最后由谁拿钥匙开窑。指腹压痕、柔和脚影和定格姿势让交接有分量。"
+  },
+  "sampleTitle": {
+    "en": "The Kiln Key",
+    "zh-CN": "轮到谁开窑"
+  },
+  "dimension": "3d",
+  "style": "clay-stopmotion",
+  "engines": [
+    "3d"
+  ],
+  "references": [
+    {
+      "title": "Reference: Harold Halibut",
+      "page": "https://store.steampowered.com/app/924750/Harold_Halibut/",
+      "screenshot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/924750/ss_b87395ade1f30f93495a1b72013484f738b6a997.1920x1080.jpg?t=1757956874",
+      "observation": "Compare how broad light reveals hand-shaped silhouettes and separates them from a miniature set. Promotional still for local visual review."
+    }
+  ],
+  "tokens": {
+    "palette": {
+      "sky": "#c9ae95",
+      "surface": "#f3ddba",
+      "ink": "#382b33",
+      "accent": "#8d3e35",
+      "on-accent": "#fff2db",
+      "danger": "#8c2945",
+      "success": "#366052",
+      "mid": "#ad614a",
+      "night": "#584555",
+      "ground": "#886054"
+    },
+    "type": {
+      "family": "Outfit",
+      "weight": 600,
+      "serif": false,
+      "scale": [
+        12,
+        16,
+        22,
+        34,
+        54
+      ]
+    },
+    "spacing": [
+      5,
+      9,
+      14,
+      22,
+      32
+    ],
+    "radii": [
+      12,
+      24
+    ],
+    "border": 2,
+    "shadow": "0 3px 0 #584555"
+  },
+  "render": {
+    "camera": "Fixed front three-quarter orthographic view of one kiln bench, with both dies below the line of faces.",
+    "recipe": "Use thumb-shaped forms, matte clay and reusable soft contact decals under each planted foot. Shape warm highlights with a tinted key and fill."
+  },
+  "motion": {
+    "fastMs": 84,
+    "actionMs": 450,
+    "idleMs": 1700,
+    "ease": "steps(5, end)",
+    "direction": "Commit the recipient immediately. Hold upper-body poses on a 12 fps grid and keep the feet on the board. Reduced motion settles the same handoff on its first paint."
+  },
+  "audio": {
+    "mood": "One dry, soft thud on each accepted press.",
+    "cue": "contact.ogg",
+    "moodId": "cozy",
+    "alternateMoodIds": [
+      "playful"
+    ]
+  },
+  "rules": {
+    "do": [
+      "Give each keeper a distinct silhouette and each die a readable destination label.",
+      "Set the next-turn marker as soon as the press commits. Keep the result legible with motion and sound off."
+    ],
+    "avoid": [
+      "Avoid sliding feet, camera bumps, glossy glaze and white highlights on the clay.",
+      "Keep coarse texture away from eyes, die labels and the next-turn marker."
+    ]
+  },
+  "assets": [
+    {
+      "path": "display.woff2",
+      "kind": "font",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.3.0/files/outfit-latin-600-normal.woff2",
+      "sha256": "8cfe15c2c6de6ef8efff3eedbd52a383ac9ef23d6c23f6cd9f9b838f5f37dc36",
+      "license": "OFL-1.1",
+      "author": "Outfit Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/outfit/about",
+      "licensePath": "OFL.txt"
+    },
+    {
+      "path": "OFL.txt",
+      "kind": "reference",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.3.0/LICENSE",
+      "sha256": "0e5fcef5d93bfcae273c11c00f0bb453d3b5491860e1ac8b658767b7577c938f",
+      "license": "OFL-1.1",
+      "author": "Outfit Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/outfit/about"
+    },
+    {
+      "path": "contact.ogg",
+      "kind": "audio",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactSoft_heavy_001.ogg",
+      "sha256": "4d0096364ba9e46119d2ff6df493fdc101bd2e1efae061da5e5f77a53b3fdcb6",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds",
+      "licensePath": "CC0.txt"
+    },
+    {
+      "path": "CC0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/License.txt",
+      "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds"
+    },
+    {
+      "path": "Textures/colormap.png",
+      "kind": "texture",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/fantasy-town/Textures/colormap.png",
+      "sha256": "4aac939dc33195e35caf8c382ee3cb170054da763577f22d3c22692ec6afccdf",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "art-cc0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit"
+    }
+  ],
+  "family": {
+    "id": "fantasy-town-kit",
+    "author": "Kenney Vleugels",
+    "sourceUrl": "https://kenney.nl/assets/fantasy-town-kit"
+  }
+}

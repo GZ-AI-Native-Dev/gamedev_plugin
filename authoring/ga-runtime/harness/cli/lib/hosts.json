@@ -1,0 +1,109 @@
+{
+  "hosts": [
+    {
+      "id": "codex",
+      "name": "Codex",
+      "skills": ".agents/skills",
+      "instructions": "AGENTS.md",
+      "cli": [
+        "codex"
+      ],
+      "login": "codex login",
+      "review": true,
+      "model": true
+    },
+    {
+      "id": "claude",
+      "name": "Claude Code",
+      "skills": ".claude/skills",
+      "instructions": "CLAUDE.md",
+      "importLine": "@AGENTS.md",
+      "cli": [
+        "claude"
+      ],
+      "login": "claude auth login",
+      "review": true,
+      "model": true
+    },
+    {
+      "id": "workbuddy",
+      "name": "WorkBuddy",
+      "skills": ".codebuddy/skills",
+      "instructions": "AGENTS.md",
+      "cli": [
+        "${GA_WORKBUDDY_BIN:-/Applications/WorkBuddy AI.app/Contents/Resources/app.asar.unpacked/cli/bin/codebuddy}"
+      ],
+      "cliEnv": {
+        "CODEBUDDY_FORCE_LITE_WB_BUNDLE": "1"
+      },
+      "installHint": "the desktop host in /Applications",
+      "loginNote": "Check login in the desktop host if you use this host.",
+      "review": true,
+      "model": false
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini CLI",
+      "skills": ".agents/skills",
+      "instructions": "GEMINI.md",
+      "importLine": "@./AGENTS.md",
+      "cli": [
+        "gemini"
+      ],
+      "review": false,
+      "model": false
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "skills": ".agents/skills",
+      "instructions": "AGENTS.md",
+      "cli": [
+        "cursor-agent",
+        "agent",
+        "cursor",
+        "${GA_CURSOR_BIN}",
+        "/Applications/Cursor.app/Contents/Resources/app/bin/cursor"
+      ],
+      "review": false,
+      "model": false
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "skills": ".agents/skills",
+      "instructions": "AGENTS.md",
+      "cli": [
+        "opencode"
+      ],
+      "review": false,
+      "model": false
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot",
+      "skills": ".agents/skills",
+      "instructions": "AGENTS.md",
+      "cli": [
+        "copilot"
+      ],
+      "cliEnv": {
+        "COPILOT_AUTO_UPDATE": "false"
+      },
+      "review": false,
+      "model": false
+    },
+    {
+      "id": "nanobot",
+      "name": "nanobot",
+      "skills": ".agents/skills",
+      "instructions": "AGENTS.md",
+      "cli": [
+        "nanobot"
+      ],
+      "ignoresLinks": true,
+      "review": false,
+      "model": false
+    }
+  ]
+}

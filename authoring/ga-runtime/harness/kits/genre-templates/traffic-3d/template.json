@@ -1,0 +1,59 @@
+{
+  "id": "traffic-3d",
+  "family": {
+    "en": "Traffic management, 3D signal timing",
+    "zh-CN": "三维交通调度"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Kiln Shift",
+        "zh-CN": "窑场交班"
+      },
+      "stylePack": null
+    },
+    {
+      "id": "glasshouse",
+      "title": {
+        "en": "Under Glass",
+        "zh-CN": "温室集货"
+      },
+      "stylePack": "low-poly-diorama"
+    },
+    {
+      "id": "parade",
+      "title": {
+        "en": "Lantern Marshal",
+        "zh-CN": "灯游巡场"
+      },
+      "stylePack": "toon-3d"
+    }
+  ],
+  "readme": [
+    "Traffic management, 3D signal timing (`traffic-3d`)",
+    "**Kiln Shift**, terracotta enamel. Time the release gates for a clay transfer line.",
+    "**Under Glass**, Low-poly Diorama. **Lantern Marshal**, Toon 3D."
+  ],
+  "perf": {
+    "laptop": [
+      2200,
+      900,
+      800,
+      1100,
+      2100
+    ],
+    "phone": [
+      3800,
+      800,
+      720,
+      1000,
+      1600
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "trafficPackageFiles"
+  }
+}

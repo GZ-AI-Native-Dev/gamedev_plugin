@@ -1,0 +1,63 @@
+{
+  "id": "silver-exposure",
+  "world": "motion blur at a pendulum turnaround",
+  "pack": "monochrome-dither",
+  "art": {
+    "device": "camera"
+  },
+  "ruleSources": [
+    {
+      "id": "harmonic-motion",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "version": "University Physics Volume 1",
+      "summary": "The oscillator is briefly stationary at each extreme.",
+      "scope": "public"
+    },
+    {
+      "id": "small-angle-pendulum",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums",
+      "version": "University Physics Volume 1",
+      "summary": "The small-angle pendulum follows simple harmonic motion.",
+      "scope": "public"
+    }
+  ],
+  "knowledge": {
+    "sourceId": "harmonic-motion",
+    "section": "§15.1 Simple Harmonic Motion and §15.4 Pendulums",
+    "statement": "Trip the shutter near the marked turnaround where a swinging subject moves slowest and a fixed short exposure smears it least.",
+    "misconception": "Trip the shutter before the subject slows at the marked edge or after it picks up speed again.",
+    "boundaryNote": "Fixed short exposure and a stationary camera are assumed. Image smear is approximated by swing displacement during exposure, and sharpness is graded with a symmetric phase band. The shoot assigns one end for composition on each card. Depth of field and lens optics are outside this model."
+  },
+  "locales": {
+    "en": {
+      "title": "Silver Exposure",
+      "subtitle": "After-hours photo studio",
+      "goal": "Expose {target} sharp plates.",
+      "score": "Plates {good}/{target}",
+      "act": "Shutter",
+      "first": "At the mark, tap Shutter.",
+      "confirm": "The first plate came out sharp.",
+      "next": "Take the next shot at the opposite edge.",
+      "win": "The plates are sharp",
+      "loss": "Too many blurred plates",
+      "winReason": "The contact sheet is ready for the darkroom.",
+      "lossReason": "You needed {target} sharp plates. Shoot where the swing turns."
+    },
+    "zh-CN": {
+      "title": "银盐定格",
+      "subtitle": "深夜摄影棚",
+      "goal": "用完底片前，拍清 {target} 张。",
+      "score": "清晰底片 {good}/{target}",
+      "act": "按快门",
+      "first": "到标记处，点「按快门」。",
+      "confirm": "第一张底片拍清了。",
+      "next": "到另一端时，再按一次快门。",
+      "win": "底片拍清了",
+      "loss": "拍糊的底片太多",
+      "winReason": "这卷可以送去暗房了。",
+      "lossReason": "需要拍清 {target} 张。等摆件转向时按快门。"
+    }
+  }
+}

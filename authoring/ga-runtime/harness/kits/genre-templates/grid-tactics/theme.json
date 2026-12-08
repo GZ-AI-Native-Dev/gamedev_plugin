@@ -1,0 +1,40 @@
+{
+  "id": "quarry-sightlines",
+  "world": "Quarry surveying",
+  "pack": "flat-vector",
+  "art": {
+    "site": "quarry"
+  },
+  "locales": {
+    "en": {
+      "title": "Quarry Sightlines",
+      "site": "Day survey",
+      "marker": "Survey prism",
+      "record": "Take the fix",
+      "goal": "Log {target} prisms before the shift ends.",
+      "first": "Move A onto the marked tile.",
+      "confirm": "A is in position.",
+      "next": "Move B to the lower stand.",
+      "openingDone": "Tap the prism to take the fix.",
+      "win": "Survey complete",
+      "loss": "Survey fell short",
+      "surveyWon": "The quarry map is ready.",
+      "surveyMiss": "The shift is over."
+    },
+    "zh-CN": {
+      "title": "采石场视线",
+      "site": "白班测绘",
+      "marker": "测量棱镜",
+      "record": "测定坐标",
+      "goal": "收工前测定 {target} 个棱镜。",
+      "first": "将 A 车移到标记格。",
+      "confirm": "A 车已就位。",
+      "next": "将 B 车移到底部测站。",
+      "openingDone": "点击棱镜测定坐标。",
+      "win": "测绘完成",
+      "loss": "测绘未达标",
+      "surveyWon": "采石场地图已绘成。",
+      "surveyMiss": "测绘班次结束。"
+    }
+  }
+}

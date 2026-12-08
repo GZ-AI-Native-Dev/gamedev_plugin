@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "goal": "Read a short Spanish order and deliver the right item in the right amount.",
+  "player": "A beginner in Spanish who knows numbers from one to ten.",
+  "rules": [
+    {
+      "id": "K1",
+      "statement": "Spanish counts goods with collective quantity words: un par = 2, media docena = 6, una docena = 12.",
+      "kind": "fact",
+      "boundary": "exact",
+      "misconception": "Una docena means ten, like the word for a ten-pack.",
+      "source": "Real Academia Española, Diccionario de la lengua española (23.ª ed., actualización 2023), entradas «docena» y «par».",
+      "dependsOn": [],
+      "mechanic": "A villager's letter orders a quantity with a quantity word; the delivery quest completes only with that count."
+    },
+    {
+      "id": "K2",
+      "statement": "In «no A, sino B» the speaker rejects A and asks for B.",
+      "kind": "skill",
+      "boundary": "exact",
+      "misconception": "The first item named in the sentence is the one wanted.",
+      "source": "Real Academia Española y ASALE, Nueva gramática de la lengua española (2009), §31.11, conjunción adversativa «sino».",
+      "dependsOn": ["K1"],
+      "mechanic": "The order names a decoy first; only the item after «sino» completes the quest."
+    }
+  ]
+}

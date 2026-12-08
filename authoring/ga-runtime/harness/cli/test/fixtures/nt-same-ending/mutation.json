@@ -1,0 +1,4 @@
+{
+  "original": "const artWin = win;",
+  "replacement": "const artWin = true;"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "logic-puzzle",
+  "family": {
+    "en": "Logic puzzle",
+    "zh-CN": "逻辑谜题"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Lantern Exchange",
+        "zh-CN": "街灯配线台"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "curtain",
+      "title": {
+        "en": "Curtain Callboard",
+        "zh-CN": "开场信号台"
+      },
+      "stylePack": "ink-and-paper"
+    },
+    {
+      "id": "snowline",
+      "title": {
+        "en": "Snowline Relay",
+        "zh-CN": "雪线信号站"
+      },
+      "stylePack": "cozy-pixel"
+    }
+  ],
+  "readme": [
+    "Logic puzzle (`logic-puzzle`)",
+    "**Lantern Exchange**, Flat Vector. Route three signals through a workbench of crossed plugs.",
+    "**Curtain Callboard**, Ink & Paper. **Snowline Relay**, Cozy Pixel."
+  ],
+  "perf": {
+    "laptop": [
+      1300,
+      1024,
+      960,
+      350,
+      1000
+    ],
+    "phone": [
+      2100,
+      800,
+      720,
+      280,
+      800
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "logicFiles",
+    "args": [
+      "family",
+      "root",
+      "config",
+      "theme",
+      "options",
+      "styleFiles",
+      "dependencies"
+    ]
+  }
+}

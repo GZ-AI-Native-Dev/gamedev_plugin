@@ -1,0 +1,15 @@
+{
+  "title": "Bell Relay",
+  "prompt": "Strike as the bell lights. Echo to ring it twice.",
+  "stage": "A keeper braces the bell as the ringer strikes. A loader delivers metal below.",
+  "enhanced": "Impact effects on",
+  "plain": "Impact effects off",
+  "play": "Play",
+  "replay": "Watch a round",
+  "strike": "Strike · Space",
+  "echo": "Echo · E",
+  "ready": "Ring at least {target} times.",
+  "score": "{count} / {target} rings",
+  "won": "{count} rings. Shift complete.",
+  "lost": "{count} rings. The shift needed {target}."
+}

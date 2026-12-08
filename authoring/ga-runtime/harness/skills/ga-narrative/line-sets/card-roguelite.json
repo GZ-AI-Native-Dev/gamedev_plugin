@@ -1,0 +1,102 @@
+{
+  "template": "card-roguelite",
+  "theme": "trail-rescue",
+  "cast": {
+    "mara": {
+      "role": "Scout and the voice of the shortcut",
+      "actor": "scout",
+      "prop": "Trail marker",
+      "name": "castMara",
+      "want": "Get the crew to the cabin before the trail goes dark.",
+      "tic": { "en": "Starts a pitch with ‘Quick.’", "zh-CN": "催人时先来一句「快」。" }
+    },
+    "kit": {
+      "role": "Rope handler and practiced hand",
+      "actor": "rope-handler",
+      "prop": "Anchor line",
+      "name": "castKit",
+      "want": "Bring everyone up the trail on their feet.",
+      "tic": { "en": "Says the person’s name, then one short instruction.", "zh-CN": "先喊名字，接一句短口令。" }
+    },
+    "sol": {
+      "role": "Third crew member and the face of a setback",
+      "actor": "lookout",
+      "prop": "Lantern",
+      "name": "castSol",
+      "want": "Reach the cabin with enough light to see the door.",
+      "tic": { "en": "Offers something practical with ‘Want me to…?’", "zh-CN": "开口总是「要不要我……」。" }
+    }
+  },
+  "barks": {
+    "dry": { "speaker": "kit", "success": "barkKitSuccess", "failure": "barkKitFailure", "waiting": "barkKitWaiting", "danger": "barkKitDanger" },
+    "warm": { "speaker": "sol", "success": "barkSolSuccess", "failure": "barkSolFailure", "waiting": "barkSolWaiting", "danger": "barkSolDanger" },
+    "brisk": { "speaker": "mara", "success": "barkMaraSuccess", "failure": "barkMaraFailure", "waiting": "barkMaraWaiting", "danger": "barkMaraDanger" }
+  },
+  "hud": { "opening": "hudGust", "countered": "hudHold", "hit": "hudBlocked", "fightWon": "hudClear", "fightLost": "hudRetreat", "pathTaken": "hudTrail" },
+  "exchange": {
+    "opening": [
+      { "speaker": "mara", "to": "kit", "line": "exchangeMaraDash" },
+      { "speaker": "kit", "to": "mara", "line": "exchangeKitRope" }
+    ],
+    "replies": {
+      "countered": { "speaker": "mara", "to": "kit", "line": "exchangeMaraHeld" },
+      "hit": { "speaker": "mara", "to": "kit", "line": "exchangeMaraWait" }
+    }
+  },
+  "locales": {
+    "en": {
+      "castMara": "Mara",
+      "castKit": "Kit",
+      "castSol": "Sol",
+      "barkKitSuccess": "Mara, this way.",
+      "barkKitFailure": "Mara, find your feet.",
+      "barkKitWaiting": "Mara, catch your breath.",
+      "barkKitDanger": "Mara, brace yourself.",
+      "barkSolSuccess": "Want me to lead for a bit?",
+      "barkSolFailure": "Want me to take your pack?",
+      "barkSolWaiting": "Want me to keep watch?",
+      "barkSolDanger": "Stay close. I’m right here.",
+      "barkMaraSuccess": "Quick. We’ve got room now.",
+      "barkMaraFailure": "I went too soon.",
+      "barkMaraWaiting": "Quick as you can, Kit.",
+      "barkMaraDanger": "Heads down. Here it comes.",
+      "hudGust": "A gust hits the trail.",
+      "hudHold": "The crew holds its ground.",
+      "hudBlocked": "The trail is still blocked.",
+      "hudClear": "The crew clears the trail.",
+      "hudRetreat": "The crew turns back here.",
+      "hudTrail": "The crew sets off again.",
+      "exchangeMaraDash": "Quick. I can make it across.",
+      "exchangeKitRope": "Mara, take my line.",
+      "exchangeMaraHeld": "That rope held me up.",
+      "exchangeMaraWait": "All right, Kit. I’m behind you."
+    },
+    "zh-CN": {
+      "castMara": "玛拉",
+      "castKit": "基特",
+      "castSol": "索尔",
+      "barkKitSuccess": "玛拉，这边走。",
+      "barkKitFailure": "玛拉，先站稳。",
+      "barkKitWaiting": "玛拉，喘口气。",
+      "barkKitDanger": "玛拉，站稳了。",
+      "barkSolSuccess": "要不要我走前头？",
+      "barkSolFailure": "要不要我替你背包？",
+      "barkSolWaiting": "要不要我盯着前头？",
+      "barkSolDanger": "靠近点，我就在这儿。",
+      "barkMaraSuccess": "快，路让出来了。",
+      "barkMaraFailure": "我冲早了。",
+      "barkMaraWaiting": "基特，能快就快点。",
+      "barkMaraDanger": "低头！来了。",
+      "hudGust": "一阵风刮过山路。",
+      "hudHold": "队伍站稳了。",
+      "hudBlocked": "前面的路还过不去。",
+      "hudClear": "队伍闯过了这段路。",
+      "hudRetreat": "队伍在这儿折返。",
+      "hudTrail": "队伍又出发了。",
+      "exchangeMaraDash": "快，我能冲过去。",
+      "exchangeKitRope": "玛拉，抓我的绳。",
+      "exchangeMaraHeld": "多亏那根绳拉住我。",
+      "exchangeMaraWait": "行，基特，我跟着你。"
+    }
+  }
+}

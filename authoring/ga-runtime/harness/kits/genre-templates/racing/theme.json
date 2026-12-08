@@ -1,0 +1,25 @@
+{
+  "id": "orchard-apex",
+  "world": "Electric kart time trials at an inland orchard club",
+  "pack": "flat-vector",
+  "art": {
+    "setting": "orchard",
+    "course": 0,
+    "car": "#b43626",
+    "mark": "#ffdc72"
+  },
+  "locales": {
+    "en": {
+      "title": "Orchard Apex",
+      "surfaceDry": "Dry tarmac",
+      "surfaceWet": "Wet tarmac",
+      "subtitle": "Hilltop Kart Club"
+    },
+    "zh-CN": {
+      "title": "果岭弯心",
+      "surfaceDry": "干燥柏油",
+      "surfaceWet": "湿滑柏油",
+      "subtitle": "山顶卡丁车俱乐部"
+    }
+  }
+}

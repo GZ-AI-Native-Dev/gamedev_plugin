@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "frozen": true,
+  "userWords": "a discrete `legalActions()` per tick (move/turn/strafe/fire/ability, exactly one idle)",
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "Wait advances one tick without moving the player.",
+      "source": "harness",
+      "check": { "kind": "state", "script": ["wait"], "expect": "s.turn === 1 && s.x === 0 && s.z === 6.6" }
+    },
+    {
+      "id": "R2",
+      "text": "The scout goes down after three bolts hit in the opening lane.",
+      "source": "harness",
+      "check": { "kind": "state", "script": ["fire", "fire", "fire"], "expect": "s.turn === 3 && s.scout.hp === 0 && s.event.kind === 'scout-down'" }
+    },
+    {
+      "id": "R3",
+      "text": "An in-range pulse grounds against the closed shield.",
+      "source": "harness",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "fire", "fire", "fire", "forward", "forward", "forward", "forward", "forward",
+          "forward", "forward", "forward", "forward", "forward", "forward", "forward",
+          "forward", "forward", "forward", "pulse"
+        ],
+        "expect": "s.turn === 19 && s.keeper && !s.charge && s.event.kind === 'grounded'"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style-pack/entry.css" data-ga-style>
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="tutorial.css">
+  <link rel="stylesheet" href="scene.css">
+</head>
+<body>
+  <main data-ga-world data-ga-art-stage id="stage">
+    <canvas aria-hidden="true"></canvas>
+    <div id="scenery"></div>
+    <div id="objects"></div>
+    <header id="mast">
+      <div id="settings" data-ga-hud>
+        <button type="button" class="ga-button setting" data-ga-locale-switch id="locale"></button>
+        <button type="button" class="ga-button setting" id="sound"></button>
+        <button type="button" class="ga-button setting" id="pause"></button>
+      </div>
+      <h1 data-ga-copy="title"></h1>
+      <p id="subtitle" data-ga-copy="subtitle"></p>
+      <p class="goal" data-ga-goal></p>
+      <div id="stats" data-ga-hud="critical"></div>
+    </header>
+    <div id="news" class="ga-toast" data-ga-feedback aria-live="polite"></div>
+    <section id="end" hidden>
+      <div class="seal" aria-hidden="true"></div>
+      <h2></h2>
+      <p data-ga-cause></p>
+      <p class="recap"></p>
+      <div id="tally"></div>
+      <button type="button" class="ga-button" data-primary data-ga-ui="restart" id="restart"></button>
+    </section>
+    <section id="menu" class="ga-menu" hidden>
+      <h2></h2>
+      <button type="button" class="ga-button" id="resume"></button>
+      <button type="button" class="ga-button" id="reset"></button>
+    </section>
+  </main>
+  <script src="ga-kernel.js"></script>
+  <script src="rules.js"></script>
+  <script type="module" src="shell.js"></script>
+</body>
+</html>

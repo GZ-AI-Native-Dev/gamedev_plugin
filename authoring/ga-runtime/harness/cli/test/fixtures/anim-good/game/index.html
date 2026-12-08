@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" data-variant="good">
+<meta charset="utf-8">
+<title>Tide Lock animation fixture</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #172d33; }
+  main { position: fixed; inset: 0; }
+  canvas { display: block; width: 100%; height: 100%; }
+  button {
+    position: absolute; left: 44%; top: 50%; width: 12%; height: 22%; cursor: pointer;
+    background: transparent; border: 0; border-radius: 12px;
+  }
+  button:focus-visible { outline: 3px solid #f3ca84; }
+</style>
+<main data-ga-world data-ga-art-stage>
+  <canvas width="640" height="380"></canvas>
+  <button data-ga-action="lower" aria-label="Lower sluice"></button>
+  <button data-ga-hud data-ga-action="raise" aria-label="Raise sluice" hidden></button>
+</main>
+<script type="module" src="./scene.js"></script>
+</html>

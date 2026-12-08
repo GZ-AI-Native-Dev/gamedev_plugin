@@ -1,0 +1,64 @@
+{
+  "id": "kiln-crossing",
+  "world": "A ceramics workshop cut by firing trenches",
+  "setting": "firing-workshop",
+  "pack": "flat-vector",
+  "art": {
+    "backdrop": "kiln",
+    "cargo": "pots",
+    "swatches": {
+      "highlight": "#bd623d",
+      "roof": "#9c4b38",
+      "load": "#db794c",
+      "heat": "#d7894b"
+    }
+  },
+  "locales": {
+    "en": {
+      "title": "Kiln Crossing",
+      "goal": "Build the span. Get the clay cart to the kiln.",
+      "first": "Tap to fit an end brace.",
+      "next": "Fit the other end brace.",
+      "materials": {
+        "timber": "Ceramic rod",
+        "steel": "Kiln rail",
+        "cable": "Woven tie"
+      },
+      "sites": {
+        "drying-yard": "Drying yard",
+        "glaze-duct": "Glaze duct",
+        "firing-hall": "Firing hall",
+        "double-kiln": "Twin kilns"
+      },
+      "vehicles": {
+        "clay": "Clay cart",
+        "glaze": "Glaze cart",
+        "tiles": "Tile cart"
+      },
+      "crewReply": "Clay’s loaded. Brace it and I’ll roll."
+    },
+    "zh-CN": {
+      "title": "窑场过桥",
+      "goal": "搭好桥，把泥坯运进窑房。",
+      "first": "点这里装上端撑。",
+      "next": "再装另一侧端撑。",
+      "materials": {
+        "timber": "陶撑杆",
+        "steel": "窑轨",
+        "cable": "编织拉索"
+      },
+      "sites": {
+        "drying-yard": "晾坯场",
+        "glaze-duct": "釉槽",
+        "firing-hall": "烧制间",
+        "double-kiln": "双窑"
+      },
+      "vehicles": {
+        "clay": "泥坯车",
+        "glaze": "釉料车",
+        "tiles": "陶砖车"
+      },
+      "crewReply": "泥坯装好了。搭稳了我就走。"
+    }
+  }
+}

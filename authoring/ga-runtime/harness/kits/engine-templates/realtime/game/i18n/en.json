@@ -1,0 +1,20 @@
+{
+  "title": "Switchyard",
+  "hud.score": "Sparks {count} / {target}",
+  "a11y.yard": "Three lanes with sparks and striped barriers approaching a crossing.",
+  "a11y.controls": "Driving controls",
+  "control.restart": "Restart",
+  "control.left": "← Left",
+  "control.wait": "Wait",
+  "control.right": "Right →",
+  "control.keys": "Arrow keys or A / D to steer. Space to wait.",
+  "goal.training": "Collect sparks. Striped training barriers are harmless.",
+  "goal.traffic": "Dodge the live barriers and collect sparks.",
+  "goal.narrow": "Find the one open lane at each crossing.",
+  "message.collision": "You hit a barrier.",
+  "message.trainingBarrier": "A training barrier blocked your lane.",
+  "message.collected": "Spark collected.",
+  "message.missed": "Clear lane. The spark passed by.",
+  "message.won": "You cleared the yard.",
+  "message.lost": "You needed more sparks."
+}

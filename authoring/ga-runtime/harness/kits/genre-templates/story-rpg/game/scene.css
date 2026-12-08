@@ -1,0 +1,114 @@
+:root {
+  --body-size: max(var(--ga-type-body), 18px);
+  --safe: clamp(15px, 3vw, 44px);
+  --tutorial-top: 87px;
+  --story-hairline: color-mix(in srgb, var(--ga-ink) 50%, var(--ga-surface));
+}
+#mast h1 { font-size: clamp(35px, 5.4vw, 88px); letter-spacing: -.052em; }
+[lang="zh-CN"] #mast h1 { letter-spacing: .07em; }
+[data-pack="bold-comic"] #mast h1 { font-weight: 900; font-style: oblique 6deg; }
+.goal { font-size: clamp(18px, 1.65vw, 23px); margin-top: 6px; }
+#mast .measure { font-size: 18px; background: var(--ga-sky); border-bottom: 1px solid var(--story-hairline); padding: 2px 8px 3px; }
+#mast .measure[data-ga-level="danger"] { color: var(--ga-on-accent); background: var(--ga-danger); }
+#settings { gap: 8px; }
+.setting { min-height: 44px; font-size: 18px; padding: 6px 11px; }
+#stage .scene-marker {
+  translate: -50% -50%; max-width: calc(100vw - 38px);
+  background: var(--ga-surface); color: var(--ga-ink); border: 1px solid var(--ga-ink);
+  font-size: clamp(18px, 1.43vw, 24px); padding: 6px 18px; font-weight: 750; letter-spacing: .045em;
+}
+.artifact-tag, .name-tag, .turn-tag {
+  background: var(--ga-ink); color: var(--ga-surface); padding: 5px 10px;
+  font-size: 18px; max-width: calc(100vw - 36px); border-radius: var(--ga-radius-edge);
+}
+#objects .target {
+  max-width: none; min-height: 48px; padding: 7px 12px; font-size: 18px; overflow-wrap: break-word;
+}
+#objects .artifact {
+  min-height: 58px; font-weight: 750; font-size: clamp(19px, 1.75vw, 26px);
+  box-shadow: 0 0 0 2px var(--ga-surface), 0 7px 0 var(--ga-ink);
+}
+#objects .idle {
+  font-size: 18px; white-space: normal; min-height: 44px;
+  background: var(--ga-sky); border-width: 1px; box-shadow: none;
+}
+#objects .idle:hover { background: var(--ga-ink); color: var(--ga-surface); }
+#objects .role { min-height: 71px; font-weight: 700; }
+.role .symbol { margin-inline-end: .28em; }
+.role .action-sub { font-weight: 500; font-size: 18px; margin-top: 5px; }
+.speech-card {
+  margin: 0; width: max-content; max-width: min(460px, calc(100vw - 42px)); padding: 7px 13px; border: var(--ga-border) solid var(--ga-ink);
+  border-radius: var(--ga-radius-edge); box-shadow: var(--ga-shadow);
+  line-height: 1.24; font-size: clamp(18px, 1.68vw, 24px); font-weight: 700;
+}
+.speech-card::after {
+  position: absolute; content: ""; width: 11px; height: 11px; background: inherit;
+  border-right: var(--ga-border) solid var(--ga-ink); border-bottom: var(--ga-border) solid var(--ga-ink);
+  right: 22%; bottom: -7px; rotate: 45deg;
+}
+.concern-tag {
+  max-width: calc(100vw - 32px); padding: 5px 10px; font-weight: 650;
+  background: var(--ga-surface); color: var(--ga-ink); border-radius: var(--ga-radius-edge);
+  font-size: 18px;
+}
+.tally-chip {
+  padding: 4px 8px; background: var(--ga-surface); color: var(--ga-ink); white-space: nowrap;
+  border: 1px solid var(--ga-ink); border-radius: var(--ga-radius-edge);
+  font-size: 18px; font-variant-numeric: tabular-nums;
+}
+.quorum-danger { background: var(--ga-danger); color: var(--ga-on-accent); }
+#news {
+  bottom: 4.65vh; max-width: min(48vw, 620px); font-size: 18px;
+  padding: 4px 8px; margin: 0; text-transform: none; letter-spacing: normal; transform: none;
+}
+#end, #menu { padding: 16px; }
+#end { width: min(420px, calc(100% - 32px)); }
+#result-mark { display: block; width: 100%; height: 68px; margin-bottom: 11px; }
+#end #restart { display: block; width: 100%; min-height: 54px; }
+#end h2 { font-size: clamp(30px, 4.8vw, 56px); }
+#end p, #tally span { font-size: 18px; }
+#end .measure { border-top: 1px solid var(--story-hairline); }
+.ga-tutorial__prompt, .ga-tutorial__confirmed, .ga-tutorial__toggle { font-size: 18px; }
+.ga-tutorial__confirmed { text-transform: none; letter-spacing: normal; transform: none; }
+#stage[data-status]:not([data-status="playing"]) :is(#mast, #news),
+#stage:has(#menu:not([hidden])) :is(#mast, #news, #scenery, #objects) { visibility: hidden; }
+@media (max-width: 679px) {
+  :root { --tutorial-top: clamp(144px, 19vh, 161px); }
+  #settings { left: 0; right: auto; }
+  .setting { font-size: 14px; padding: 4px 9px; min-height: 40px; }
+  #mast { top: 58px; }
+  #mast h1 { font-size: clamp(33px, 9.8vw, 48px); letter-spacing: -.05em; }
+  #mast .measure { font-size: 14px; padding: 3px 5px; }
+  .goal { margin-top: 5px; font-size: 16px; }
+  .ga-tutorial__toggle { font-size: 14px; min-height: 35px; padding: 4px 8px; }
+  #stage .scene-marker { font-size: 14px; padding: 4px 10px; }
+  .concern-tag, .artifact-tag, .name-tag, .tally-chip { font-size: 14px; padding: 4px 7px; }
+  .name-tag { white-space: normal; }
+  #objects .target { padding: 6px 7px; }
+  #objects .role { font-size: 15px; min-height: 84px; }
+  .role .symbol { display: block; margin: 0 0 3px; }
+  .role .action-sub { font-size: 12px; }
+  #objects .idle { min-height: 38px; font-size: 15px; max-width: calc(100vw - 24px); }
+  #news { max-width: calc(100vw - 158px); font-size: 14px; padding: 5px 8px; bottom: 5.1vh; }
+  .speech-card { font-size: 17px; padding: 8px 12px; }
+  .ga-tutorial__prompt, .ga-tutorial__confirmed { font-size: 15px; max-width: min(17rem, 85vw); }
+  .voting-rule { white-space: normal; width: calc(100vw - 50px); }
+  .tally-chip { white-space: nowrap; }
+}
+@media (max-height: 650px) and (max-width: 679px) {
+  :root { --tutorial-top: 106px; }
+  #mast { top: 49px; }
+  #mast h1 { font-size: 30px; }
+  .goal { font-size: 14px; }
+  #mast .measure { font-size: 13px; }
+  .speech-card { font-size: 15px; padding: 4px 8px; }
+  #objects .target { min-height: 41px; }
+  #objects .role { min-height: 62px; font-size: 14px; }
+  #objects .role .action-sub { margin-top: 1px; }
+  #objects .role .symbol { display: inline; }
+  #news { bottom: 4vh; font-size: 12px; }
+}
+#objects :is(.pledge-0, .pledge-1) .action-sub { font-weight: 500; }
+@media (max-width: 679px) {
+  #objects :is(.pledge-0, .pledge-1) .action-sub { font-size: 13px; }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "store-limit",
+    "unit": "sacks",
+    "min": 4,
+    "start": 12,
+    "max": 20,
+    "target": "The storm causes a costly shortfall under the risky route."
+  },
+  {
+    "id": "dock-cost",
+    "unit": "labour",
+    "min": 1,
+    "start": 2,
+    "max": 4,
+    "target": "Both opening positions can commission a sheltered berth."
+  }
+]

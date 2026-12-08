@@ -1,0 +1,59 @@
+{
+  "id": "courtroom-reaction",
+  "family": {
+    "en": "Courtroom reaction",
+    "zh-CN": "庭审式即时反应"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Hold the Run",
+        "zh-CN": "暂停出印"
+      },
+      "stylePack": "ink-and-paper"
+    },
+    {
+      "id": "funicular",
+      "title": {
+        "en": "Last Car Down",
+        "zh-CN": "末班下山"
+      },
+      "stylePack": "bold-comic"
+    },
+    {
+      "id": "seed-bank",
+      "title": {
+        "en": "Cold Intake",
+        "zh-CN": "冷库验收"
+      },
+      "stylePack": "monochrome-dither"
+    }
+  ],
+  "readme": [
+    "Courtroom reaction (`courtroom-reaction`)",
+    "**Hold the Run**. Compare the radio call to the signed print ticket and hold the press on a contradiction.",
+    "**Last Car Down**, Bold Comic. **Cold Intake**, Monochrome Dither."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      300,
+      280,
+      180,
+      300
+    ],
+    "phone": [
+      2400,
+      240,
+      220,
+      150,
+      240
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "courtroomFiles"
+  }
+}

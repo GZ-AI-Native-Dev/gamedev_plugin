@@ -1,0 +1,10 @@
+{
+  "id": "silt-gate-ward",
+  "world": "Monsoon drainage in an inland market ward",
+  "pack": "ink-and-paper",
+  "art": {"water": "#728d83", "road": "#bca276", "roof": "#913f2d", "secondRoof": "#536b53", "lamp": "#eeb36e", "trees": "fir"},
+  "locales": {
+    "en": {"title": "Silt Gate Ward", "subtitle": "Make room for the rains.", "first": "Tap Low road to reach this lot.", "confirm": "The low road is in.", "next": "Zone homes beside the road."},
+    "zh-CN": {"title": "泥闸街区", "subtitle": "给雨水留个去处。", "first": "点低地路，接通这块地。", "confirm": "低地路接通了。", "next": "沿路划出住宅区。"}
+  }
+}

@@ -1,0 +1,81 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { runInNewContext } from 'node:vm';
+
+const read = (name) => readFileSync(new URL(name, import.meta.url), 'utf8');
+const window = {};
+runInNewContext(read('../game/ga-kernel.js') + '\n' + read('../game/rules.js'), { window });
+const def = window.GAME_RULES;
+const game = window.GAKernel(def).api;
+const config = def.config;
+const seed = 1;
+const apply = (actions) => actions.forEach((id) => assert.equal(game.step(id), true, id));
+const building = ['road-low', 'zone-homes', 'wait'];
+
+game.reset(seed);
+const initial = game.snapshot();
+assert.equal(game.step('zone-homes'), false, 'an unconnected lot cannot accept a zone');
+assert.deepEqual(game.snapshot(), initial, 'a rejected action cannot charge or move the clock');
+apply(building);
+const first = game.state();
+assert.equal(first.good, 1);
+assert.equal(first.lots[0].supplied, 1);
+assert.equal(first.cash, initial.cash - initial.lots[0].lowCost - config.zoneCost[0] + config.grant - config.upkeep[0]);
+assert.equal(def.env.reward(first), 1 / (config.rounds * config.room));
+const firstSeason = game.snapshot();
+game.reset(seed);
+apply(building);
+assert.deepEqual(game.snapshot(), firstSeason, 'same seed and actions replay exactly');
+console.log('PASS: opening connection, zoning, service, ledger, reward, legal rejection and deterministic reset');
+
+apply([...Array.from({ length: 3 }, () => building).flat(), 'road-low']);
+const before = game.snapshot();
+const limit = before.peak * (before.paved + config.roofRunoff) - before.storage - 1;
+const forecast = { ...before, rain: before.peak, limit };
+game.restore(forecast);
+apply(['zone-homes']);
+const sealed = game.state();
+assert.equal(sealed.paved, before.paved + config.roofRunoff);
+assert.equal(sealed.pressure, limit + 1);
+assert.equal(sealed.flood, 1);
+apply(['wait']);
+const paved = game.state();
+assert.equal(paved.floodLast, 1);
+assert.equal(paved.good, 0);
+assert.ok(paved.movesOut > 0);
+
+game.restore(forecast);
+apply(['zone-basin']);
+const holding = game.state();
+const capacity = before.lots[before.plot].storage;
+assert.equal(holding.storage - before.storage, capacity);
+assert.equal(holding.pressure, Math.max(0, forecast.rain * before.paved - holding.storage));
+apply(['wait']);
+assert.equal(game.state().floodLast, 0);
+assert.ok(game.state().good > paved.good);
+console.log('PASS: same-seed zoning comparison, flood displacement and basin recovery');
+
+game.restore({ ...forecast, limit: forecast.limit + 1 });
+apply(['zone-homes']);
+assert.equal(game.state().pressure, game.state().limit);
+assert.equal(game.state().flood, 0, 'water equal to the crossing limit is passable');
+apply(['wait']);
+assert.ok(game.state().good > 0);
+const limitForExistingPaving = forecast.rain * before.paved - before.storage - 1;
+game.restore({ ...forecast, limit: limitForExistingPaving,
+  lots: forecast.lots.map((lot, i) => i === forecast.plot ? { ...lot, storage: 0 } : lot) });
+apply(['zone-basin', 'wait']);
+assert.equal(game.state().floodLast, 1, 'zero storage cannot reduce an otherwise closed crossing');
+game.restore({ ...forecast, limit: limitForExistingPaving });
+apply(['zone-basin', 'wait']);
+assert.equal(game.state().floodLast, 0, 'changing only finite storage changes access');
+console.log('PASS: inclusive flood boundary and capacity-only counterfactual');
+
+game.reset(seed);
+apply(Array(config.rounds).fill('wait'));
+const terminal = game.snapshot();
+assert.equal(game.status(), 'lost');
+assert.equal(game.legalActions().length, 0);
+assert.equal(def.env.verify(terminal).score, 0);
+assert.equal(def.env.reward(terminal), -1);
+console.log('PASS: idle terminal failure and verifier');

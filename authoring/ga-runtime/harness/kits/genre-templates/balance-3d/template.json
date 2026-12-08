@@ -1,0 +1,45 @@
+{
+  "id": "balance-3d",
+  "family": {
+    "en": "Torque balancing, 3D lever",
+    "zh-CN": "三维杠杆平衡"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Balance the Load",
+        "zh-CN": "平衡货台"
+      },
+      "stylePack": "low-poly-diorama"
+    },
+    {
+      "id": "theater",
+      "title": {
+        "en": "Set Balance",
+        "zh-CN": "布景配重"
+      },
+      "stylePack": "toon-3d"
+    }
+  ],
+  "readme": [
+    "Torque balancing, 3D lever (`balance-3d`)",
+    "Sample theme **Balance the Load**, Low-poly Diorama. Set the counterweight on a beam in a freight yard.",
+    "**Set Balance**, Toon 3D. Balance scenery loads on a theatre fly bar."
+  ],
+  "perf": null,
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "actionFiles",
+    "args": [
+      "family",
+      "root",
+      "config",
+      "theme",
+      "options",
+      "styleFiles",
+      "dependencies"
+    ]
+  }
+}

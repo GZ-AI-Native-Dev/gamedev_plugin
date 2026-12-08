@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "domain": "orchard-climate-control",
+  "defaultTier": 2,
+  "instrument": {
+    "min": 0,
+    "max": 12,
+    "start": 4.5,
+    "neutral": 4,
+    "openingTier": 2,
+    "openingTurns": 2
+  },
+  "dynamics": {
+    "target": 20,
+    "strainTarget": 4.5,
+    "strainSlope": 0.5,
+    "lag": [
+      {
+        "turns": 2,
+        "weight": 0.5
+      },
+      {
+        "turns": 3,
+        "weight": 0.5
+      }
+    ],
+    "reviewTurns": 3,
+    "activityPersistence": 0.75,
+    "instrumentSensitivity": 0.8,
+    "expectationOffset": 1,
+    "pulseLoadPenalty": 0.3,
+    "corePersistence": 0.68,
+    "activityToCore": 0.28,
+    "pulsePersistence": 0.5,
+    "expectationResponse": 0.45,
+    "startCore": 0.8,
+    "startActivity": 0.8,
+    "startExpectations": 0.4
+  },
+  "guidance": {
+    "startTrust": 70,
+    "activityResponse": 0.3,
+    "tighten": 0.25,
+    "steady": 0.3,
+    "ease": 0.25,
+    "promiseTrust": {
+      "kept": 4,
+      "broken": -15,
+      "surprise": -6
+    },
+    "nearReading": 1,
+    "nearTrust": 2,
+    "farReading": 2.5,
+    "farTrust": -4,
+    "farExpectation": 1,
+    "expectationTrust": -3,
+    "mismatchReading": 1,
+    "mismatchSetting": 0.25,
+    "mismatchTrust": -5
+  },
+  "crisis": {
+    "highReading": 6.5,
+    "highStrain": 4
+  },
+  "tiers": [
+    {
+      "periods": 6,
+      "intensity": 0.5,
+      "tolerance": 0.95,
+      "strainAllowance": 1.5,
+      "trustFloor": 25,
+      "startPressure": 0.8
+    },
+    {
+      "periods": 9,
+      "intensity": 0.78,
+      "tolerance": 1.04,
+      "strainAllowance": 1.5,
+      "trustFloor": 30,
+      "startPressure": 1.4
+    },
+    {
+      "periods": 12,
+      "intensity": 1,
+      "tolerance": 1.0,
+      "strainAllowance": 1.4,
+      "trustFloor": 35,
+      "startPressure": 2.0
+    },
+    {
+      "periods": 12,
+      "intensity": 1.24,
+      "tolerance": 0.8,
+      "strainAllowance": 1.2,
+      "trustFloor": 45,
+      "startPressure": 2.3
+    }
+  ],
+  "phases": [
+    "opening",
+    "sunbreak",
+    "rush",
+    "handover"
+  ],
+  "incidents": {
+    "background": {
+      "load": 0.3,
+      "pulse": 0.2
+    },
+    "events": [
+      {
+        "id": "sunbreak",
+        "channel": "pulse",
+        "at": 0.28,
+        "jitter": 1,
+        "base": 1.8,
+        "spread": 0.8,
+        "tail": {
+          "id": "warm-roof",
+          "factor": 0.35
+        }
+      },
+      {
+        "id": "delivery",
+        "channel": "load",
+        "at": 0.53,
+        "jitter": 1,
+        "base": 0.8,
+        "spread": 0.3,
+        "tail": {
+          "id": "delivery-late",
+          "factor": 0.91
+        }
+      },
+      {
+        "id": "cold-front",
+        "channel": "load",
+        "at": 0.82,
+        "jitter": 1,
+        "base": -0.9,
+        "spread": -0.4
+      }
+    ]
+  }
+}

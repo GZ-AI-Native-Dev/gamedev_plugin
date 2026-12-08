@@ -1,0 +1,183 @@
+{
+  "family": "card-duel",
+  "rounds": 9,
+  "work": 2,
+  "handSize": 4,
+  "browserTier": 2,
+  "tiers": [
+    5,
+    10,
+    16
+  ],
+  "bands": [
+    0.19,
+    0.6,
+    1.25
+  ],
+  "parts": [
+    {
+      "join": "series",
+      "value": 4,
+      "cost": 1
+    },
+    {
+      "join": "parallel",
+      "value": 6,
+      "cost": 1
+    },
+    {
+      "join": "series",
+      "value": 3,
+      "cost": 1
+    },
+    {
+      "join": "parallel",
+      "value": 3,
+      "cost": 1
+    },
+    {
+      "join": "series",
+      "value": 1,
+      "cost": 1
+    },
+    {
+      "join": "parallel",
+      "value": 10,
+      "cost": 1
+    },
+    {
+      "join": "series",
+      "value": 2,
+      "cost": 1
+    },
+    {
+      "join": "parallel",
+      "value": 8,
+      "cost": 1
+    },
+    {
+      "join": "series",
+      "value": 6,
+      "cost": 2
+    },
+    {
+      "join": "parallel",
+      "value": 2,
+      "cost": 1
+    },
+    {
+      "join": "series",
+      "value": 5,
+      "cost": 1
+    },
+    {
+      "join": "parallel",
+      "value": 12,
+      "cost": 2
+    },
+    {
+      "join": "series",
+      "value": 1.5,
+      "cost": 1
+    },
+    {
+      "join": "parallel",
+      "value": 4,
+      "cost": 1
+    }
+  ],
+  "deck": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    13
+  ],
+  "opening": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      6,
+      3,
+      8
+    ]
+  ],
+  "heats": [
+    {
+      "base": 2,
+      "target": 3
+    },
+    {
+      "base": 5,
+      "target": 2.5
+    },
+    {
+      "base": 3,
+      "target": 4
+    },
+    {
+      "base": 6,
+      "target": 3
+    },
+    {
+      "base": 4,
+      "target": 5
+    },
+    {
+      "base": 2.5,
+      "target": 4
+    },
+    {
+      "base": 8,
+      "target": 4.5
+    },
+    {
+      "base": 4,
+      "target": 2
+    },
+    {
+      "base": 3,
+      "target": 5
+    },
+    {
+      "base": 6,
+      "target": 2.5
+    },
+    {
+      "base": 5,
+      "target": 3.5
+    },
+    {
+      "base": 3,
+      "target": 2
+    },
+    {
+      "base": 6,
+      "target": 5.5
+    },
+    {
+      "base": 3,
+      "target": 5.5
+    }
+  ],
+  "tolerance": [
+    1,
+    0.85,
+    0.7
+  ],
+  "rivalLookahead": 1
+}

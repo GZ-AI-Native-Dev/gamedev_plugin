@@ -1,0 +1,112 @@
+{
+  "id": "ridge-kite-post",
+  "world": "Meadow Ridge kite stand",
+  "pack": "bold-comic",
+  "art": {
+    "scene": "kite",
+    "camera": "A breezy fairground bench backed by flat ridge silhouettes, bunting and strong comic inks.",
+    "colours": [
+      "#f8d962",
+      "#f69558",
+      "#5c90dc"
+    ],
+    "stage": [
+      "#20354d",
+      "#567c91",
+      "#d55349",
+      "#ffd367"
+    ]
+  },
+  "locales": {
+    "en": {
+      "title": "Ridge Kite Post",
+      "goal": "Fill {orders} kite orders. Fold two kite patterns together to raise a new batch.",
+      "creature": "Kite",
+      "colour": [
+        "Sun",
+        "Coral",
+        "Blue"
+      ],
+      "edge": [
+        "Notched",
+        "Clean edge"
+      ],
+      "height": [
+        "Short tail",
+        "Long tail"
+      ],
+      "bench": "Launch peg",
+      "pair": "Join the patterns",
+      "self": "Fold one pattern",
+      "new": "New kite",
+      "first": "Tap the first kite.",
+      "confirm": "First parent selected.",
+      "next": "Tap the second kite to pair.",
+      "crossDone": "New batch on the bench.",
+      "winReason": "Every customer got the traits they asked for.",
+      "orders": {
+        "blend": {
+          "name": "Sol · Groundskeeper",
+          "bark": "Coral for the meadow gate."
+        },
+        "recessive": {
+          "name": "Bao · Runner",
+          "bark": "A short tail won’t snag."
+        },
+        "linked": {
+          "name": "Dai · Signaller",
+          "bark": "Notched edges for the relay."
+        },
+        "line": {
+          "name": "Wen · Caller",
+          "bark": "A long tail every time, please."
+        }
+      }
+    },
+    "zh-CN": {
+      "title": "山脊风筝铺",
+      "goal": "完成 {orders} 单风筝订单。把两个版型叠在一起，折出新的一批。",
+      "creature": "风筝",
+      "colour": [
+        "日黄",
+        "珊瑚橙",
+        "晴蓝"
+      ],
+      "edge": [
+        "缺口边",
+        "直边"
+      ],
+      "height": [
+        "短尾",
+        "长尾"
+      ],
+      "bench": "放飞桩",
+      "pair": "叠合版型",
+      "self": "单版复折",
+      "new": "新风筝",
+      "first": "点第一面风筝。",
+      "confirm": "已选中第一个亲本。",
+      "next": "再点另一面风筝配对。",
+      "crossDone": "新的一批已上台。",
+      "winReason": "每位客人都拿到了想要的那件。",
+      "orders": {
+        "blend": {
+          "name": "阿素｜看场人",
+          "bark": "草地入口要一只珊瑚橙的。"
+        },
+        "recessive": {
+          "name": "小宝｜跑手",
+          "bark": "尾巴短一点，免得勾住。"
+        },
+        "linked": {
+          "name": "小代｜传信员",
+          "bark": "接力用的，要缺口边。"
+        },
+        "line": {
+          "name": "阿文｜司令手",
+          "bark": "我要长尾，每只都得一样。"
+        }
+      }
+    }
+  }
+}

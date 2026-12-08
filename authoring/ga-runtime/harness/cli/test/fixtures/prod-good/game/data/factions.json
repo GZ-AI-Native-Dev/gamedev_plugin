@@ -1,0 +1,16 @@
+[
+  {
+    "id": "upstream",
+    "country": "Upper Vale",
+    "startRegion": "rise",
+    "uniqueRule": "Ferries use sheltered upper banks.",
+    "openingUnit": "ferry"
+  },
+  {
+    "id": "downstream",
+    "country": "Lower Mere",
+    "startRegion": "delta",
+    "uniqueRule": "Seasonal marsh grain expands the reserve.",
+    "openingUnit": "cart"
+  }
+]

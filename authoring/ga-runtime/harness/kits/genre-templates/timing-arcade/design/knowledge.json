@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Time a rightward push near the center of the swing on its rightward pass to transfer the most energy.",
+      "misconception": "Push as soon as the lantern starts coming into view, or wait past the contact zone.",
+      "sourceId": "small-angle-pendulum",
+      "section": "§15.4 The Simple Pendulum, with §15.1, §9.2 and §7.2",
+      "boundary": "simplified",
+      "boundaryNote": "For tangential impulse J, the kinetic-energy gain is Jv + J²/(2m), maximized at the greatest rightward speed. The model bins phase in authored tolerances and uses a stylized display arc. Each swing is reset to its prescribed small-angle trajectory, so energy earnings do not alter its amplitude.",
+      "verification": "Replay the same cue with the contact inside and outside the marked phase window. Only the in-band contact increments the quota. Both boundaries are inclusive.",
+      "dependsOn": []
+    }
+  ]
+}

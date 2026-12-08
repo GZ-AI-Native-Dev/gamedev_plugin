@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "description": "Allowed file paths in a shipped Game-Anything package, matched against slash-separated paths relative to the package root.",
+  "bodyPatterns": [
+    "^(?:ga\\.json|requirements\\.json|RUN\\.md|env-card\\.md|run-card\\.md|runcard\\.md)$",
+    "^(?:LICENSE|LICENCE|COPYING|NOTICE|THIRD[-_]PARTY[-_]NOTICES)(?:[-_.][a-zA-Z0-9_.-]+)?$",
+    "^(?:game|agents)/.+$",
+    "^design/(?:knowledge|levels)\\.json$",
+    "^design/(?:charters?|domain|domain-protocol|field-spec|fixture-spec|race-spec|rulebook|rules|survey-rules|trials-v1|wire-map-v1)\\.md$",
+    "^design/(?:art-provenance|provenance)/.+\\.(?:json|txt)$",
+    "^design/art/[^/]+-provenance\\.json$",
+    "^store/(?:cover\\.json|play-steps\\.mjs|(?:cover|keyart)-provenance\\.json|provenance\\.json|keyart-job/provenance\\.json)$",
+    "^store/(?:play\\.(?:gif|webp|mp4|webm)|(?:cover|keyart)-(?:16x9|3x4)(?:\\.[a-zA-Z0-9-]+)?\\.(?:png|webp|jpe?g)|hub-cover\\.[a-zA-Z0-9-]+\\.webp)$"
+  ],
+  "projectStylePaths": {
+    "artBible": "^design/(?:art|art-bible)\\.md$",
+    "palette": "^design/palette\\.json$"
+  },
+  "processPatterns": [
+    "(?:^|/)\\.[^/]+(?:/|$)",
+    "(?:^|/)(?:node_modules|__pycache__|qa|production|tools|target)(?:/|$)",
+    "\\.(?:log|pyc)$"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "sessionMinutes": 2,
+  "beats": [
+    { "id": "opening", "kind": "teach", "intendedDifficulty": 1, "newConcepts": ["Momentum at takeoff"], "rules": ["K1"], "goal": "Reach the first pickup across the shallow gap." },
+    { "id": "crossing", "kind": "practise", "intendedDifficulty": 2, "newConcepts": ["Coast on decks with different grip"], "rules": ["K1", "K2"], "goal": "Build speed and reach raised decks." },
+    { "id": "handover", "kind": "climax", "intendedDifficulty": 4, "newConcepts": [], "rules": ["K1", "K2"], "goal": "Catch a shorter deck and bring the last pickup home." }
+  ],
+  "turnPressure": {
+    "turnPath": ["turn"],
+    "pressurePath": ["pressure"],
+    "checkpoints": [
+      { "turn": 0, "intendedDifficulty": 1 },
+      { "turn": 11, "intendedDifficulty": 2 },
+      { "turn": 29, "intendedDifficulty": 4 }
+    ]
+  }
+}

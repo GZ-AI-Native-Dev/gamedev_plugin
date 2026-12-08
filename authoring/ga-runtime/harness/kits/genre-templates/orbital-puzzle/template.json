@@ -1,0 +1,59 @@
+{
+  "id": "orbital-puzzle",
+  "family": {
+    "en": "Orbital delivery puzzle",
+    "zh-CN": "轨道运送谜题"
+  },
+  "defaultTheme": "default",
+  "themes": [
+    {
+      "id": "default",
+      "title": {
+        "en": "Lantern Lift",
+        "zh-CN": "照峡灯运"
+      },
+      "stylePack": "flat-vector"
+    },
+    {
+      "id": "glasshouse",
+      "title": {
+        "en": "Glasshouse Relay",
+        "zh-CN": "温室送种"
+      },
+      "stylePack": "cozy-pixel"
+    },
+    {
+      "id": "midnight",
+      "title": {
+        "en": "Midnight Reels",
+        "zh-CN": "午夜胶卷"
+      },
+      "stylePack": "monochrome-dither"
+    }
+  ],
+  "readme": [
+    "Orbital delivery puzzle (`orbital-puzzle`)",
+    "**Lantern Lift**, Flat Vector. Shape the flight path and time delivery above a lodestone basin.",
+    "**Glasshouse Relay**, Cozy Pixel. **Midnight Reels**, Monochrome Dither."
+  ],
+  "perf": {
+    "laptop": [
+      1500,
+      1900,
+      1800,
+      600,
+      2500
+    ],
+    "phone": [
+      2300,
+      1450,
+      1350,
+      550,
+      1900
+    ]
+  },
+  "materializer": {
+    "module": "./materialize.mjs",
+    "export": "orbitalFiles"
+  }
+}

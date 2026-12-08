@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "templates": [
+    {
+      "id": "village-testimony",
+      "gameId": "skyrim",
+      "edition": "se",
+      "stage": "planned",
+      "objectiveTags": {
+        "en": [
+          "evidence",
+          "reasoning",
+          "foreign language"
+        ],
+        "zh-CN": [
+          "证据",
+          "推理",
+          "外语"
+        ]
+      },
+      "aliases": {
+        "en": [
+          "critical thinking",
+          "law",
+          "investigation",
+          "listening"
+        ],
+        "zh-CN": [
+          "批判性思维",
+          "法律",
+          "调查",
+          "听力"
+        ]
+      },
+      "actions": {
+        "en": [
+          "question witnesses and compare their stories with objects"
+        ],
+        "zh-CN": [
+          "走访证人，拿实物比对证词"
+        ]
+      },
+      "card": {
+        "en": {
+          "title": "Village Testimony",
+          "objective": "Weigh conflicting testimony against physical evidence.",
+          "role": "Investigator in a village side quest",
+          "firstAction": "Talk to the reeve, then visit the first witness.",
+          "success": "New evidence unlocks the right confrontation.",
+          "replay": "A second case hides the contradiction in a different witness.",
+          "feedback": "Dialogue options that open or stay locked",
+          "minutes": 30
+        },
+        "zh-CN": {
+          "title": "村镇证词",
+          "objective": "拿实物证据衡量互相矛盾的证词。",
+          "role": "村镇支线里的调查者",
+          "firstAction": "先和村长对话，再去找第一位证人。",
+          "success": "新证据解锁正确的对质选项。",
+          "replay": "第二个案子把矛盾藏在另一位证人身上。",
+          "feedback": "对话选项是否解锁",
+          "minutes": 30
+        }
+      }
+    }
+  ]
+}

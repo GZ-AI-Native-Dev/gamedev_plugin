@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title></title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style-pack/entry.css" data-ga-style>
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="tutorial.css">
+  <link rel="stylesheet" href="scene.css">
+</head>
+<body>
+  <main id="stage" data-ga-world data-ga-art-stage>
+    <canvas id="yard" role="img"></canvas>
+    <div id="objects" role="group"></div>
+    <header id="mast">
+      <h1 data-ga-copy="title"></h1>
+      <p id="subtitle" data-ga-copy="subtitle"></p>
+      <p class="goal" data-ga-goal></p>
+      <div id="settings" data-ga-hud role="group">
+        <button type="button" class="ga-button setting" data-ga-locale-switch id="locale"></button>
+        <button type="button" class="ga-button setting" id="sound" aria-pressed="false"></button>
+        <button type="button" class="ga-button setting" id="pause"></button>
+      </div>
+      <div id="stats" data-ga-hud="critical">
+        <div class="measure" id="shift" data-ga-meter="period" data-ga-deadline="period">
+          <span data-ga-meter-label id="window"></span>
+          <div id="progress" aria-hidden="true"></div>
+        </div>
+        <div class="measure" id="delay" data-ga-meter="avgDelay" data-ga-fail="above">
+          <span data-ga-meter-label></span> <b></b>
+        </div>
+        <div class="measure" id="changes" data-ga-meter="changes">
+          <span data-ga-meter-label></span> <b></b>
+        </div>
+      </div>
+    </header>
+    <div id="news" class="ga-toast" data-ga-feedback role="status" hidden></div>
+    <footer id="desk">
+      <div id="dial" data-ga-hud>
+        <span id="cycle-label"></span>
+        <b id="cycle"></b>
+        <button type="button" class="ga-button" id="shorter" data-ga-action="cycle-down" data-ga-world-object="dial"></button>
+        <button type="button" class="ga-button" id="longer" data-ga-action="cycle-up" data-ga-world-object="dial"></button>
+      </div>
+      <button id="run" type="button" class="ga-button" data-primary data-ga-action="run" data-ga-world-object="release">
+        <span id="run-label"></span><span class="triangle" aria-hidden="true"></span>
+      </button>
+    </footer>
+    <section id="end" class="ga-menu" role="dialog" aria-modal="true" aria-labelledby="end-title" hidden>
+      <div class="seal" aria-hidden="true"></div>
+      <h2 id="end-title"></h2>
+      <p data-ga-cause></p>
+      <p class="recap"></p>
+      <button type="button" class="ga-button" data-primary data-ga-ui="restart" id="restart"></button>
+    </section>
+    <section id="menu" class="ga-menu" role="dialog" aria-modal="true" aria-labelledby="menu-title" hidden>
+      <h2 id="menu-title"></h2>
+      <button type="button" class="ga-button" id="resume"></button>
+      <button type="button" class="ga-button" id="reset"></button>
+    </section>
+  </main>
+  <script src="ga-kernel.js"></script>
+  <script src="rules.js"></script>
+  <script type="module" src="shell.js"></script>
+</body>
+</html>

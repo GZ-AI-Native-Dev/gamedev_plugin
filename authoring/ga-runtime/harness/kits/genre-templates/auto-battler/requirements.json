@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "frozen": true,
+  "ruleSources": [
+    {
+      "id": "serial-flow",
+      "publisher": "Tolio, Gershwin and Matta",
+      "version": "2002 author manuscript",
+      "url": "https://web.mit.edu/manuf-sys/www/oldcell1/papers/tolio-gershwin-matta-2002.pdf#page=2",
+      "scope": "public",
+      "summary": "A station is blocked by a full downstream buffer and starved by an empty upstream buffer. Stations decide from the current buffer before simultaneous transfers."
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "source": "template",
+      "text": "Hire the highlighted second crew member, then place that hire at the middle post.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "hire-1",
+          "place-1"
+        ],
+        "expect": "st === 'playing' && s.ok && s.turn === 2 && s.line[1] === 1 && s.mode === 'hire'"
+      }
+    },
+    {
+      "id": "R2",
+      "source": "template",
+      "text": "Releasing a complete formation runs both lines automatically through the same batch.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "hire-1",
+          "place-1",
+          "hire-2",
+          "place-2",
+          "hire-3",
+          "place-0",
+          "release"
+        ],
+        "expect": "st === 'playing' && s.mode === 'review' && s.ok && s.race.player.count > 0 && s.race.player.frames.length === s.card.ticks"
+      }
+    },
+    {
+      "id": "R3",
+      "source": "template",
+      "text": "Finish a run through the visible controls, read the final result and retry.",
+      "check": {
+        "kind": "play"
+      }
+    },
+    {
+      "id": "R4",
+      "source": "template",
+      "text": "Review both locales and viewport sizes, with the opening, live production race and final screen.",
+      "check": {
+        "kind": "visual"
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "sessionMinutes": 6,
+  "beats": [
+    {
+      "id": "drying-yard",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "Brace triangles",
+        "Drive the test cart"
+      ],
+      "rules": [
+        "K1",
+        "K2",
+        "K5"
+      ],
+      "goal": "Read the load path, choose members for push and pull, and survive a moving load test within budget."
+    },
+    {
+      "id": "glaze-duct",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "newConcepts": [
+        "Read pull and push"
+      ],
+      "rules": [
+        "K2",
+        "K4",
+        "K5",
+        "K3"
+      ],
+      "goal": "Read the load path, choose members for push and pull, and survive a moving load test within budget."
+    },
+    {
+      "id": "firing-hall",
+      "kind": "practise",
+      "intendedDifficulty": 3,
+      "newConcepts": [
+        "Size compression members"
+      ],
+      "rules": [
+        "K2",
+        "K4",
+        "K5",
+        "K3"
+      ],
+      "goal": "Read the load path, choose members for push and pull, and survive a moving load test within budget."
+    },
+    {
+      "id": "double-kiln",
+      "kind": "practise",
+      "intendedDifficulty": 4,
+      "newConcepts": [
+        "Read forces near an interior pier"
+      ],
+      "rules": [
+        "K2",
+        "K4",
+        "K5",
+        "K3",
+        "K6"
+      ],
+      "goal": "Read the load path, choose members for push and pull, and survive a moving load test within budget."
+    }
+  ],
+  "turnPressure": {
+    "turnPath": [
+      "turn"
+    ],
+    "pressurePath": [
+      "site",
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 12,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 28,
+        "intendedDifficulty": 3
+      },
+      {
+        "turn": 42,
+        "intendedDifficulty": 4
+      }
+    ]
+  }
+}

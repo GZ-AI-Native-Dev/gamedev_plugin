@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "sessionMinutes": 3,
+  "beats": [
+    {
+      "id": "release",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "goal": "Trade altitude and time between straight glides and banked climbs to reach the finish.",
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5"
+      ],
+      "newConcepts": [
+        "A steeper bank raises the stall speed.",
+        "Bank in positive lift to build altitude for the next leg."
+      ]
+    },
+    {
+      "id": "street",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "goal": "Trade altitude and time between straight glides and banked climbs to reach the finish.",
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5"
+      ],
+      "newConcepts": []
+    },
+    {
+      "id": "blue",
+      "kind": "challenge",
+      "intendedDifficulty": 3,
+      "goal": "Trade altitude and time between straight glides and banked climbs to reach the finish.",
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5"
+      ],
+      "newConcepts": []
+    },
+    {
+      "id": "evening",
+      "kind": "challenge",
+      "intendedDifficulty": 4,
+      "goal": "Trade altitude and time between straight glides and banked climbs to reach the finish.",
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5"
+      ],
+      "newConcepts": []
+    },
+    {
+      "id": "final",
+      "kind": "climax",
+      "intendedDifficulty": 4,
+      "goal": "Trade altitude and time between straight glides and banked climbs to reach the finish.",
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5"
+      ],
+      "newConcepts": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "sourceId": "finite-line",
+      "section": "§§1–2, finite buffers and server states",
+      "statement": "Match the open order and add capacity where it increases usable flow.",
+      "misconception": "Extra capacity or throughput on any branch helps, even if its stock cannot be sold.",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "Integer lots move one stage per tick. The real line is continuous and its effective rates can vary within an interval.",
+      "verification": "From the same opening with one finished lot, dock overtime sends only that lot. When the raw queue is full and stock limit has room, press overtime increases finished output.",
+      "dependsOn": []
+    },
+    {
+      "id": "K2",
+      "kind": "fact",
+      "sourceId": "aggregate-process",
+      "section": "§11.19.2.1 and Figure 11.19.2-1",
+      "statement": "Quarried limestone passes through crushing and size screens, with conveyors, surge storage and separated aggregate products.",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "A lot of pre-crushed stone produces one accepted grade lot. Mesh sizes, physical yield, dust control and recirculation are outside the model.",
+      "verification": "Feed establishes raw work in progress. Processing converts it to tagged stock. Only a matching dock can consume that stock.",
+      "dependsOn": []
+    }
+  ]
+}

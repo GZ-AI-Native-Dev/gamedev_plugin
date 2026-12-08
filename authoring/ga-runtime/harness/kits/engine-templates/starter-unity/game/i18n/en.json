@@ -1,0 +1,20 @@
+{
+  "title": "Template sample",
+  "loading": "Opening sample…",
+  "error": "Could not open the sample. Reload to try again.",
+  "left": "Left",
+  "right": "Right",
+  "wait": "Skip",
+  "readings": "Limit {capacity} · Size {size}",
+  "score": "{delivered}/{target}",
+  "queue": "{remaining} left",
+  "clear": "Sorted",
+  "oversize": "Too large",
+  "rejected": "Use the left slot",
+  "missed": "Skipped",
+  "exchangeA": "Left ready.",
+  "exchangeB": "Right ready.",
+  "won": "Target reached",
+  "lost": "Target missed",
+  "restart": "Run again"
+}

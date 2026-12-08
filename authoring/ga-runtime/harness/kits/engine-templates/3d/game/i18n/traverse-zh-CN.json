@@ -1,0 +1,17 @@
+{
+  "room": { "title": "灯塔工坊", "goal": "上楼梯，点亮灯笼。" },
+  "slope": { "title": "松岭", "goal": "跳过山沟，点亮灯笼。" },
+  "desktop": "WASD 移动　Shift 奔跑　空格 跳跃　拖动 转视角",
+  "touch": "左侧摇杆移动，拖动场景转动视角。",
+  "look": "3D 场景，拖动可转动视角。",
+  "jump": "跳跃",
+  "run": "奔跑",
+  "move": "移动摇杆",
+  "routes": "路线与语言",
+  "controls": "触屏操作",
+  "won": "灯已点亮",
+  "lost": "掉进山沟了",
+  "retry": "再试一次",
+  "error": "场景加载失败。请确认浏览器支持 WebGL 2，然后刷新。",
+  "locale": "English"
+}

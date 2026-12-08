@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "frozen": true,
+  "requirements": [
+    {
+      "id": "R1",
+      "source": "template",
+      "text": "Run from the marked start and build horizontal takeoff speed.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "run"
+        ],
+        "expect": "st === 'playing' && s.x > 43 && s.vx > 0 && s.ground === 1 && s.turn === 1"
+      }
+    },
+    {
+      "id": "R2",
+      "source": "domain",
+      "text": "The opening jump from a run crosses to the next deck; a stationary jump stays on the launch deck.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "run",
+          "jump",
+          "wait",
+          "wait",
+          "wait"
+        ],
+        "expect": "st === 'playing' && s.ground === 2 && s.x >= s.rooms[0].from && s.good === 0"
+      }
+    },
+    {
+      "id": "R3",
+      "source": "template",
+      "text": "Running off the opening deck returns to the same checkpoint and preserves the room.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "run",
+          "run",
+          "run",
+          "wait",
+          "wait",
+          "wait"
+        ],
+        "expect": "st === 'playing' && s.round === 0 && s.bad === 1 && s.x === 43 && s.remaining < 95"
+      }
+    },
+    {
+      "id": "R4",
+      "source": "domain",
+      "text": "From a standing start, the same jump and coast commands settle onto the near deck.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": [
+          "jump",
+          "wait",
+          "wait",
+          "wait"
+        ],
+        "expect": "st === 'playing' && s.ground === 1 && s.x === 43 && s.good === 0"
+      }
+    }
+  ],
+  "ruleSources": [
+    {
+      "id": "ballistic-motion",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "version": "University Physics Volume 1",
+      "summary": "The horizontal and vertical components evolve independently under uniform gravity and negligible drag.",
+      "scope": "public"
+    },
+    {
+      "id": "contact-friction",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "version": "University Physics Volume 1",
+      "summary": "Kinetic friction acts along the interface, opposing sliding motion; its magnitude depends on the contacting materials.",
+      "scope": "public"
+    }
+  ]
+}

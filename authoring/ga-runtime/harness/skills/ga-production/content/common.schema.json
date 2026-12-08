@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Game-Anything content definitions",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]*$"
+    },
+    "ids": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      },
+      "uniqueItems": true
+    },
+    "nonemptyIds": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "nullableId": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-z0-9][a-z0-9_-]*$"
+    },
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "localeKey": {
+      "type": "string",
+      "pattern": "^[a-z][a-zA-Z0-9_-]*(\\.[a-zA-Z0-9_-]+)+$"
+    },
+    "unit": {
+      "type": "string",
+      "pattern": "^\\S+$",
+      "description": "A canonical engineering unit or a documented game unit."
+    },
+    "number": {
+      "type": "number"
+    },
+    "integer": {
+      "type": "integer",
+      "minimum": -9007199254740991,
+      "maximum": 9007199254740991
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "positiveInt": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "positive": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "nonnegative": {
+      "type": "number",
+      "minimum": 0
+    },
+    "ratio": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4294967295
+    },
+    "knowledgeTag": {
+      "type": "string",
+      "pattern": "^K[0-9]+$",
+      "description": "An ID from design/knowledge.json. Action tags append :follow or :violate at runtime."
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "kind",
+        "title",
+        "locator",
+        "boundary"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "standard",
+            "regulation",
+            "manual",
+            "textbook",
+            "dataset",
+            "expert"
+          ]
+        },
+        "title": {
+          "$ref": "common.schema.json#/$defs/text",
+          "description": "Named standard, regulation, manual, textbook, dataset or expert source, including edition or date where applicable."
+        },
+        "locator": {
+          "$ref": "common.schema.json#/$defs/text",
+          "description": "Standard ID, section, chapter or page that supports the modeled rule."
+        },
+        "boundary": {
+          "enum": [
+            "exact",
+            "simplified",
+            "fictionalised",
+            "contested"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https?://\\S+$"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Games that run on real rules. Play in your browser, or hand the same game to an AI agent.">
+  <meta name="gamehub-catalog-fallback" content="">
+  <title>GameHub</title>
+  <link rel="stylesheet" href="./hub.css">
+  <script type="module" src="./hub.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#games" data-copy="skip">Skip to games</a>
+  <header class="site-header">
+    <div class="shell masthead">
+      <h1 class="brand"><a id="brand-link" href="./"><span class="seal" aria-hidden="true">G</span><span id="brand-name">GameHub</span></a></h1>
+      <nav class="site-nav" aria-label="GameHub">
+        <a href="#games" data-copy="navGames">Games</a>
+        <a href="#ai" id="ai-nav" data-copy="navAi" hidden>For AI players</a>
+        <a href="#submit" data-copy="navSubmit">Submit a game</a>
+      </nav>
+      <a class="language" id="language" href="?lang=zh-CN" hreflang="zh-CN" lang="zh-CN">简体中文</a>
+    </div>
+    <div class="shell lede">
+      <p class="tagline" data-copy="tagline">Games that run on real rules, from the courtroom to orbit. Play in your browser, or hand the same game to an AI agent.</p>
+      <dl class="site-stats" id="site-stats" hidden></dl>
+    </div>
+  </header>
+
+  <main>
+    <section class="shell spotlight" id="spotlight" aria-labelledby="featured-label" hidden>
+      <p class="eyebrow" id="featured-label" data-copy="featured">Featured</p>
+      <div id="feature"></div>
+    </section>
+
+    <section class="shell shelf" id="games" aria-labelledby="gallery-heading" tabindex="-1">
+      <div class="shelf-head">
+        <div class="shelf-title">
+          <h2 id="gallery-heading" data-copy="gallery">All games</h2>
+          <span id="game-count" class="game-count" role="status"></span>
+        </div>
+        <div class="shelf-tools" id="shelf-tools" hidden>
+          <div class="chips" id="genre-filter" role="group" hidden></div>
+          <div class="sorter" id="sorter" role="group"></div>
+        </div>
+      </div>
+      <p id="status" class="status" data-copy="loading">Loading games…</p>
+      <div id="catalog" class="catalog" hidden></div>
+    </section>
+
+    <section class="ai-players" id="ai" aria-labelledby="ai-heading" hidden>
+      <div class="shell ai-layout">
+        <div class="ai-copy">
+          <span class="ai-glyph" aria-hidden="true"></span>
+          <h2 id="ai-heading" data-copy="aiHeading">Built for AI players too</h2>
+          <p data-copy="aiIntro">Every game opens to AI agents with the same rules, seeds and scoring as the version you play.</p>
+        </div>
+        <ul class="ai-list" id="ai-list"></ul>
+      </div>
+    </section>
+
+    <section class="shell submission" id="submit" aria-labelledby="submit-heading">
+      <div class="submit-main">
+        <h2 id="submit-heading" data-copy="submit">Put your game on GameHub</h2>
+        <p data-copy="submitIntro">Open a pull request in the project repository.</p>
+        <ol class="steps" id="steps"></ol>
+        <div class="submit-actions">
+          <a class="button primary" id="guide-link" href="https://github.com/HKUDS/Game-Anything/blob/main/CONTRIBUTING.md"
+             target="_blank" rel="noopener noreferrer" data-copy="guide">Read the submission guide</a>
+          <a class="button quiet" id="repo-link" href="https://github.com/HKUDS/Game-Anything"
+             target="_blank" rel="noopener noreferrer" data-copy="repo">View the project repository</a>
+        </div>
+      </div>
+      <div class="checks">
+        <h3 data-copy="review">What gets a game listed</h3>
+        <ul id="submission-checks"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-row">
+      <p data-copy="footer">GameHub is the game shelf of Game-Anything.</p>
+      <p id="catalog-updated"></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+html, body { margin: 0; inline-size: 100%; min-block-size: 100%; }
+body {
+  --ga-tutorial-inset: clamp(16px, 4.3vw, 62px);
+  --ga-tutorial-goal-top: max(96px, calc(4vh + clamp(32px, 6vw, 66px) + 20px));
+  --ga-tutorial-control-top: clamp(20px, 4.3vh, 44px);
+  --ga-tutorial-scrim: color-mix(in srgb, var(--ga-night) 23%, transparent);
+}
+main, canvas { position: fixed; inset: 0; inline-size: 100%; block-size: 100%; }
+.mast {
+  position: absolute;
+  z-index: 31;
+  inset: clamp(20px, 4vh, 48px) auto auto var(--ga-tutorial-inset);
+  max-inline-size: calc(100% - var(--ga-tutorial-inset) - 5.75rem);
+  color: var(--ga-ink);
+  pointer-events: none;
+}
+h1 {
+  display: inline-block;
+  margin: 0;
+  padding-block-end: 4px;
+  border-block-end: 2px solid var(--ga-accent);
+  font-size: clamp(32px, 6vw, 66px);
+  font-weight: var(--ga-weight);
+  letter-spacing: -.035em;
+  line-height: 1;
+}
+:lang(zh-CN) h1 { letter-spacing: .04em; }
+[data-pack="bold-comic"] h1 {
+  font-weight: 950;
+  border-block-end-width: 5px;
+  letter-spacing: -.04em;
+}
+[data-pack="bold-comic"]:lang(zh-CN) h1 { letter-spacing: .025em; }
+.hotspot {
+  position: absolute;
+  appearance: none;
+  padding: 0;
+  color: var(--ga-on-accent);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  font: inherit;
+}
+.hotspot span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 5px 3px;
+  background: var(--ga-ink);
+  color: var(--ga-on-accent);
+  border: var(--ga-border) solid var(--ga-on-accent);
+  border-radius: var(--ga-radius-action);
+  line-height: 1.15;
+  font-size: max(16px, var(--ga-type-body));
+}
+.hotspot:hover span { background: var(--ga-accent); }
+.hotspot:focus-visible { outline: 3px dashed var(--ga-accent); outline-offset: 8px; }
+.hotspot:focus-visible span { outline: 3px solid var(--ga-on-accent); outline-offset: 2px; }
+.result {
+  position: absolute;
+  inset: 24% auto auto 50%;
+  transform: translateX(-50%);
+  inline-size: max-content;
+  max-inline-size: calc(100% - 3rem);
+  margin: 0;
+  padding: .25em .55em;
+  border-block-start: 3px solid var(--ga-success);
+  font-size: clamp(24px, 4vw, 48px);
+}
+.free-retry {
+  position: absolute;
+  top: max(5.3rem, calc(var(--ga-tutorial-control-top) + 54px));
+  right: var(--ga-tutorial-inset);
+  z-index: 2;
+}

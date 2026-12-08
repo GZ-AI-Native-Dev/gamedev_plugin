@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的作品</title>
+<link rel="stylesheet" href="./catalog.css">
+<script type="module" src="./catalog.js"></script>
+</head>
+<body>
+<div id="browse">
+  <header class="top">
+    <div class="heading">
+      <p class="eyebrow">DSH · 游戏</p>
+      <h1>我的作品</h1>
+      <p class="lead">在 DSH 对话里输入 <code>/make-game</code> 加上游戏网址，生成并发布的作品会出现在这里。</p>
+    </div>
+    <div class="tools">
+      <label class="search">
+        <span class="sr">搜索作品标题</span>
+        <input id="search" type="search" placeholder="搜索作品标题" autocomplete="off" spellcheck="false">
+      </label>
+      <button id="refresh" type="button">刷新</button>
+    </div>
+  </header>
+  <p id="status" role="status"></p>
+  <nav id="games" aria-label="作品"></nav>
+</div>
+<section id="play" hidden aria-label="正在游玩">
+  <div class="bar">
+    <button id="back" type="button">← 返回作品列表</button>
+    <strong id="title"></strong>
+  </div>
+  <div id="game"></div>
+</section>
+</body>
+</html>

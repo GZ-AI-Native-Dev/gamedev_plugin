@@ -1,0 +1,10 @@
+#room { background: var(--ga-ink); }
+#identity h1 { color: var(--ga-surface); text-transform: uppercase; letter-spacing: -.065em; }
+#tools p { border: 3px double var(--ga-ink); }
+.target:hover, .target:focus-visible { outline: 2px dashed var(--ga-surface); outline-offset: -9px; }
+#stage { image-rendering: pixelated; }
+#tools p { font-size: clamp(14px, 2.4vw, 19px); }
+.target:focus-visible { outline: 2px solid var(--ga-surface); outline-offset: 2px; }
+@media (max-aspect-ratio: 6/7) {
+  #room { --stage-w: 126vw; --stage-h: calc(var(--stage-w) * .7); }
+}

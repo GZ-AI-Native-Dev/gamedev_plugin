@@ -1,0 +1,40 @@
+/* Torque balancing: one signboard HUD, readouts as tags on the cargo, sockets as floor plates. */
+#mast { inset: var(--ga-space-md) var(--ga-space-md) auto; }
+#mast h1, #mast .subtitle, #mast .goal, #mast #stats {
+  width: min(340px, calc(100vw - 2 * var(--ga-space-md)));
+  max-width: none;
+  margin: 0;
+  box-sizing: border-box;
+  border: var(--ga-border) solid var(--ga-ink);
+  border-block-width: 0;
+}
+#mast h1 {
+  font-size: var(--ga-type-fluid-title);
+  padding: var(--ga-space-sm) var(--ga-space-md) var(--ga-space-xs);
+  border-block-start-width: var(--ga-border);
+  border-inline-start: var(--ga-border) solid var(--ga-ink);
+  border-radius: var(--ga-radius-edge) var(--ga-radius-edge) 0 0;
+}
+#mast .subtitle, #mast .goal { padding: 0 var(--ga-space-md) var(--ga-space-xs); line-height: 1.25; }
+#mast #stats {
+  padding: var(--ga-space-xs) var(--ga-space-md);
+  border-block-width: var(--ga-border);
+  border-radius: 0 0 var(--ga-radius-edge) var(--ga-radius-edge);
+  background: var(--ga-accent);
+  color: var(--ga-on-accent);
+  font-weight: var(--ga-weight);
+  box-shadow: var(--ga-shadow);
+}
+.annotation.readout { font-weight: var(--ga-weight); box-shadow: 2px 2px 0 var(--ga-ink); border-radius: var(--ga-radius-action); padding-inline: var(--ga-space-sm) var(--ga-space-md); }
+.annotation.readout:last-child { background: var(--ga-ink); color: var(--ga-surface); border-color: var(--ga-surface); border-radius: var(--ga-radius-edge); }
+/* Hover colour switches at once: a timed fade would run on wall time, not the game clock. */
+#objects .fixture { transition: none; border-width: var(--ga-border); font-weight: var(--ga-weight); box-shadow: 0 4px 0 var(--ga-ink); min-inline-size: 62px; }
+.annotation.prompt { box-shadow: 3px 3px 0 var(--ga-ink); border: var(--ga-border) solid var(--ga-ink); }
+#news { left: 50%; translate: -50% 0; top: var(--ga-space-md); bottom: auto; text-align: center; max-width: min(46vw, 460px); }
+#news[data-ga-confirmed] { top: var(--ga-space-md); }
+@media (max-width: 679px) {
+  #mast { inset: calc(44px + var(--ga-space-sm)) var(--ga-space-sm) auto; }
+  #mast h1 { font-size: var(--ga-type-label); }
+  #objects .prompt { translate: -69% -50%; }
+  #news, #news[data-ga-confirmed] { top: auto; bottom: var(--ga-space-sm); max-width: calc(100vw - 24px); }
+}

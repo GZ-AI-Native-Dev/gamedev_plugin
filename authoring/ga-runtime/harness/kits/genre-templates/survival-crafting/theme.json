@@ -1,0 +1,24 @@
+{
+  "id": "frost-relay",
+  "world": "Pine Pass",
+  "pack": "textured-wash",
+  "art": {
+    "terrain": "pine"
+  },
+  "locales": {
+    "en": {
+      "title": "Frost Relay",
+      "subtitle": "Snowbound at Pine Pass",
+      "wood": "Pick up sticks",
+      "fiber": "Cut rushes",
+      "haul": "Visit cairn"
+    },
+    "zh-CN": {
+      "title": "松岭守夜",
+      "subtitle": "大雪封住了松岭",
+      "wood": "拾松枝",
+      "fiber": "割蒲草",
+      "haul": "去石堆"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "bench-current",
+  "world": "Equivalent resistance on an instrument bench",
+  "pack": "flat-vector",
+  "art": {
+    "instrument": "circuit",
+    "camera": "A face-on view of two lacquered instrument benches with an overhead target dial"
+  },
+  "source": {
+    "id": "resistor-networks",
+    "publisher": "OpenStax",
+    "version": "University Physics Volume 2, 2016",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel",
+    "section": "10.2, Equations 10.3 and 10.4",
+    "summary": "For ideal ohmic resistors, series resistances add and parallel conductances add.",
+    "boundary": "The bench uses positive ideal resistances with negligible leads and contact resistance. No source, power, transients or component tolerances are modeled."
+  },
+  "locales": {
+    "en": {
+      "title": "Bench Current",
+      "setting": "Instrument trials",
+      "component": "Resistor",
+      "measurement": "Resistance",
+      "unit": "Ω",
+      "series": "Series",
+      "parallel": "Bypass",
+      "rival": "Mora",
+      "first": "Play the Series card.",
+      "confirm": "Series raises the reading to {raised}.",
+      "next": "Play Bypass to hit {target}.",
+      "openingDone": "On target. Lock the reading."
+    },
+    "zh-CN": {
+      "title": "电桥对决",
+      "setting": "仪表校准赛",
+      "component": "电阻",
+      "measurement": "阻值",
+      "unit": "Ω",
+      "series": "串联",
+      "parallel": "旁路",
+      "rival": "莫拉",
+      "first": "打出串联牌。",
+      "confirm": "串联把读数提高到 {raised}。",
+      "next": "打出旁路牌，命中 {target}。",
+      "openingDone": "命中目标。锁定读数。"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "base": "_base.json",
+  "documents": {
+    "design/timing.md": {
+      "Input and clock": 16,
+      "Timing and pressure": 16,
+      "Feel probes": 14
+    }
+  },
+  "data": [
+    {
+      "path": "design/feel-tuning.json",
+      "minRows": 3,
+      "fields": {
+        "id": "id",
+        "inputWindowMs": "positive",
+        "feedbackMs": "nonnegative",
+        "settleMs": "nonnegative",
+        "reducedMotion": "text",
+        "probe": "text"
+      },
+      "uniqueBy": "id",
+      "ordered": [
+        [
+          "feedbackMs",
+          "settleMs"
+        ]
+      ]
+    }
+  ],
+  "files": []
+}

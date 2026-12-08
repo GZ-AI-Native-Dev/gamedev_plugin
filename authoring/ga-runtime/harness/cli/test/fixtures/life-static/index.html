@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Static board</title>
+<style>
+  body { margin: 0; background: #232729; color: white; }
+  main { position: fixed; inset: 0; display: grid; place-content: center; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<main data-ga-world><canvas width="320" height="240"></canvas><button data-ga-action="flip">Flip</button></main>
+<script>
+  let turn;
+  const canvas = document.querySelector('canvas');
+  const g = canvas.getContext('2d');
+  function paint() {
+    for (let y = 0; y < 6; y++) for (let x = 0; x < 8; x++) {
+      g.fillStyle = (x + y + turn) % 2 ? '#ad987b' : '#473c35';
+      g.fillRect(x * 40, y * 40, 40, 40);
+    }
+  }
+  window.__GA__ = {
+    version: 1,
+    reset() { turn = 0; paint(); },
+    state: () => ({ turn }),
+    snapshot: () => ({ turn }),
+    restore(snap) { turn = snap.turn; paint(); },
+    status: () => turn >= 2 ? 'won' : 'playing',
+    progress: () => turn / 2,
+    legalActions: () => turn < 2 ? [{ id: 'flip' }, { id: 'wait', idle: true }] : [],
+    actionTags: () => [],
+    step() { turn++; paint(); return true; },
+  };
+  window.__GA__.reset();
+  window.__GA_LIFE__ = () => ({
+    actors: [],
+    depth: { mode: 'layered', origin: { x: 0, y: 0 }, across: { x: 40, y: 0 },
+      away: { x: 0, y: 40 }, raised: { x: 0, y: 0 } },
+  });
+  document.querySelector('button').onclick = () => window.__GA__.step('flip');
+</script>
+</body>
+</html>

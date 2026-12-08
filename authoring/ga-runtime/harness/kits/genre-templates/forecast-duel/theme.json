@@ -1,0 +1,115 @@
+{
+  "id": "kiln-watch",
+  "world": "Bellwether inland pottery yard",
+  "pack": "ink-and-paper",
+  "art": {
+    "scene": "kiln",
+    "symbols": [
+      "●",
+      "◒",
+      "∴",
+      "✦",
+      "✳"
+    ]
+  },
+  "locales": {
+    "en": {
+      "title": "Kiln Watch",
+      "subtitle": "The Bellwether firing ledger",
+      "place": "Bellwether Yard",
+      "outcomes": [
+        "Gloss glaze",
+        "Satin glaze",
+        "Blisters",
+        "Overfire",
+        "Fine cracks"
+      ],
+      "clues": [
+        [
+          "Clear edge",
+          "Dull edge",
+          "Bubbling",
+          "Slumped rim",
+          "Hairlines"
+        ],
+        [
+          "Soft flicker",
+          "Hard flicker",
+          "Even flame",
+          "Broken flame",
+          "Pulsing flame"
+        ],
+        [
+          "Pinholes",
+          "Clear tiles",
+          "Hairline tiles",
+          "Warped tiles",
+          "Matte tiles"
+        ]
+      ],
+      "channels": [
+        "Test tile",
+        "Firebox",
+        "Next kiln"
+      ],
+      "measure": "Firing heat",
+      "rivalName": "Ren",
+      "events": [
+        "Market mugs",
+        "Tea set",
+        "Tile order",
+        "Festival bowls"
+      ],
+      "bark": "“I’m going with the last firing again.”"
+    },
+    "zh-CN": {
+      "title": "守窑人",
+      "subtitle": "铜铃窑场的烧成日志",
+      "place": "铜铃窑场",
+      "outcomes": [
+        "亮釉",
+        "柔釉",
+        "釉泡",
+        "过烧",
+        "细裂"
+      ],
+      "clues": [
+        [
+          "试片透亮",
+          "试片哑光",
+          "试片起泡",
+          "边沿塌软",
+          "试片细裂"
+        ],
+        [
+          "火光柔和",
+          "火光猛烈",
+          "火势均匀",
+          "火苗断续",
+          "火焰跳动"
+        ],
+        [
+          "邻窑有泡孔",
+          "邻窑釉面光亮",
+          "邻窑釉面细裂",
+          "邻窑坯体变形",
+          "邻窑釉面柔和"
+        ]
+      ],
+      "channels": [
+        "试片",
+        "火口",
+        "隔壁窑"
+      ],
+      "measure": "窑温",
+      "rivalName": "阿任",
+      "events": [
+        "市集杯",
+        "茶具",
+        "地砖订单",
+        "节庆碗"
+      ],
+      "bark": "「我还是照上次的烧成结果报。」"
+    }
+  }
+}

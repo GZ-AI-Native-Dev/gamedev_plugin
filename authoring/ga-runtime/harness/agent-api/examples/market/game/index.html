@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corner Market</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<main id="shop">
+  <canvas id="stage" data-ga-world aria-label="A cutaway of Corner Market"></canvas>
+  <header id="fascia">
+    <h1>Corner Market</h1>
+    <div id="hours" aria-live="polite"></div>
+  </header>
+  <div id="actions" aria-label="Store controls"></div>
+  <div id="receipt" role="status"></div>
+  <footer>
+    <button id="watch">Watch champion</button>
+    <button id="challenge">Challenge champion</button>
+    <button id="next-bot" hidden>Matched rival</button>
+    <button id="restart" hidden>Reopen</button>
+    <output id="rating"></output>
+  </footer>
+</main>
+<script src="ga-kernel.js"></script>
+<script src="rules.js"></script>
+<script src="main.js"></script>
+</html>

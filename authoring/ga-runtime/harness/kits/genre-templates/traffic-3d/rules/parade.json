@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "periodSeconds": 480,
+  "periods": 10,
+  "lostPerPhase": 5,
+  "saturation": 1790,
+  "cycle": {
+    "min": 40,
+    "max": 150,
+    "step": 10,
+    "initial": 60,
+    "increaseFrom": 2
+  },
+  "split": {
+    "min": 25,
+    "max": 80,
+    "step": 5,
+    "initial": 50
+  },
+  "offsetStep": 5,
+  "edits": 3,
+  "progressionSpeed": 11,
+  "metresPerUnit": 7.1,
+  "delayLimit": 50,
+  "progressionMark": 75,
+  "lanes": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "reverseRatio": 0.31,
+  "crossReverseRatio": 0.7,
+  "tiers": [
+    0.66,
+    1,
+    1.07,
+    1.13
+  ],
+  "defaultDifficulty": 2,
+  "mainDemand": [
+    1120,
+    1185,
+    1375,
+    1470,
+    1550,
+    1660,
+    1750,
+    1900,
+    2010,
+    1940
+  ],
+  "junctions": [
+    {
+      "id": "ribbons",
+      "opens": 0,
+      "blocks": [
+        159,
+        147,
+        84,
+        76
+      ],
+      "link": 0,
+      "throughShare": 1,
+      "crossDemand": [
+        335,
+        365,
+        400,
+        415,
+        448,
+        404,
+        426,
+        367,
+        381,
+        321
+      ]
+    },
+    {
+      "id": "drums",
+      "opens": 2,
+      "blocks": [
+        160,
+        167,
+        77,
+        77
+      ],
+      "link": 160,
+      "throughShare": 0.92,
+      "crossDemand": [
+        165,
+        290,
+        520,
+        580,
+        560,
+        410,
+        278,
+        258,
+        221,
+        213
+      ]
+    },
+    {
+      "id": "lanterns",
+      "opens": 5,
+      "blocks": [
+        205,
+        176,
+        85,
+        80
+      ],
+      "link": 205,
+      "throughShare": 0.89,
+      "crossDemand": [
+        130,
+        179,
+        207,
+        234,
+        299,
+        447,
+        535,
+        595,
+        606,
+        480
+      ]
+    }
+  ]
+}

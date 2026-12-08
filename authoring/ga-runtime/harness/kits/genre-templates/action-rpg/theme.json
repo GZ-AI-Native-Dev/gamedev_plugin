@@ -1,0 +1,42 @@
+{
+  "id": "glasshouse-shift",
+  "world": "Glasshouse vent-drive service",
+  "pack": "cozy-pixel",
+  "art": "glass",
+  "locales": {
+    "en": {
+      "title": "Glasshouse Shift",
+      "subtitle": "Vent service after dark",
+      "goal": "Release all four vent drives.",
+      "first": "Tap Strike on the jammed drive.",
+      "confirm": "The first latch gave way.",
+      "next": "Dodge the drive’s marked sweep.",
+      "openingDone": "You slipped the sweep.",
+      "win": "Air is flowing",
+      "loss": "Shift cut short",
+      "rooms": [
+        "Seed House",
+        "Orchid Walk",
+        "Fern Hall",
+        "Roof Gate"
+      ]
+    },
+    "zh-CN": {
+      "title": "温室夜班",
+      "subtitle": "入夜后的通风检修",
+      "goal": "解锁四台通风装置。",
+      "first": "点卡住的装置，击打锁扣。",
+      "confirm": "第一个锁扣松开了。",
+      "next": "闪开地上标出的横扫范围。",
+      "openingDone": "你躲开了横扫。",
+      "win": "温室通风了",
+      "loss": "夜班提前结束",
+      "rooms": [
+        "育苗房",
+        "兰花廊",
+        "蕨草厅",
+        "天窗闸"
+      ]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Game-Anything level and pacing plan (design/levels.json)",
+  "description": "An internal plan of playable situations and their rule dependencies, pacing and pressure.",
+  "type": "object",
+  "required": ["version", "beats"],
+  "not": { "required": ["turnPressure", "mortalityCohorts"] },
+  "properties": {
+    "version": { "const": 1 },
+    "sessionMinutes": { "type": "number" },
+    "mortalityCohorts": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Predeclared start replays for under-sampled non-opening beats. Each beat is declared once.",
+      "items": {
+        "type": "object",
+        "required": ["beat", "routes"],
+        "properties": {
+          "beat": { "type": "string", "minLength": 1 },
+          "routes": {
+            "type": "array",
+            "minItems": 10,
+            "items": {
+              "type": "object",
+              "required": ["seed", "actions"],
+              "properties": {
+                "seed": { "type": "integer", "minimum": 1, "maximum": 4294967295 },
+                "actions": {
+                  "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 },
+                  "description": "Legal action IDs from reset through the first playable decision in this beat."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "turnPressure": {
+      "type": "object",
+      "description": "Optional campaign model. Compare operating pressure at exact game turns on the same replayed seeds.",
+      "required": ["turnPath", "pressurePath", "checkpoints"],
+      "properties": {
+        "turnPath": {
+          "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 },
+          "description": "Own-property path in state() to the nondecreasing game clock, starting at zero."
+        },
+        "pressurePath": {
+          "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 },
+          "description": "Own-property path in state() to actual rule-driven pressure in [0, 1], with higher values harder."
+        },
+        "checkpoints": {
+          "type": "array", "minItems": 3,
+          "description": "Strictly increasing turns beginning at zero. The final band must be at least two higher than the opening band.",
+          "items": {
+            "type": "object",
+            "required": ["turn", "intendedDifficulty"],
+            "properties": {
+              "turn": { "type": "integer", "minimum": 0, "maximum": 9007199254740991 },
+              "intendedDifficulty": { "type": "integer", "minimum": 1, "maximum": 5 }
+            }
+          }
+        }
+      }
+    },
+    "beats": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "intendedDifficulty", "rules", "newConcepts", "goal"],
+        "properties": {
+          "id": { "type": "string", "description": "Equals what window.__GA__.phase() returns while this beat is being played." },
+          "kind": { "description": "Internal beat types. Teach is safe discovery, practise is variation and test is pressure. The player sees the situation and its goal.", "enum": ["teach", "practise", "test", "twist", "rest", "climax"] },
+          "intendedDifficulty": { "type": "integer", "minimum": 1, "maximum": 5 },
+          "rules": { "type": "array", "items": { "type": "string" }, "description": "Knowledge rule ids (K1…) exercised in this beat." },
+          "newConcepts": { "type": "array", "items": { "type": "string" }, "description": "Controls, mechanics or ideas introduced for the first time here (≤ 2 per beat)." },
+          "goal": { "type": "string", "description": "Design description of the beat goal. Resolve the displayed goal through the active locale table." },
+          "minutes": { "type": "number" }
+        }
+      }
+    }
+  }
+}

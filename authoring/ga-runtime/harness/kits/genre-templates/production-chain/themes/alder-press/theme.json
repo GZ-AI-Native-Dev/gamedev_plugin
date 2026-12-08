@@ -1,0 +1,62 @@
+{
+  "id": "alder-press",
+  "world": "orchard juice production",
+  "pack": "cozy-pixel",
+  "art": {
+    "site": "orchard"
+  },
+  "knowledge": {
+    "source": {
+      "id": "orchard-process",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "version": "Agricultural Services Bulletin 146 (2001)",
+      "url": "https://www.fao.org/4/Y2515e/y2515e15.htm",
+      "scope": "public",
+      "summary": "Apple juice is pressed from ground fruit. Further separation and filtration change clarity before the juice is packed."
+    },
+    "section": "§13.6.2 and §§13.6.5–13.7 (extraction, clarification, pasteurization and packing)",
+    "boundary": "Both lines use the same apple feed. One trades finished cloudy juice and the other adds clarification for clear juice. One lot is an abstract unit, and each sale represents a finished package. Actual yield, sanitation and thermal schedules are outside the model."
+  },
+  "locales": {
+    "en": {
+      "title": "Alder Press",
+      "subtitle": "The orchard stand closes at sunset.",
+      "feedStart": "Start hopper",
+      "feedStop": "Stop hopper",
+      "process0": "Link cloudy line",
+      "process1": "Link clear line",
+      "machine0": "Cloudy juice",
+      "machine1": "Clear juice",
+      "ship0": "Open farm stall",
+      "ship1": "Open town van",
+      "dock0": "Farm stall",
+      "dock1": "Town van",
+      "first": "Tap Start hopper.",
+      "confirm": "Apples are on the belt.",
+      "next": "Tap Link cloudy line.",
+      "openingDone": "The line is filling crates.",
+      "third": "Tap Open farm stall.",
+      "thirdDone": "The stall has its first crate."
+    },
+    "zh-CN": {
+      "title": "桤木果坊",
+      "subtitle": "果园摊日落收档。",
+      "feedStart": "开投料斗",
+      "feedStop": "停投料斗",
+      "process0": "接原浆线",
+      "process1": "接清汁线",
+      "machine0": "苹果原浆",
+      "machine1": "澄清果汁",
+      "ship0": "开果园摊",
+      "ship1": "开镇上货车",
+      "dock0": "果园摊",
+      "dock1": "镇上货车",
+      "first": "点投料斗送苹果。",
+      "confirm": "苹果上带了。",
+      "next": "点原浆线接上输送带。",
+      "openingDone": "原浆线开始装箱。",
+      "third": "点果园摊出货。",
+      "thirdDone": "第一箱送到摊上了。"
+    }
+  }
+}

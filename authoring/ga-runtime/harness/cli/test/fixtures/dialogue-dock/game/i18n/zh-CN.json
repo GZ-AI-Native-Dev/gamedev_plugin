@@ -1,0 +1,16 @@
+{
+  "title": "静水湾",
+  "life.skip": "跳过对话",
+  "dialogue.next": "下一句",
+  "dialogue.wait": "等一等",
+  "dialogue.voice": "语音",
+  "dialogue.line.jun_rush": "管它水急不急，我先来。",
+  "dialogue.line.mei_pull": "你看你的浮漂。",
+  "dialogue.line.mei_slack": "稳住了。",
+  "dialogue.line.jun_shelter": "早看这道弯不顺眼。你先来。",
+  "dialogue.line.jun_snagged": "……我就剩这张网了。",
+  "dialogue.line.mei_catch": "这条归你。",
+  "dialogue.choice.cast_now": "马上抛网",
+  "dialogue.choice.shelter": "去避流湾",
+  "dialogue.choice.set_net": "下网"
+}

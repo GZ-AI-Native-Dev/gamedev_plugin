@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "At each crossing, combined operating discharge capacity must meet incoming flow. Excess flow overtops that crossing.",
+      "misconception": "Add capacity at a crossing that can already carry its flow while leaving the other crossing undersized.",
+      "sourceId": "fhwa-hds-5",
+      "section": "§3.1.5 Roadway Overtopping and §5.4.3 Multiple Barrels",
+      "boundary": "simplified",
+      "boundaryNote": "Each crossing is an independent catchment. At the road crest, capacity values stand in for discharge at a common water level. Culverts and pumps in parallel add capacity, with the remainder represented as overflow. This skips water storage, head changes, debris, outlet effects and pump curves. Counts have no engineering units.",
+      "verification": "At the same seed and forecast, dispatch the final pump to the west or east crossing, then advance to the crest. Compare installed capacities and overspill, including the case where flow equals capacity.",
+      "dependsOn": []
+    }
+  ]
+}

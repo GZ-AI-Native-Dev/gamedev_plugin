@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "id": "neon-instrument",
+  "name": {
+    "en": "Neon Instrument",
+    "zh-CN": "霓虹矢量仪表"
+  },
+  "description": {
+    "en": "A matte console, fine traces and bright signals confined to the working part.",
+    "zh-CN": "哑光仪表底板与细窄线路，强光只落在正在工作的部件上。"
+  },
+  "sampleTitle": {
+    "en": "Night Relay",
+    "zh-CN": "夜间中继"
+  },
+  "dimension": "2d",
+  "style": "neon-vector",
+  "engines": [
+    "plain",
+    "realtime",
+    "scene"
+  ],
+  "references": [
+    {
+      "title": "Small light pools in a dark field",
+      "page": "https://phoboslab.org/log/2018/09/underrun-making-of",
+      "screenshot": "https://phoboslab.org/content/assets/underrun-2.png",
+      "observation": "Use the separation between a quiet field and isolated emissive details as the comparison point."
+    }
+  ],
+  "tokens": {
+    "palette": {
+      "sky": "#090f16",
+      "surface": "#172431",
+      "ink": "#eef6ee",
+      "accent": "#82e0d7",
+      "on-accent": "#0c2225",
+      "danger": "#ffc58a",
+      "success": "#b3e8a6",
+      "mid": "#748c9f",
+      "night": "#0b141d",
+      "ground": "#2d4352"
+    },
+    "type": {
+      "family": "IBM Plex Mono",
+      "weight": 600,
+      "serif": false,
+      "scale": [
+        13,
+        16,
+        22,
+        36,
+        58
+      ]
+    },
+    "spacing": [
+      4,
+      8,
+      12,
+      20,
+      32
+    ],
+    "radii": [
+      6,
+      4
+    ],
+    "border": 1,
+    "shadow": "0 2px 0 var(--ga-night)"
+  },
+  "render": {
+    "camera": "Face-on console with a central storage dial, two lateral ports and a lower feed.",
+    "recipe": "Layer a matte chassis, etched inactive traces, a single port halo, sharp conductors and fixed state marks."
+  },
+  "motion": {
+    "fastMs": 120,
+    "actionMs": 460,
+    "idleMs": 3200,
+    "ease": "cubic-bezier(.22,.75,.27,1)",
+    "direction": "A white bracket and fill state change on input. A local pulse follows the trace, then its halo settles."
+  },
+  "audio": {
+    "mood": "A short relay contact after a successful input.",
+    "cue": "contact.ogg"
+  },
+  "rules": {
+    "do": [
+      "Keep the next target legible with a light bracket, a solid trace and a port shape.",
+      "Show storage as outlined or filled cells and a released signal as a fixed check.",
+      "Keep native touch and keyboard controls aligned to the three ports."
+    ],
+    "avoid": [
+      "Keep scan motion behind the dial and controls, and keep the active halo small.",
+      "Do not make progress depend on hue, a moving pulse or audio."
+    ]
+  },
+  "assets": [
+    {
+      "path": "display.woff2",
+      "kind": "font",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5.3.0/files/ibm-plex-mono-latin-600-normal.woff2",
+      "sha256": "0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83",
+      "license": "OFL-1.1",
+      "author": "IBM Plex Mono Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/ibm-plex-mono/about",
+      "licensePath": "OFL.txt"
+    },
+    {
+      "path": "OFL.txt",
+      "kind": "reference",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5.3.0/LICENSE",
+      "sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
+      "license": "OFL-1.1",
+      "author": "IBM Plex Mono Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/ibm-plex-mono/about"
+    },
+    {
+      "path": "contact.ogg",
+      "kind": "audio",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactMetal_light_003.ogg",
+      "sha256": "92d5db6bfc672d9dc1b4f390b2900504f013187fa36335472554fafefa9050b1",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds",
+      "licensePath": "CC0.txt"
+    },
+    {
+      "path": "CC0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/License.txt",
+      "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds"
+    },
+    {
+      "path": "tower.png",
+      "kind": "sprite",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Cartography%20Pack/Retina/towerWatch.png",
+      "sha256": "219aadbc134020e405acecd6eb50c04e3cf1b8ae6e4ccc28a350d0793bb760bd",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/cartography-pack",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "art-cc0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/cartography-pack"
+    }
+  ],
+  "family": {
+    "id": "cartography-pack",
+    "author": "Kenney Vleugels",
+    "sourceUrl": "https://kenney.nl/assets/cartography-pack"
+  }
+}

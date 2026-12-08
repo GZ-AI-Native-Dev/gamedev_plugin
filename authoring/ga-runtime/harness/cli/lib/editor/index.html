@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game-Anything editor</title>
+  <link rel="stylesheet" href="/editor.css">
+  <script type="module" src="/editor.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="identity"><span class="brand" data-copy="editor">Level editor</span><h1 id="title">Game-Anything</h1></div>
+    <div class="bar-actions">
+      <label class="language"><span data-copy="language">Language</span>
+        <select id="language"><option value="en">English</option><option value="zh-CN">简体中文</option></select>
+      </label>
+      <span id="status" role="status">Opening workspace…</span>
+      <button type="button" id="review" class="primary" data-copy="review" disabled>Review changes</button>
+    </div>
+  </header>
+  <main>
+    <nav data-aria="documents" aria-label="Files" id="documents"></nav>
+    <div class="workspace" id="workspace" hidden>
+      <div class="stage">
+        <section id="level-map" aria-labelledby="map-title" hidden>
+          <div class="section-bar">
+            <h2 id="map-title" data-copy="levelMap">Route map</h2>
+            <span id="map-route"></span>
+            <button type="button" class="primary" id="test-draft" data-copy="test" disabled>Test draft</button>
+          </div>
+          <div class="map-toolbar">
+            <button type="button" id="map-add" data-copy="placePoint">Place point</button>
+            <button type="button" id="map-move" data-copy="movePoint">Move point</button>
+            <button type="button" id="map-connect" data-copy="connect">Connect path</button>
+            <button type="button" id="map-cancel" data-copy="cancel" hidden>Cancel</button>
+          </div>
+          <p id="map-help" class="hint" role="status"></p>
+          <p id="test-info" class="hint" hidden><span id="test-note"></span> <a href="#validation" data-copy="seeIssues">See issues</a></p>
+          <div class="draft-grid">
+            <div id="squares" role="group" data-aria="levelMap"></div>
+            <canvas id="paths" aria-hidden="true"></canvas>
+          </div>
+          <div id="point-actions" class="map-toolbar" hidden>
+            <button type="button" id="map-start" data-copy="asStart">Set as start</button>
+            <button type="button" id="map-goal" data-copy="asGoal">Set as goal</button>
+            <button type="button" id="map-remove" data-copy="removePoint">Remove point</button>
+            <div id="map-links" data-aria="paths" role="group"></div>
+          </div>
+        </section>
+        <section id="preview" aria-labelledby="world-title">
+          <div class="section-bar">
+            <h2 id="world-title" data-copy="worldTitle">Game preview</h2>
+            <div class="tools">
+              <button type="button" id="play" data-copy="play" aria-pressed="true">Play</button>
+              <button type="button" id="place" data-copy="place" aria-pressed="false" disabled>Place</button>
+              <button type="button" id="reload-preview" data-copy="reload">Reload game</button>
+            </div>
+          </div>
+          <p id="world-status" class="hint" role="status" tabindex="-1">Loading game…</p>
+          <iframe id="world" title="Running game" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer"></iframe>
+          <details id="map-panel" hidden>
+            <summary data-copy="terrainMap">Terrain map</summary>
+            <p class="hint" data-copy="terrainHint">Pick a square to move the selected tile.</p>
+            <div id="map-scroll"><canvas id="tile-map" data-aria="terrainMap"></canvas></div>
+          </details>
+          <section class="curve" id="curve-panel">
+            <div class="section-bar">
+              <h2 data-copy="difficulty">Difficulty</h2>
+              <button type="button" id="measure" data-copy="measure">Measure draft</button>
+            </div>
+            <p id="curve-status" class="hint" role="status"></p>
+            <details id="curve-summary" hidden>
+              <summary data-copy="details">Technical details</summary>
+              <p id="curve-summary-text"></p>
+            </details>
+            <svg id="curve" viewBox="0 0 640 128" role="img" aria-label="Difficulty curve"></svg>
+            <div id="curve-data" class="curve-data"></div>
+          </section>
+        </section>
+      </div>
+      <aside aria-labelledby="file-title">
+        <div class="section-bar"><h2 id="file-title">Document</h2></div>
+        <div id="record-controls">
+          <label id="table-label"><span data-copy="table">Table</span> <select id="tables"></select></label>
+          <label id="record-label"><span id="record-copy">Record</span> <select id="records"></select></label>
+          <div class="record-actions">
+            <button type="button" id="add" data-copy="add" hidden>Add</button>
+            <button type="button" id="duplicate" data-copy="duplicate">Duplicate</button>
+            <button type="button" id="remove" data-copy="remove">Remove</button>
+            <button type="button" id="earlier" data-aria="earlier">↑</button>
+            <button type="button" id="later" data-aria="later">↓</button>
+          </div>
+          <div id="fields" class="fields"></div>
+        </div>
+        <details id="source">
+          <summary data-copy="json">Edit JSON</summary>
+          <textarea id="document-text" data-aria="json" spellcheck="false"></textarea>
+        </details>
+        <section id="validation" aria-labelledby="validation-title" tabindex="-1">
+          <h2 id="validation-title" data-copy="validation">Check results</h2>
+          <ul id="problems"></ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <dialog id="diff-dialog" aria-labelledby="diff-title">
+    <div class="section-bar">
+      <h2 id="diff-title">Review changes</h2>
+      <button type="button" id="close-diff" data-copy="close">Close</button>
+    </div>
+    <pre id="diff"></pre>
+    <div class="dialog-actions">
+      <span id="save-status" role="status"></span>
+      <button type="button" class="primary" id="save" data-copy="save">Save file</button>
+    </div>
+  </dialog>
+</body>
+</html>

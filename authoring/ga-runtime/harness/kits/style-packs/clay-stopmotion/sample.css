@@ -1,0 +1,49 @@
+#room { background: var(--ga-sky); }
+#identity { gap: var(--ga-space-xs); }
+#identity h1 { font-size: clamp(var(--ga-type-label), 6vw, var(--ga-type-display)); }
+#tools p { font-size: clamp(14px, 2.4vw, var(--ga-type-body)); }
+#result { bottom: 15%; }
+#field .target span {
+  border-radius: var(--ga-radius-action);
+  font-size: clamp(13px, 2.1vw, var(--ga-type-body));
+}
+#field .target[data-pressed] span { background: var(--ga-accent); color: var(--ga-on-accent); }
+.keeper-name {
+  position: absolute;
+  translate: -50% -50%;
+  color: var(--ga-ink);
+  background: var(--ga-surface);
+  border: 1px solid var(--ga-night);
+  border-radius: var(--ga-radius-action);
+  padding: .10em .55em;
+  white-space: nowrap;
+  font-size: clamp(12px, 2vw, var(--ga-type-body));
+}
+.keeper-name[data-turn] {
+  color: var(--ga-on-accent);
+  background: var(--ga-accent);
+  border-color: var(--ga-accent);
+}
+
+@media (max-aspect-ratio: 6/7) {
+  #room {
+    --stage-w: 137vw;
+    --stage-h: calc(var(--stage-w) * .58333333);
+  }
+  #identity { top: max(22px, calc(var(--stage-margin) * .50)); }
+  #result { bottom: calc(var(--stage-margin) - 26px); }
+}
+
+@media (max-width: 530px) {
+  #restart { min-width: 44px; min-height: 44px; }
+}
+
+#field .target[hidden] { display: none; }
+.clay-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}

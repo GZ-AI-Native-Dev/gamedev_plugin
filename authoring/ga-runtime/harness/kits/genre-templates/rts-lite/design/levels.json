@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "sessionMinutes": 3,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "Match local discharge to the surge forecast"
+      ],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Cover both crossings"
+    },
+    {
+      "id": "second-surge",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "newConcepts": [],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Move pumps as the load shifts"
+    },
+    {
+      "id": "crest",
+      "kind": "climax",
+      "intendedDifficulty": 4,
+      "newConcepts": [],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Ride out the largest surge"
+    }
+  ],
+  "turnPressure": {
+    "turnPath": [
+      "turn"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 10,
+        "intendedDifficulty": 2
+      },
+      {
+        "turn": 20,
+        "intendedDifficulty": 4
+      }
+    ]
+  }
+}

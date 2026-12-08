@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sessionMinutes": 1,
+  "beats": [
+    {
+      "id": "entry",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "rules": ["K1"],
+      "newConcepts": ["Walk down the center lane", "Bolt down the scout"],
+      "goal": "Advance and disable the hovering scout while the range arms. The keeper cycles its shield visibly."
+    },
+    {
+      "id": "breach",
+      "kind": "practise",
+      "intendedDifficulty": 3,
+      "rules": ["K1"],
+      "newConcepts": ["Turn and strafe", "Discharge on the shield's open phase"],
+      "goal": "Clear the scout and reach the keeper's range ring. Spend the capacitor while its core is visible."
+    },
+    {
+      "id": "relay",
+      "kind": "test",
+      "intendedDifficulty": 5,
+      "rules": ["K1"],
+      "newConcepts": ["Hold the relay until its mast rises"],
+      "goal": "Stand in the ring with both sentries down before the range closes."
+    }
+  ]
+}

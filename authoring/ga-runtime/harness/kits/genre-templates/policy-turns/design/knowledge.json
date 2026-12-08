@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1", "kind": "skill", "sourceId": "world-rules", "section": "K1. Wait for queued changes",
+      "statement": "Account for orders already in transit before changing the instrument.",
+      "misconception": "Keep moving or holding away from the necessary setting despite the queued orders.",
+      "verification": "The same quarter-step order moves the instrument on contact, then only affects site activity when the authored delay arrives. A lag change alters the first affected settlement.",
+      "boundary": "exact"
+    },
+    {
+      "id": "K2", "kind": "skill", "sourceId": "world-rules", "section": "K2. Commit the crew signal",
+      "statement": "Match the next order to the crew signal when keeping trust matters.",
+      "misconception": "Signal one direction, then issue an order in the opposite direction.",
+      "verification": "With the same state and an increase signal due, a quarter-step increase earns trust and a quarter-step decrease loses it before settlement.",
+      "boundary": "exact"
+    },
+    {
+      "id": "K3", "kind": "skill", "sourceId": "world-rules", "section": "K3. Read the pulse",
+      "statement": "Read the transient pulse separately from core activity before adding a strong order.",
+      "misconception": "Apply extra correction for a temporary pulse with anchored expectations.",
+      "verification": "A pulse raises the settled reading above core and decays on the next pulse-free shift.",
+      "boundary": "exact"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"hud": "第 {day}/20 天 · 粮 {grain} · 田 {field} · {status}", "act": {"rest": "休息", "plant": "播种 2", "harvest": "收获"}, "status": {"playing": "进行中", "won": "丰收", "lost": "断粮"}}

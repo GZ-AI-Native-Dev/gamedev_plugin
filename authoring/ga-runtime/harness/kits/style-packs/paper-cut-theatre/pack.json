@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "id": "paper-cut-theatre",
+  "name": {
+    "en": "Paper-Cut Theatre",
+    "zh-CN": "剪纸立体剧场"
+  },
+  "description": {
+    "en": "Cut edges, folded joints and grounded figures in a shallow stage. Set a paper lantern in its stand to unfold the backdrop.",
+    "zh-CN": "浅景深舞台由纸切边、折缝和有明确落脚点的人物组成。把纸灯放进灯座，折屏便会展开。"
+  },
+  "sampleTitle": {
+    "en": "Lantern Cue",
+    "zh-CN": "纸灯开场"
+  },
+  "dimension": "2.5d",
+  "style": "paper-cut",
+  "engines": [
+    "plain",
+    "realtime",
+    "scene"
+  ],
+  "references": [
+    {
+      "title": "Reference: A six-sheet paper theatre (2014.776, ca. 1730–56, public domain)",
+      "page": "https://www.metmuseum.org/art/collection/search/651671",
+      "screenshot": "https://images.metmuseum.org/CRDImages/dp/web-large/DP838061.jpg",
+      "observation": "Cut openings let the next sheet show through. Overlaps and staggered edges reveal which sheet sits closer."
+    }
+  ],
+  "tokens": {
+    "palette": {
+      "sky": "#dbbd93",
+      "surface": "#f7e6c3",
+      "ink": "#382d31",
+      "accent": "#a1432f",
+      "on-accent": "#fff0cc",
+      "danger": "#863c43",
+      "success": "#4f6555",
+      "mid": "#796e7a",
+      "night": "#26242e",
+      "ground": "#b78961"
+    },
+    "type": {
+      "family": "Fraunces",
+      "weight": 600,
+      "serif": true,
+      "scale": [
+        13,
+        16,
+        22,
+        36,
+        58
+      ]
+    },
+    "spacing": [
+      5,
+      10,
+      16,
+      26,
+      40
+    ],
+    "radii": [
+      3,
+      2
+    ],
+    "border": 1,
+    "shadow": "2px 3px 0 #382d3159"
+  },
+  "render": {
+    "camera": "Fixed front-facing cutaway. A near bench and higher receiving stand frame a clear diagonal under the actor’s feet.",
+    "recipe": "Offset successive sheets along one light vector, sort upright pieces by footpoint, and tie each crease to its hinge. Keep the pickup and the set-down in the same shot."
+  },
+  "motion": {
+    "fastMs": 150,
+    "actionMs": 960,
+    "idleMs": 3050,
+    "ease": "cubic-bezier(.22,.75,.27,1)",
+    "direction": "Reach, close the hand on the handle, carry, then settle the lantern into the cradle. The paper panels open from their base after contact."
+  },
+  "audio": {
+    "mood": "One muted wood tick marks each contact.",
+    "cue": "contact.ogg",
+    "moodId": "cozy",
+    "alternateMoodIds": [
+      "calm-focus"
+    ]
+  },
+  "rules": {
+    "do": [
+      "Keep a continuous floor plane, planted feet and soft contact shadows.",
+      "Let matte cut edges, consistent cast shadows and a visible crease show the thickness and orientation of each sheet.",
+      "Highlight the near object first. Keep labels out of the pickup and set-down path."
+    ],
+    "avoid": [
+      "Avoid floating cast, glossy light, and paper joints that slide away from their pivots.",
+      "Avoid foreground cutouts crossing the active hand, the lantern or the cradle."
+    ]
+  },
+  "assets": [
+    {
+      "path": "display.woff2",
+      "kind": "font",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5.3.0/files/fraunces-latin-600-normal.woff2",
+      "sha256": "3a1de7711d147bad4422825045f87597fd77cca72e7c96d3b0a81735d00dda82",
+      "license": "OFL-1.1",
+      "author": "Fraunces Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/fraunces/about",
+      "licensePath": "OFL.txt"
+    },
+    {
+      "path": "OFL.txt",
+      "kind": "reference",
+      "url": "https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5.3.0/LICENSE",
+      "sha256": "cd3384cafac6f2bddc3955273958a2e029f97027c8037ac539ef5744a77b579e",
+      "license": "OFL-1.1",
+      "author": "Fraunces Project Authors",
+      "sourceUrl": "https://fontsource.org/fonts/fraunces/about"
+    },
+    {
+      "path": "contact.ogg",
+      "kind": "audio",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactWood_light_002.ogg",
+      "sha256": "b183cf7a5bd783817e0e4b82af34ac6658fa1927049089dadc8b15c2ecc771dc",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds",
+      "licensePath": "CC0.txt"
+    },
+    {
+      "path": "CC0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/License.txt",
+      "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/impact-sounds"
+    },
+    {
+      "path": "tree.png",
+      "kind": "sprite",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Sketch%20Town/Tiles/tree_single_S.png",
+      "sha256": "b832aa6e8093ed144a86e1131346244e9f7d4399f40d29bc05b61b5e7c4788ca",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/sketch-town",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "grove.png",
+      "kind": "sprite",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Sketch%20Town/Tiles/tree_multiple_S.png",
+      "sha256": "ae206830ad6c07d3263620cb3a2d3b2e75678661a1d48fc419fe2365b8b16936",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/sketch-town",
+      "licensePath": "art-cc0.txt"
+    },
+    {
+      "path": "art-cc0.txt",
+      "kind": "reference",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "license": "CC0-1.0",
+      "author": "Kenney Vleugels",
+      "sourceUrl": "https://kenney.nl/assets/sketch-town"
+    }
+  ],
+  "family": {
+    "id": "sketch-town",
+    "author": "Kenney Vleugels",
+    "sourceUrl": "https://kenney.nl/assets/sketch-town"
+  }
+}

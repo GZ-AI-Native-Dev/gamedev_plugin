@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "City builder content pack",
+  "description": "Tile layouts, zoning, service capacities, hazards and mitigation policies.",
+  "type": "object",
+  "required": [
+    "version",
+    "genre",
+    "startTiles",
+    "terrainTiles",
+    "zones",
+    "services",
+    "hazards",
+    "policies"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "genre": {
+      "const": "city-builder"
+    },
+    "seed": {
+      "$ref": "common.schema.json#/$defs/seed"
+    },
+    "startTiles": {
+      "$ref": "common.schema.json#/$defs/nonemptyIds"
+    },
+    "terrainTiles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/tile"
+      },
+      "minItems": 1
+    },
+    "zones": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/zone"
+      },
+      "minItems": 1
+    },
+    "services": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/service"
+      },
+      "minItems": 1
+    },
+    "hazards": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/hazard"
+      }
+    },
+    "policies": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/policy"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "tile": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "x",
+        "y",
+        "terrain",
+        "elevationM",
+        "buildable",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "x": {
+          "$ref": "common.schema.json#/$defs/integer"
+        },
+        "y": {
+          "$ref": "common.schema.json#/$defs/integer"
+        },
+        "terrain": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "elevationM": {
+          "$ref": "common.schema.json#/$defs/number"
+        },
+        "buildable": {
+          "type": "boolean"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "zone": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "terrain",
+        "services",
+        "buildCost",
+        "population",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "terrain": {
+          "$ref": "common.schema.json#/$defs/nonemptyIds"
+        },
+        "services": {
+          "$ref": "common.schema.json#/$defs/ids"
+        },
+        "buildCost": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "population": {
+          "$ref": "common.schema.json#/$defs/positiveInt"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "service": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "kind",
+        "terrain",
+        "buildCost",
+        "operatingCost",
+        "capacityPerTick",
+        "rangeTiles",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "kind": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "terrain": {
+          "$ref": "common.schema.json#/$defs/nonemptyIds"
+        },
+        "buildCost": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "operatingCost": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "capacityPerTick": {
+          "$ref": "common.schema.json#/$defs/positive"
+        },
+        "rangeTiles": {
+          "$ref": "common.schema.json#/$defs/count"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "hazard": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "kind",
+        "tiles",
+        "severity",
+        "periodTicks",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "kind": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "tiles": {
+          "$ref": "common.schema.json#/$defs/nonemptyIds"
+        },
+        "severity": {
+          "$ref": "common.schema.json#/$defs/ratio"
+        },
+        "periodTicks": {
+          "$ref": "common.schema.json#/$defs/positiveInt"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "id",
+        "nameKey",
+        "hazard",
+        "cost",
+        "mitigation",
+        "source",
+        "knowledgeTag"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "common.schema.json#/$defs/localeKey"
+        },
+        "hazard": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "requiresService": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "cost": {
+          "$ref": "common.schema.json#/$defs/nonnegative"
+        },
+        "mitigation": {
+          "$ref": "common.schema.json#/$defs/ratio"
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        "knowledgeTag": {
+          "$ref": "common.schema.json#/$defs/knowledgeTag"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

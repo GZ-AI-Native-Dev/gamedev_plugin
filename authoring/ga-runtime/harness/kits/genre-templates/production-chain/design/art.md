@@ -1,0 +1,7 @@
+# Production chain art direction
+
+At both screen sizes, the feeder, two processors, common rack and parked buyers form one production floor. Trace incoming raw stock along the double-stripe belts. Round-ended loads designate the first grade and diamond loads designate the second. A striped shutter is blocked, a hollow circle is short of feed, a dark lamp is disconnected, and a bright lamp with moving stock is processing.
+
+The desktop view looks across an apron from loader to pickup road. On portrait phones, the same route goes down the yard so the two parallel lines and both buyers stay on one screen. The head of the plant contains the only opening action and its local prompt. The floor clock runs one tick with the existing connections. The complete pickup uses a short track from rack to truck, a ring and a bell. The game preserves the rack, route and receipt when reduced motion removes the animations.
+
+The preview styles use their published tokens and component sheets. Flat Vector reduces the limestone site to a terraced silhouette, quiet grades and a colored route with round stops. Cozy Pixel runs the orchard world through a low-resolution canvas and keeps the warm mill against dark trees. Bold Comic uses contour strokes, halftone, angular press silhouettes and spot colors. All scenery, equipment, crew, parcels and state marks are authored in the renderer. No reference media or external asset is rendered in the game.

@@ -1,0 +1,438 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Game-Anything package manifest (ga.json)",
+  "type": "object",
+  "required": ["id", "title", "entry", "version"],
+  "if": {
+    "required": ["claims"],
+    "properties": {
+      "claims": { "required": ["knowledge"], "properties": { "knowledge": { "const": false } } }
+    }
+  },
+  "else": { "required": ["knowledgeGoal"] },
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "title": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Default-locale display title. Use everyday words for the activity and its domain. Ship visible title and subtitle strings in the shipped locale tables."
+    },
+    "subtitle": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Optional default-locale summary in package metadata. The copy suite requires subtitle strings in each shipped locale table."
+    },
+    "claims": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "knowledge": { "type": "boolean", "default": true, "description": "Check deciding-rule fidelity and coverage of declared knowledge rules. Portfolio requires true." },
+        "agents": { "type": "boolean", "default": true, "description": "Check determinism, the agent environment, held-out coverage and policy mastery. Portfolio requires true." }
+      }
+    },
+    "platforms": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": { "enum": ["desktop", "phone"] }, "default": ["desktop", "phone"]
+    },
+    "orientation": { "enum": ["landscape", "portrait", "any"], "default": "any" },
+    "presentation": {
+      "enum": ["dom", "canvas"], "default": "dom",
+      "description": "Canvas-only web exports use canvas and require live input witnesses. DOM copy and readability checks do not apply."
+    },
+    "workflow": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Opt into a named ga-production workflow under the portfolio profile."
+    },
+    "balance": {
+      "type": "object",
+      "properties": {
+        "strategy": { "enum": ["choice", "scripted"], "default": "choice", "description": "Scripted play offers at most one non-idle action per sampled decision." },
+        "maxMonoWin": { "type": "number", "minimum": 0, "maximum": 0.5, "default": 0.5 }
+      }
+    },
+    "notext": {
+      "type": "object",
+      "properties": {
+        "textDriven": { "type": "boolean", "default": false, "description": "Reading, typing or arranging language is central to the actual game mechanic." },
+        "endings": { "enum": ["win-loss", "single"], "default": "win-loss", "description": "A single ending class has no win/loss pair to compare." }
+      }
+    },
+    "world": {
+      "type": "object",
+      "properties": {
+        "layout": { "enum": ["spatial", "non-spatial"], "default": "spatial", "description": "Spatial play has a scene, board, or field that can be sampled. Non-spatial play has no such surface." }
+      }
+    },
+    "life": {
+      "type": "object",
+      "properties": {
+        "cast": { "enum": ["scene", "solo", "ensemble"], "default": "scene", "description": "Check scene motion for uncast games. Solo or ensemble games expose a live cast witness." },
+        "dialogue": { "enum": ["none", "barks", "npc-exchange"], "description": "The dialogue the declared cast uses during play. Ensembles default to npc-exchange and solo casts to none." },
+        "depth": { "enum": ["flat", "spatial"], "description": "Cast projection. Ensembles default to spatial and solo casts to flat." },
+        "dialogueSampleStartMs": { "type": "integer", "minimum": 0, "maximum": 8000, "description": "Start time of an additional normal-speed 3600 ms idle dialogue sample, measured from a fresh opening." }
+      }
+    },
+    "ux": {
+      "type": "object",
+      "properties": {
+        "consequences": { "enum": ["preview", "reaction"], "default": "preview", "description": "Reaction play has no advance consequence preview, such as dodging or steering in real time." },
+        "numericMeters": { "type": "boolean", "default": true, "description": "Whether actions change visible numeric meters with previewable deltas." },
+        "turnLimits": { "type": "boolean", "default": true, "description": "Whether actions have per-turn budget limits." },
+        "loss": { "enum": ["meter", "event", "none"], "default": "meter", "description": "Losses cross a meter threshold or deadline, are explained by events, or do not exist." }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "properties": {
+        "content": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }, "description": "Optional playable content IDs exercised by content:<id> transition tags." },
+        "policies": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 }, "description": "Additional local policies for reaching held-out content. Executable files require --trusted-package." }
+      }
+    },
+    "mastery": {
+      "type": "object",
+      "properties": {
+        "checkpoints": { "type": "array", "minItems": 2, "maxItems": 5, "items": { "type": "string", "minLength": 1 }, "description": "Frozen policies from earliest to latest. The default compares random with a trusted informed file or a built-in train-only policy." },
+        "scenario": { "type": "string", "minLength": 1 },
+        "difficulty": { "type": "integer" }
+      }
+    },
+    "tagline": { "type": "string" },
+    "knowledgeGoal": { "type": "string", "pattern": "\\S" },
+    "domain": { "type": "string", "pattern": "\\S" },
+    "subject": { "type": "string", "deprecated": true },
+    "genre": {
+      "description": "Short gameplay genre. A legacy string is used for English, or for the default locale in games without English.",
+      "oneOf": [
+        { "type": "string", "pattern": "\\S" },
+        {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": { "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$" },
+          "additionalProperties": { "type": "string", "pattern": "\\S" }
+        }
+      ]
+    },
+    "contributors": {
+      "description": "Optional official GameHub credits. Community credits come from registry.json.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string", "pattern": "\\S", "maxLength": 200 },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://[^/\\s@\\\\?#]+(?:[/?#][^\\s\\\\]*)?$"
+          }
+        }
+      }
+    },
+    "minutes": { "type": "number", "description": "Approximate play time in minutes." },
+    "entry": { "type": "string", "description": "Path to the playable HTML, relative to the package." },
+    "cover": { "type": "string" },
+    "catalogue": {
+      "type": "object",
+      "description": "Archetype IDs for catalogue comparison. Required by the catalogue gate, including all five fields.",
+      "required": ["setting", "era", "coreVerb", "layout", "paletteFamily"],
+      "properties": {
+        "setting": { "$ref": "#/$defs/catalogueId", "description": "Setting or place." },
+        "era": { "$ref": "#/$defs/catalogueId", "description": "Era of play." },
+        "coreVerb": { "$ref": "#/$defs/catalogueId", "description": "The player's core action." },
+        "layout": { "$ref": "#/$defs/catalogueId", "description": "Camera or play layout." },
+        "paletteFamily": { "$ref": "#/$defs/catalogueId", "description": "Palette family." }
+      }
+    },
+    "style": {
+      "type": "object",
+      "additionalProperties": false,
+      "oneOf": [
+        { "required": ["pack"], "properties": { "source": { "const": "builtin" } },
+          "not": { "anyOf": [{ "required": ["artBible"] }, { "required": ["palette"] }, { "required": ["fonts"] }] } },
+        { "required": ["source", "artBible", "palette", "fonts"], "properties": { "source": { "const": "project" } },
+          "not": { "required": ["pack"] } }
+      ],
+      "properties": {
+        "source": { "enum": ["builtin", "project"] },
+        "pack": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "description": "Selected Game-Anything style pack ID." },
+        "artBible": { "type": "string", "description": "Package-relative design file." },
+        "palette": { "type": "string", "description": "Package-relative JSON file containing six-digit hex colors." },
+        "fonts": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^game/" } }
+      }
+    },
+    "art": {
+      "type": "object",
+      "properties": {
+        "staging": {
+          "description": "Declare painted actor contact cases, or state why the view contains no grounded actors.",
+          "oneOf": [
+            {
+              "type": "object",
+              "required": ["cases"],
+              "not": { "anyOf": [{ "required": ["grounding"] }, { "required": ["reason"] }] },
+              "properties": {
+                "cases": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": ["id", "actor", "action", "seed", "prefix"],
+                    "properties": {
+                      "id": { "type": "string", "pattern": "\\S" },
+                      "actor": { "type": "string", "pattern": "\\S" },
+                      "action": { "type": "string", "pattern": "\\S" },
+                      "seed": { "type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991 },
+                      "prefix": { "type": "array", "items": { "type": "string", "pattern": "\\S" } }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "object",
+              "required": ["grounding", "reason"],
+              "not": { "required": ["cases"] },
+              "properties": {
+                "grounding": { "const": "not-applicable" },
+                "reason": { "type": "string", "pattern": "\\S", "not": { "pattern": "[\\r\\n\\u2028\\u2029]" } }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "look": {
+      "type": "object",
+      "required": ["dimension", "style", "stylisation", "palette", "camera", "conceit"],
+      "properties": {
+        "dimension": { "enum": ["2d", "2.5d", "3d"] },
+        "style": {
+          "enum": [
+            "ink-wash", "low-poly", "paper-cut", "pop-comic", "pixel", "neon-vector",
+            "cel-shaded", "clay", "noir-ink", "crt-vector", "voxel", "blueprint",
+            "painterly-realistic", "bioluminescent", "motion-graphics", "woodcut",
+            "1-bit-dither", "ascii-terminal", "brightfield-stain", "art-deco-print", "atmospheric-silhouette"
+          ]
+        },
+        "stylisation": { "type": "string", "pattern": "\\S" },
+        "palette": {
+          "oneOf": [
+            { "type": "string", "pattern": "\\S" },
+            { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "\\S" } }
+          ]
+        },
+        "camera": { "type": "string", "pattern": "\\S" },
+        "conceit": { "type": "string", "pattern": "\\S" }
+      }
+    },
+    "template": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "description": "ID of the genre template that supplied the game." },
+    "env": {
+      "type": "object",
+      "properties": {
+        "version": { "enum": [1, 2] },
+        "maxSteps": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+        "clock": {
+          "type": "object",
+          "required": ["tickHz"],
+          "properties": {
+            "tickHz": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+            "maxTicks": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 }
+          }
+        },
+        "observationSpace": { "$ref": "#/$defs/space" },
+        "actionSpace": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": { "params": { "$ref": "#/$defs/space" } }
+          }
+        }
+      },
+      "dependentSchemas": {
+        "clock": { "required": ["version"], "properties": { "version": { "const": 2 } } },
+        "maxSteps": { "required": ["version"], "properties": { "version": { "const": 2 } } }
+      }
+    },
+    "inputWitness": {
+      "type": "object",
+      "required": ["version", "cases"],
+      "properties": {
+        "version": { "const": 2 },
+        "cases": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["id", "events", "expect"],
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "seed": { "type": "integer" },
+              "events": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/witnessEvent" } },
+              "expect": { "$ref": "#/$defs/witnessObservation" }
+            }
+          }
+        }
+      }
+    },
+    "perf": {
+      "type": "object",
+      "description": "Optional settings for the browser performance diagnostic.",
+      "properties": {
+        "seed": { "type": "integer", "minimum": 1, "maximum": 4294967295 },
+        "firstFrameMark": { "type": "boolean", "description": "Require the ga:first-playable-frame User Timing mark." },
+        "actions": { "type": "array", "minItems": 1, "maxItems": 12, "items": { "type": "string", "pattern": "\\S" } }
+      }
+    },
+    "anim": {
+      "type": "object",
+      "required": ["cases"],
+      "properties": {
+        "cases": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["id", "seed", "prefix", "action"],
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "seed": { "type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991 },
+              "prefix": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+              "action": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "viewport": { "type": "object", "properties": { "width": { "type": "integer" }, "height": { "type": "integer" } } },
+    "playtest": {
+      "type": "object",
+      "properties": {
+        "episodes": { "type": "integer" },
+        "maxSteps": { "type": "integer" },
+        "minWinSteps": { "type": "integer" },
+        "rollouts": { "type": "integer" },
+        "rolloutDepth": { "type": "integer" }
+      }
+    },
+    "baselines": {
+      "type": "object",
+      "properties": {
+        "informed": { "type": "string", "description": "Reference policy file relative to the package." }
+      }
+    },
+    "i18n": {
+      "type": "object",
+      "description": "Declares every shipped locale and one default. Without this object, verify the entry HTML language or the sole locale table. Portfolio requires en and zh-CN.",
+      "required": ["locales", "default"],
+      "properties": {
+        "locales": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/locale" } },
+        "default": { "$ref": "#/$defs/locale" },
+        "dir": { "type": "string" },
+        "glossary": { "type": "string", "description": "Package-relative path to the game localization glossary." },
+        "pseudo": { "type": "boolean", "description": "Replay the QA-only en-XA table and report diagnostic findings." },
+        "seeds": { "type": "array", "minItems": 1, "items": { "type": "integer", "minimum": 1, "maximum": 4294967295 } },
+        "viewports": {
+          "type": "object",
+          "properties": {
+            "phone": { "$ref": "#/$defs/i18nViewport" },
+            "landscape": { "oneOf": [{ "type": "boolean" }, { "$ref": "#/$defs/i18nViewport" }] }
+          }
+        }
+      }
+    },
+    "version": { "type": "string" }
+  },
+  "$defs": {
+    "locale": { "type": "string", "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$" },
+    "catalogueId": {
+      "type": "string",
+      "minLength": 1,
+      "format": "ga-catalogue-id",
+      "description": "Apply NFKC normalization, then ECMAScript trim and lowercase. Validate the result against #/$defs/canonicalCatalogueId."
+    },
+    "canonicalCatalogueId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "not": { "pattern": "^(?:other|unknown|unset|none|default|placeholder|sample|tbd)(?:-|$)" }
+    },
+    "catalogueManifest": {
+      "$ref": "#",
+      "required": ["catalogue"],
+      "description": "Manifest schema for catalogue submissions."
+    },
+    "space": {
+      "type": "object",
+      "properties": {
+        "type": { "enum": ["object", "array", "string", "number", "integer", "boolean"] },
+        "enum": { "type": "array", "minItems": 1, "items": { "type": ["null", "boolean", "string", "number"] } },
+        "properties": { "type": "object", "additionalProperties": { "$ref": "#/$defs/space" } },
+        "required": { "type": "array", "items": { "type": "string" } },
+        "items": { "$ref": "#/$defs/space" },
+        "minItems": { "type": "integer", "minimum": 0 },
+        "maxItems": { "type": "integer", "minimum": 0 },
+        "minLength": { "type": "integer", "minimum": 0 },
+        "maxLength": { "type": "integer", "minimum": 0 },
+        "minimum": { "type": "number" },
+        "maximum": { "type": "number" }
+      }
+    },
+    "witnessObservation": {
+      "type": "object",
+      "required": ["source"],
+      "properties": {
+        "source": { "enum": ["state", "pointerLock"] },
+        "path": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "target": { "type": "string", "minLength": 1 },
+        "equals": {},
+        "atLeast": { "type": "number" },
+        "changes": { "const": true }
+      },
+      "if": { "properties": { "source": { "const": "state" } } },
+      "then": { "required": ["path"] },
+      "else": { "required": ["target"] },
+      "oneOf": [{ "required": ["equals"] }, { "required": ["atLeast"] }, { "required": ["changes"] }]
+    },
+    "witnessEvent": {
+      "type": "object",
+      "required": ["kind"],
+      "properties": {
+        "kind": { "enum": ["click", "key", "axis", "pointer", "submit", "joint"] },
+        "target": { "type": "string", "minLength": 1 },
+        "seat": { "type": "string", "minLength": 1 },
+        "atMs": { "type": "number", "minimum": 0, "maximum": 8000 },
+        "when": { "$ref": "#/$defs/witnessObservation" },
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "toX": { "type": "number" },
+        "toY": { "type": "number" },
+        "key": { "type": "string" },
+        "phase": { "enum": ["press", "down", "up"] },
+        "text": { "type": "string" },
+        "button": { "type": "string" },
+        "inputs": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "allOf": [
+              { "$ref": "#/$defs/witnessEvent" },
+              { "required": ["seat"], "properties": { "kind": { "not": { "const": "joint" } } } }
+            ]
+          }
+        }
+      }
+    },
+    "i18nViewport": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 },
+        "dpr": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "Series raises the reading. Parallel lowers it. The order determines the final reading.",
+      "misconception": "Spend parts in any order, or stop when the first card overshoots.",
+      "sourceId": "resistor-networks",
+      "section": "10.2, Equations 10.3 and 10.4",
+      "accuracy": "simplified",
+      "boundary": "simplified",
+      "boundaryNote": "The bench uses positive ideal resistances with negligible leads and contact resistance. No source, power, transients or component tolerances are modeled.",
+      "verification": "Same seed and opening cards in opposite orders produce different readings and heat scores.",
+      "dependsOn": []
+    },
+    {
+      "id": "S1",
+      "kind": "fact",
+      "statement": "Work limits each heat. Precision points and the qualifying score decide the final result.",
+      "sourceId": "trials-v1",
+      "section": "Bench, scoring and result",
+      "accuracy": "exact",
+      "boundary": "exact",
+      "verification": "Check locked readings against the tolerance bands and apply qualification to both benches.",
+      "dependsOn": []
+    }
+  ]
+}

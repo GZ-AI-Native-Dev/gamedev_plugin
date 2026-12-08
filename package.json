@@ -40,5 +40,6 @@
     "@apireno/domshell": "2.0.12",
     "@modelcontextprotocol/sdk": "1.32.2",
     "playwright-core": "1.65.2"
-  }
+  },
+  "license": "MIT"
 }

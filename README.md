@@ -22,6 +22,20 @@
 
 4. 安装成功后打开左侧「游戏工具箱」。如果 DSH 提示需要重启，退出并重新打开 Desktop。可以先到「我的作品」打开 Neon Rush 验证试玩入口。
 
+## 先试玩
+
+安装后，从左侧打开「游戏工具箱」，在工作台点 **打开我的作品**。
+
+![工作台首页，主入口为打开我的作品](docs/images/workbench.png)
+
+在「我的作品」中搜索 **Neon Rush**，点击游戏卡片，再点击游戏内的 **START RUN**。用方向键换道，空格跳跃，下方向键滑铲。试玩结束后，点 **返回作品列表**。
+
+![我的作品页面，可搜索作品或点卡片打开](docs/images/my-games.png)
+
+![Neon Rush 实际运行画面](neon-runner/created/neon-rush-cover.png)
+
+截图展示工作台页面和实机游戏画面。发布包自带 Neon Rush，作品库随各自的发布记录变化。
+
 ## 使用 /make-game
 
 在普通会话里发一条消息，把示例地址替换为实际的公开试玩链接。
@@ -44,4 +58,4 @@
 
 在仓库根目录运行 `npm pack`，生成 `local-bubble-arena-1.2.0.tgz`。收到压缩包后，解压并进入 `package` 目录，运行 `npm install --omit=dev`，再用上面的 `install_bundle` 方法安装该目录。
 
-第三方许可见 [THIRD-PARTY.md](THIRD-PARTY.md) 和各依赖附带的许可证。插件源码的公开许可证由维护者确定。
+插件自有代码和文档采用 [MIT License](LICENSE)。第三方代码、运行时及素材适用各自的许可证，见 [THIRD-PARTY.md](THIRD-PARTY.md)。
